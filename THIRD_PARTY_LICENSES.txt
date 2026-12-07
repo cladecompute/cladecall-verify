@@ -1,0 +1,104 @@
+GATK-ACCEL-PRO — THIRD-PARTY SOFTWARE NOTICES AND LICENSES
+==========================================================
+
+This distribution includes or derives from the following permissively licensed
+open-source bioinformatics components (zero GPLv3 bioinformatics dependencies).
+Each component remains governed by its respective license below.
+
+-------------------------------------------------------------------------------
+1. Broad Institute GATK 4.5.0.0 (BSD-3-Clause)
+   Source: https://github.com/broadinstitute/gatk (commit 8317d8b)
+-------------------------------------------------------------------------------
+Copyright (c) 2012-2024, Broad Institute, Inc. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+3. Neither the name of the copyright holder nor the names of its contributors
+   may be used to endorse or promote products derived from this software
+   without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED.
+
+-------------------------------------------------------------------------------
+2. bwa-mem3 v0.18.0 (MIT License)
+   Source: https://github.com/fg-labs/bwa-mem3
+-------------------------------------------------------------------------------
+Copyright (c) 2026 Fulcrum Genomics LLC
+Copyright (c) 2019 Intel Corporation, Heng Li
+
+-------------------------------------------------------------------------------
+3. dupblaster v0.3.1 (MIT License)
+   Source: https://github.com/fulcrumgenomics/dupblaster
+-------------------------------------------------------------------------------
+Copyright (c) 2026 Fulcrum Genomics LLC
+
+-------------------------------------------------------------------------------
+4. mako v0.1.9 / fgumi sort engine (MIT License)
+   Source: https://github.com/fg-labs/mako
+-------------------------------------------------------------------------------
+Copyright (c) 2026 Fulcrum Genomics LLC
+
+-------------------------------------------------------------------------------
+5. fgkl (MIT License)
+   Source: https://github.com/fulcrumgenomics/fgkl (commit b31732c)
+-------------------------------------------------------------------------------
+Copyright (c) 2024 Fulcrum Genomics LLC
+
+-------------------------------------------------------------------------------
+6. samtools / htslib / bcftools (MIT / BSD-3-Clause)
+   Source: https://github.com/samtools/samtools
+-------------------------------------------------------------------------------
+Copyright (c) 2008-2024 Genome Research Ltd.
+
+-------------------------------------------------------------------------------
+7. minimap2 (MIT License)
+   Source: https://github.com/lh3/minimap2
+-------------------------------------------------------------------------------
+Copyright (c) 2018-2024 Dana-Farber Cancer Institute, Heng Li
+
+-------------------------------------------------------------------------------
+8. libdeflate (MIT License)
+   Source: https://github.com/ebiggers/libdeflate
+-------------------------------------------------------------------------------
+Copyright (c) 2016-2025 Eric Biggers
+
+-------------------------------------------------------------------------------
+9. mimalloc (MIT License)
+   Source: https://github.com/microsoft/mimalloc
+-------------------------------------------------------------------------------
+Copyright (c) 2018-2025 Microsoft Corporation, Daan Leijen
+
+-------------------------------------------------------------------------------
+10. pigz (zlib License)
+    Source: https://zlib.net/pigz/
+-------------------------------------------------------------------------------
+Copyright (c) 2007-2023 Mark Adler
+
+-------------------------------------------------------------------------------
+MIT LICENSE TEXT (Applies to components 2–9 above)
+-------------------------------------------------------------------------------
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

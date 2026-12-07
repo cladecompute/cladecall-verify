@@ -1,0 +1,46 @@
+{
+  "jobDefinitionName": "gatk-accel-pro-graviton4-wgs",
+  "type": "container",
+  "platformCapabilities": ["EC2"],
+  "containerProperties": {
+    "image": "ghcr.io/cladecompute/gatk-accel-pro:v1.0.0",
+    "resourceRequirements": [
+      { "type": "VCPU", "value": "64" },
+      { "type": "MEMORY", "value": "110000" }
+    ],
+    "environment": [
+      { "name": "GATK_ACCEL_THREADS", "value": "64" },
+      { "name": "GATK_ACCEL_HEAP", "value": "32g" },
+      { "name": "GATK_ACCEL_LICENSE_FILE", "value": "/etc/gatk-accel/license.key" }
+    ],
+    "command": [
+      "gatk-accel",
+      "HaplotypeCaller",
+      "-R", "/mnt/nvme/ref/Homo_sapiens_assembly38.fasta",
+      "-I", "Ref::input_bam",
+      "-L", "/mnt/nvme/ref/wgs_calling_regions.hg38.interval_list",
+      "-ERC", "GVCF",
+      "--parallel-shards", "256",
+      "-O", "Ref::output_gvcf"
+    ],
+    "mountPoints": [
+      { "sourceVolume": "nvme", "containerPath": "/mnt/nvme", "readOnly": false },
+      { "sourceVolume": "license", "containerPath": "/etc/gatk-accel", "readOnly": true }
+    ],
+    "volumes": [
+      { "name": "nvme", "host": { "sourcePath": "/mnt/nvme" } },
+      { "name": "license", "host": { "sourcePath": "/etc/gatk-accel" } }
+    ],
+    "networkMode": "none"
+  },
+  "retryStrategy": {
+    "attempts": 3,
+    "evaluateOnExit": [
+      { "onStatusReason": "Host EC2*", "action": "RETRY" },
+      { "onReason": "*", "action": "EXIT" }
+    ]
+  },
+  "timeout": {
+    "attemptDurationSeconds": 3600
+  }
+}

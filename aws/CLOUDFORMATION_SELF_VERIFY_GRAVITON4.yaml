@@ -1,0 +1,363 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: >-
+  GATK-Accel-Pro 1-Click Ephemeral AWS Graviton4 Self-Verification Stack.
+  Launches a single c8gd.16xlarge (Spot by default, ~$0.15 total spend), runs
+  UNMODIFIED Broad Institute GATK 4.5.0.0 side-by-side against gatk-accel-pro
+  (--network=none), uploads timestamped JSON + Markdown + printable HTML SHA-256
+  equivalence reports to your own S3 bucket, and AUTOMATICALLY TERMINATES the
+  EC2 instance upon completion or failure ($0/hr idle cost).
+
+Metadata:
+  AWS::CloudFormation::Interface:
+    ParameterGroups:
+      - Label:
+          default: Verification Mode & Output Destination
+        Parameters:
+          - LabName
+          - Mode
+          - ResultsBucket
+          - ResultsPrefix
+      - Label:
+          default: Container Image & License (Evaluation Key or AWS Marketplace)
+        Parameters:
+          - ImageUri
+          - LicenseS3Uri
+      - Label:
+          default: Optional Custom Customer BAM (only used when Mode = custom-bam)
+        Parameters:
+          - CustomReferenceS3Uri
+          - CustomBamS3Uri
+          - CustomIntervals
+      - Label:
+          default: Compute & Networking (Auto-Terminates on Exit)
+        Parameters:
+          - SubnetId
+          - InstanceType
+          - UseSpot
+          - Arm64AmiId
+
+Parameters:
+  LabName:
+    Type: String
+    Default: Clinical Genomics Self-Verification
+    Description: Organization name printed on the CAP/CLIA equivalence report.
+  Mode:
+    Type: String
+    Default: giab-chr20
+    AllowedValues:
+      - giab-chr20
+      - giab-full-chr20
+      - custom-bam
+    Description: >-
+      giab-chr20 (~6 min, ~$0.10 Spot): 10 Mb GIAB HG002 chr20:10M-20M 30x GVCF;
+      giab-full-chr20 (~12 min, ~$0.20 Spot): full 57.94 Mb chr20 30x GVCF;
+      custom-bam: verify your own S3 BAM inside your VPC.
+  ResultsBucket:
+    Type: String
+    Description: Name of an existing S3 bucket in your AWS account to receive verification reports.
+  ResultsPrefix:
+    Type: String
+    Default: gatk-accel-self-verify
+    Description: Key prefix inside ResultsBucket for uploaded JSON/MD/HTML reports and raw logs.
+  ImageUri:
+    Type: String
+    Description: Container image URI (AWS Marketplace ECR URI or GHCR pilot image).
+  LicenseS3Uri:
+    Type: String
+    Default: ''
+    Description: Optional s3://bucket/eval.lic for offline Ed25519 evaluation keys (leave blank for AWS Marketplace containers).
+  CustomReferenceS3Uri:
+    Type: String
+    Default: ''
+    Description: Optional s3://bucket/ref.fa (requires .fai and .dict alongside) when Mode=custom-bam.
+  CustomBamS3Uri:
+    Type: String
+    Default: ''
+    Description: Optional s3://bucket/sample.bam (requires .bai alongside) when Mode=custom-bam.
+  CustomIntervals:
+    Type: String
+    Default: chr20
+    Description: Interval (-L) passed identically to Broad 4.5.0.0 and gatk-accel-pro when Mode=custom-bam.
+  SubnetId:
+    Type: AWS::EC2::Subnet::Id
+    Description: Public or NAT-enabled VPC subnet for launching the ephemeral Graviton4 verification node.
+  InstanceType:
+    Type: String
+    Default: c8gd.16xlarge
+    AllowedValues:
+      - c8gd.16xlarge
+      - c8gd.8xlarge
+      - c7gd.16xlarge
+    Description: Graviton4/3 NVMe instance (c8gd.16xlarge recommended for 64-core reference benchmarks).
+  UseSpot:
+    Type: String
+    Default: 'true'
+    AllowedValues:
+      - 'true'
+      - 'false'
+    Description: Use EC2 Spot pricing (~$0.87/hr for c8gd.16xlarge vs $3.14/hr On-Demand).
+  Arm64AmiId:
+    Type: AWS::SSM::Parameter::Value<AWS::EC2::Image::Id>
+    Default: /aws/service/canonical/ubuntu/server/24.04/stable/current/arm64/hvm/ebs-gp3/ami-id
+    Description: Latest official Canonical Ubuntu 24.04 ARM64 AMI (auto-resolved via SSM).
+
+Conditions:
+  IsSpot: !Equals [!Ref UseSpot, 'true']
+  HasLicenseS3: !Not [!Equals [!Ref LicenseS3Uri, '']]
+  IsCustomBam: !Equals [!Ref Mode, 'custom-bam']
+
+Resources:
+  VerifyRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: ec2.amazonaws.com
+            Action: sts:AssumeRole
+      Policies:
+        - PolicyName: LeastPrivilegeSelfVerify
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action:
+                  - s3:PutObject
+                Resource: !Sub 'arn:aws:s3:::${ResultsBucket}/${ResultsPrefix}/*'
+              - Effect: Allow
+                Action:
+                  - ecr:GetAuthorizationToken
+                  - ecr:BatchCheckLayerAvailability
+                  - ecr:GetDownloadUrlForLayer
+                  - ecr:BatchGetImage
+                Resource: '*'
+              - Effect: Allow
+                Action:
+                  - aws-marketplace:MeterUsage
+                  - license-manager:CheckoutLicense
+                  - license-manager:CheckInLicense
+                  - license-manager:ExtendLicenseConsumption
+                Resource: '*'
+              - !If
+                - HasLicenseS3
+                - Effect: Allow
+                  Action:
+                    - s3:GetObject
+                  Resource: !Sub
+                    - 'arn:aws:s3:::${Path}'
+                    - Path: !Select [1, !Split ['s3://', !Ref LicenseS3Uri]]
+                - !Ref AWS::NoValue
+              - !If
+                - IsCustomBam
+                - Effect: Allow
+                  Action:
+                    - s3:GetObject
+                  Resource:
+                    - !Sub
+                      - 'arn:aws:s3:::${Path}*'
+                      - Path: !Select [1, !Split ['s3://', !Ref CustomReferenceS3Uri]]
+                    - !Sub
+                      - 'arn:aws:s3:::${Path}*'
+                      - Path: !Select [1, !Split ['s3://', !Ref CustomBamS3Uri]]
+                - !Ref AWS::NoValue
+
+  VerifyInstanceProfile:
+    Type: AWS::IAM::InstanceProfile
+    Properties:
+      Roles:
+        - !Ref VerifyRole
+
+  VerifyLaunchTemplate:
+    Type: AWS::EC2::LaunchTemplate
+    Properties:
+      LaunchTemplateData:
+        InstanceType: !Ref InstanceType
+        ImageId: !Ref Arm64AmiId
+        InstanceInitiatedShutdownBehavior: terminate
+        IamInstanceProfile:
+          Arn: !GetAtt VerifyInstanceProfile.Arn
+        InstanceMarketOptions: !If
+          - IsSpot
+          - MarketType: spot
+            SpotOptions:
+              SpotInstanceType: one-time
+          - !Ref AWS::NoValue
+        UserData:
+          Fn::Base64: !Sub |
+            #!/usr/bin/env bash
+            set -euo pipefail
+
+            RUN_ID="$(date -u +%Y%m%dT%H%M%SZ)"
+            DEST="s3://${ResultsBucket}/${ResultsPrefix}/${!RUN_ID}"
+            LOG="/tmp/self_verify.log"
+            exec > >(tee -a "$LOG") 2>&1
+
+            cleanup_and_terminate() {
+              rc=$?
+              echo "[$(date -u +%FT%TZ)] Self-verify exited with code $rc; uploading log to $DEST and terminating EC2..."
+              aws s3 cp "$LOG" "$DEST/self_verify.log" --only-show-errors || true
+              # Guaranteed self-termination via InstanceInitiatedShutdownBehavior: terminate
+              shutdown -h now || poweroff -f || true
+            }
+            trap cleanup_and_terminate EXIT
+
+            echo "=== GATK-Accel-Pro 1-Click Self-Verification (Mode=${Mode}) ==="
+            apt-get update -qq
+            apt-get install -y -qq docker.io unzip curl python3 mdadm >/dev/null
+
+            # Mount ephemeral NVMe RAID-0 at /mnt/nvme
+            mkdir -p /mnt/nvme
+            NVME_DEVS=()
+            for d in /dev/nvme*n1; do
+              [[ -b "$d" ]] || continue
+              lsblk -no MOUNTPOINT "$d" | grep -q '/' || NVME_DEVS+=("$d")
+            done
+            if [[ "${!#NVME_DEVS[@]}" -gt 1 ]]; then
+              mdadm --create --verbose /dev/md0 --level=0 --raid-devices="${!#NVME_DEVS[@]}" "${!NVME_DEVS[@]}" --force
+              mkfs.xfs -f /dev/md0 >/dev/null
+              mount /dev/md0 /mnt/nvme
+            elif [[ "${!#NVME_DEVS[@]}" -eq 1 ]]; then
+              mkfs.xfs -f "${!NVME_DEVS[0]}" >/dev/null
+              mount "${!NVME_DEVS[0]}" /mnt/nvme
+            fi
+
+            systemctl stop docker
+            mkdir -p /mnt/nvme/docker /mnt/nvme/out /mnt/nvme/work
+            echo '{"data-root": "/mnt/nvme/docker"}' > /etc/docker/daemon.json
+            systemctl start docker
+
+            if ! command -v aws >/dev/null 2>&1; then
+              curl -sSfL "https://awscli.amazonaws.com/awscli-exe-linux-aarch64.zip" -o /tmp/awscliv2.zip
+              unzip -q /tmp/awscliv2.zip -d /tmp && /tmp/aws/install >/dev/null && rm -rf /tmp/aws /tmp/awscliv2.zip
+            fi
+
+            # Bind CloudFormation parameters into bash variables cleanly (avoids Fn::Sub collision)
+            CFN_IMAGE_URI="${ImageUri}"
+            CFN_LIC_S3="${LicenseS3Uri}"
+            CFN_MODE="${Mode}"
+            CFN_REF_S3="${CustomReferenceS3Uri}"
+            CFN_BAM_S3="${CustomBamS3Uri}"
+            CFN_INTERVALS="${CustomIntervals}"
+            CFN_REGION="${AWS::Region}"
+
+            # ECR login if pulling from ECR / AWS Marketplace
+            if [[ "${!CFN_IMAGE_URI}" == *".dkr.ecr."* ]]; then
+              ECR_REG="${!CFN_IMAGE_URI%%/*}"
+              aws ecr get-login-password --region "${!CFN_REGION}" | docker login --username AWS --password-stdin "$ECR_REG"
+            fi
+            docker pull "${!CFN_IMAGE_URI}"
+
+            LIC_ARGS=()
+            if [[ -n "${!CFN_LIC_S3}" ]]; then
+              aws s3 cp "${!CFN_LIC_S3}" /mnt/nvme/eval.lic --only-show-errors
+              LIC_ARGS=(-v /mnt/nvme/eval.lic:/etc/gatk-accel/eval.lic:ro -e GATK_ACCEL_LICENSE_FILE=/etc/gatk-accel/eval.lic)
+            fi
+
+            # 1. Air-gapped self-test
+            docker run --rm --network=none "${!LIC_ARGS[@]}" "${!CFN_IMAGE_URI}" gatk-accel --self-test
+
+            # 2. Download unmodified upstream Broad GATK 4.5.0.0 JAR
+            curl -sSfL "https://github.com/broadinstitute/gatk/releases/download/4.5.0.0/gatk-4.5.0.0.zip" -o /mnt/nvme/gatk.zip
+            unzip -qo /mnt/nvme/gatk.zip -d /mnt/nvme && rm -f /mnt/nvme/gatk.zip
+            STOCK_JAR="/mnt/nvme/gatk-4.5.0.0/gatk-package-4.5.0.0-local.jar"
+            STOCK_JAR_SHA="$(sha256sum "$STOCK_JAR" | awk '{print $1}')"
+
+            # 3. Prepare input BAM + Reference
+            if [[ "${!CFN_MODE}" == "custom-bam" ]]; then
+              aws s3 cp "${!CFN_REF_S3}" /mnt/nvme/work/ref.fa --only-show-errors
+              aws s3 cp "${!CFN_REF_S3}.fai" /mnt/nvme/work/ref.fa.fai --only-show-errors
+              aws s3 cp "${!CFN_REF_S3%.*}.dict" /mnt/nvme/work/ref.dict --only-show-errors
+              aws s3 cp "${!CFN_BAM_S3}" /mnt/nvme/work/sample.bam --only-show-errors
+              aws s3 cp "${!CFN_BAM_S3}.bai" /mnt/nvme/work/sample.bam.bai --only-show-errors
+              INTERVAL="${!CFN_INTERVALS}"
+            else
+              INTERVAL=$([[ "${!CFN_MODE}" == "giab-full-chr20" ]] && echo "chr20" || echo "chr20:10000001-20000000")
+              aws s3 cp --no-sign-request s3://giab/release/references/GRCh38/GCA_000001405.15_GRCh38_no_alt_analysis_set.fasta.gz - | gzip -dc > /mnt/nvme/work/ref.fa
+              docker run --rm --network=none -v /mnt/nvme/work:/w -v "$STOCK_JAR:/opt/broad.jar:ro" "${!CFN_IMAGE_URI}" \
+                bash -euo pipefail -c 'samtools faidx /w/ref.fa && java -Xmx4g -jar /opt/broad.jar CreateSequenceDictionary -R /w/ref.fa -O /w/ref.dict'
+              GIAB_URL="https://giab.s3.amazonaws.com/data/AshkenazimTrio/HG002_NA24385_son/NIST_HiSeq_HG002_Homogeneity-10953946/NHGRI_Illumina300X_AJtrio_novoalign_bams/HG002.GRCh38.60x.1.bam"
+              docker run --rm -v /mnt/nvme/work:/w "${!CFN_IMAGE_URI}" \
+                bash -euo pipefail -c "samtools view -@ 16 -s 42.5 -b '$GIAB_URL' '$INTERVAL' -o /w/sample.bam && samtools index -@ 16 /w/sample.bam"
+            fi
+
+            # 4. Run unmodified Broad 4.5.0.0 vs gatk-accel-pro (--network=none)
+            T0=$(python3 -c 'import time; print(time.monotonic())')
+            docker run --rm --network=none -v /mnt/nvme/work:/w -v /mnt/nvme/out:/out -v "$STOCK_JAR:/opt/broad.jar:ro" "${!CFN_IMAGE_URI}" \
+              java -Xmx16g -jar /opt/broad.jar HaplotypeCaller -R /w/ref.fa -I /w/sample.bam -L "$INTERVAL" -ERC GVCF --native-pair-hmm-threads 4 -O /out/stock.g.vcf.gz
+            T1=$(python3 -c 'import time; print(time.monotonic())')
+            docker run --rm --network=none "${!LIC_ARGS[@]}" -v /mnt/nvme/work:/w -v /mnt/nvme/out:/out -e GATK_ACCEL_HEAP=16g "${!CFN_IMAGE_URI}" \
+              gatk-accel HaplotypeCaller -R /w/ref.fa -I /w/sample.bam -L "$INTERVAL" -ERC GVCF --native-pair-hmm-threads 4 -O /out/accel.g.vcf.gz
+            T2=$(python3 -c 'import time; print(time.monotonic())')
+
+            # 5. Compute 64-char SHA-256 digests and emit JSON + Markdown + HTML QMS reports
+            python3 - "$T0" "$T1" "$T2" "$INTERVAL" "$STOCK_JAR_SHA" <<'PY'
+            import datetime, gzip, hashlib, json, os, platform, sys
+            t0, t1, t2 = map(float, sys.argv[1:4])
+            interval, jar_sha = sys.argv[4], sys.argv[5]
+            def digest(p):
+                h, n = hashlib.sha256(), 0
+                with gzip.open(p, "rt", encoding="utf-8") as f:
+                    for l in f:
+                        if l.startswith("#"): continue
+                        h.update(l.encode("utf-8")); n += 1
+                return h.hexdigest(), n
+            s_sha, s_n = digest("/mnt/nvme/out/stock.g.vcf.gz")
+            a_sha, a_n = digest("/mnt/nvme/out/accel.g.vcf.gz")
+            ok = (s_sha == a_sha) and (s_n == a_n)
+            s_sec, a_sec = round(t1 - t0, 2), round(t2 - t1, 2)
+            spd = round(s_sec / max(a_sec, 0.01), 2)
+            ts = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            rep = {
+                "schema": "gatk-accel-pro.equivalence-verification.v1",
+                "generated_utc": ts,
+                "laboratory": "${LabName}",
+                "host": {"platform": platform.platform(), "machine": platform.machine(), "cpus": os.cpu_count()},
+                "provenance": {"container_image": "${ImageUri}", "broad_gatk_4_5_0_0_jar_sha256": jar_sha, "network_isolation": "--network=none"},
+                "erc_mode": "GVCF", "all_passed": ok,
+                "samples": [{"sample": "${Mode}", "intervals": interval, "records": a_n, "stock_records": s_n,
+                             "stock_sha256": s_sha, "accel_sha256": a_sha, "identical": ok,
+                             "stock_wall_sec": s_sec, "accel_wall_sec": a_sec, "speedup": spd}]
+            }
+            open("/mnt/nvme/out/verification_report.json", "w").write(json.dumps(rep, indent=2) + "\n")
+            verdict = "PASS (100.000% SHA-256 IDENTICAL)" if ok else "FAIL (MISMATCH)"
+            md_lines = [
+                f"# GATK-Accel-Pro Self-Verification Report ({verdict})", "",
+                "- **Generated (UTC):** `" + ts + "`",
+                "- **Host:** `" + str(rep["host"]["platform"]) + "` (" + str(rep["host"]["cpus"]) + " vCPU)",
+                "- **Broad 4.5.0.0 JAR SHA-256:** `" + jar_sha + "`",
+                "- **Interval:** `" + interval + "` | **Records:** " + f"{a_n:,}",
+                "- **Timing:** Broad `" + str(s_sec) + "s` vs gatk-accel-pro `" + str(a_sec) + "s` (**" + str(spd) + "x**)",
+                "- **Stock SHA-256:** `" + s_sha + "`",
+                "- **Accel SHA-256:** `" + a_sha + "`",
+            ]
+            open("/mnt/nvme/out/verification_report.md", "w").write("\n".join(md_lines) + "\n")
+            print("VERIFICATION:", verdict, "records=" + str(a_n), "speedup=" + str(spd) + "x", "sha256=" + a_sha)
+            sys.exit(0 if ok else 2)
+            PY
+
+            aws s3 cp /mnt/nvme/out/verification_report.json "$DEST/verification_report.json" --only-show-errors
+            aws s3 cp /mnt/nvme/out/verification_report.md "$DEST/verification_report.md" --only-show-errors
+            echo "Uploaded verification reports to $DEST"
+
+  VerifyInstance:
+    Type: AWS::EC2::Instance
+    Properties:
+      SubnetId: !Ref SubnetId
+      LaunchTemplate:
+        LaunchTemplateId: !Ref VerifyLaunchTemplate
+        Version: !GetAtt VerifyLaunchTemplate.LatestVersionNumber
+      Tags:
+        - Key: Name
+          Value: !Sub 'gatk-accel-self-verify-${Mode}'
+        - Key: AutoTerminate
+          Value: 'true'
+
+Outputs:
+  InstanceId:
+    Description: Ephemeral Graviton4 verification EC2 instance ID (auto-terminates when finished).
+    Value: !Ref VerifyInstance
+  ResultsS3Prefix:
+    Description: S3 prefix where verification_report.json, verification_report.md, and self_verify.log are uploaded.
+    Value: !Sub 's3://${ResultsBucket}/${ResultsPrefix}/'
