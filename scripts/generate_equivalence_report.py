@@ -143,7 +143,7 @@ def main() -> None:
         "## Purpose & Regulatory Context",
         "",
         "This report documents risk-based software equivalence verification under CAP Molecular Pathology",
-        "change-control guidance (`MOL.34229` / `MOL.35815`), AMP/CAP NGS Bioinformatics Validation Guidelines",
+        "change-control requirements, AMP/CAP NGS Bioinformatics Validation Guidelines",
         "(Roy et al., *J Mol Diagn* 2018), and ISO 15189. Both unmodified Broad Institute GATK `4.5.0.0`",
         "and `CladeCall` were executed with identical clinical flags on previously validated BAMs.",
         "Uncompressed VCF/GVCF record bodies (`grep -v '^#' | sha256sum`) were compared byte-for-byte.",

@@ -362,7 +362,7 @@ td{{padding:7px 8px;border-bottom:1px solid #e2e8f0;vertical-align:top;}}
 </div>
 <table><thead><tr><th>Sample</th><th>Mode</th><th>Intervals</th><th class="num">Records</th><th class="num">Broad 4.5.0.0</th><th class="num">CladeCall</th><th class="num">Speedup</th><th>Status</th><th>64-Char Body SHA-256 (Stock == Accel)</th></tr></thead>
 <tbody>{''.join(html_rows)}</tbody></table>
-<p style="font-size:11px;color:#475569;">Verification method: <code>gzip -dc output.g.vcf.gz | grep -v '^#' | sha256sum</code>. Supports Lightweight Bit-Exact Equivalence Verification under CAP MOL.34229/MOL.35815, AMP/CAP (Roy et al., 2018), CLIA 42 CFR &sect;493.1253, and ISO 15189:2022, subject to Laboratory Director approval.</p>
+<p style="font-size:11px;color:#475569;">Verification method: <code>gzip -dc output.g.vcf.gz | grep -v '^#' | sha256sum</code> (header lines reviewed separately). Provides software equivalence evidence to support laboratory-directed revalidation under CLIA 42 CFR &sect;493.1253, AMP/CAP (Roy et al., 2018, Rec. 4, 14 &amp; 17), CAP Molecular Pathology requirements, and ISO 15189:2022 &sect;7.3; scope and clinical approval rest solely with the Laboratory Director.</p>
 <p style="font-size:12px;margin-top:24px;"><b>Laboratory Director Signature:</b> _______________________________ &nbsp;&nbsp; <b>Date:</b> _______________</p>
 </body></html>"""
 (out / "verification_report.html").write_text(doc_html, encoding="utf-8")
