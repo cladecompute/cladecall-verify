@@ -9,11 +9,11 @@
 
 # Hospital / Academic HPC Air-Gapped Slurm + Apptainer (.sif) Template
 # Convert OCI image once on a staging node:
-#   apptainer pull gatk-accel-pro_v1.0.0.sif docker://ghcr.io/cladecompute/gatk-accel-pro:v1.0.0
+#   apptainer pull cladecall_v1.0.0.sif docker://ghcr.io/cladecompute/cladecall:v1.0.0
 
 set -euo pipefail
 
-SIF="${SIF:-/shared/containers/gatk-accel-pro_v1.0.0.sif}"
+SIF="${SIF:-/shared/containers/cladecall_v1.0.0.sif}"
 LICENSE_FILE="${LICENSE_FILE:-/etc/gatk-accel/site.lic}"
 DATA_DIR="${DATA_DIR:-/scratch/clinical_wgs}"
 REF="${REF:-/data/Homo_sapiens_assembly38.fasta}"

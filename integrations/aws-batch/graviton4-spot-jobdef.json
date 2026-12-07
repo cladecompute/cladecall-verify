@@ -1,9 +1,9 @@
 {
-  "jobDefinitionName": "gatk-accel-pro-graviton4-wgs",
+  "jobDefinitionName": "cladecall-graviton4-wgs",
   "type": "container",
   "platformCapabilities": ["EC2"],
   "containerProperties": {
-    "image": "ghcr.io/cladecompute/gatk-accel-pro:v1.0.0",
+    "image": "ghcr.io/cladecompute/cladecall:v1.0.0",
     "resourceRequirements": [
       { "type": "VCPU", "value": "64" },
       { "type": "MEMORY", "value": "110000" }

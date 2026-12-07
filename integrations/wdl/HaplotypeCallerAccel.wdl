@@ -18,7 +18,7 @@ task HaplotypeCallerAccel {
     Int cpu = 64
     Int memory_gb = 64
     Int disk_gb = 200
-    String docker_image = "ghcr.io/cladecompute/gatk-accel-pro:v1.0.0"
+    String docker_image = "ghcr.io/cladecompute/cladecall:v1.0.0"
   }
 
   command <<<

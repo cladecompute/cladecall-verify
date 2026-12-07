@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 # =============================================================================
-# gatk-accel-pro — Customer Self-Verification Suite (Auditable, Zero-Trust)
+# CladeCall — Customer Self-Verification Suite (Auditable, Zero-Trust)
 #
 # Runs UNMODIFIED upstream Broad Institute GATK 4.5.0.0 side-by-side against
-# gatk-accel-pro (under --network=none), computes exact 64-character SHA-256
+# CladeCall (under --network=none), computes exact 64-character SHA-256
 # digests of uncompressed VCF/GVCF record bodies (excluding only '#' headers),
 # asserts 0 differences across every record, and outputs:
 #   1. verification_report.json  (compatible with /verify QMS PDF generator)
@@ -16,14 +16,14 @@
 #        ./scripts/self_verify_suite.sh \
 #          --giab-chr20 \
 #          --lab-name "Your Clinical Lab" \
-#          --image ghcr.io/cladecompute/gatk-accel-pro:v1.0.0 \
+#          --image ghcr.io/cladecompute/cladecall:v1.0.0 \
 #          --license /etc/gatk-accel/eval.lic \
 #          --out-dir ./verification_dossier
 #
 #   B) Air-gapped customer BAM verification (--network=none, zero PHI egress):
 #        ./scripts/self_verify_suite.sh \
 #          --lab-name "Your Clinical Lab" \
-#          --image ghcr.io/cladecompute/gatk-accel-pro:v1.0.0 \
+#          --image ghcr.io/cladecompute/cladecall:v1.0.0 \
 #          --stock-jar /opt/broad/gatk-package-4.5.0.0-local.jar \
 #          --license /etc/gatk-accel/eval.lic \
 #          --reference /data/Homo_sapiens_assembly38.fasta \
@@ -34,7 +34,7 @@
 set -euo pipefail
 
 LAB_NAME="Clinical Genomics Verification Lab"
-IMAGE="${GATK_ACCEL_IMAGE:-ghcr.io/cladecompute/gatk-accel-pro:v1.0.0}"
+IMAGE="${GATK_ACCEL_IMAGE:-ghcr.io/cladecompute/cladecall:v1.0.0}"
 LICENSE_FILE="${GATK_ACCEL_LICENSE_FILE:-}"
 STOCK_JAR=""
 REFERENCE=""
@@ -78,7 +78,7 @@ WORK_DIR="$OUT_DIR/_work"
 mkdir -p "$WORK_DIR"
 
 echo "=============================================================================="
-echo " gatk-accel-pro Customer Self-Verification Suite"
+echo " CladeCall Customer Self-Verification Suite"
 echo " Lab       : $LAB_NAME"
 echo " Image     : $IMAGE"
 echo " Output    : $OUT_DIR"
@@ -156,8 +156,8 @@ REF_DIR="$(dirname "$REFERENCE")"
 REF_BASE="$(basename "$REFERENCE")"
 IMAGE_DIGEST="$(docker image inspect --format='{{index .RepoDigests 0}}' "$IMAGE" 2>/dev/null || docker image inspect --format='{{.Id}}' "$IMAGE")"
 
-# 4. Run head-to-head unmodified Broad GATK 4.5.0.0 vs gatk-accel-pro (--network=none)
-echo "[4/5] Running head-to-head Broad GATK 4.5.0.0 vs gatk-accel-pro (--network=none)..."
+# 4. Run head-to-head unmodified Broad GATK 4.5.0.0 vs CladeCall (--network=none)
+echo "[4/5] Running head-to-head Broad GATK 4.5.0.0 vs CladeCall (--network=none)..."
 RESULTS_TSV="$WORK_DIR/results.tsv"
 printf "sample\tbam\terc\tintervals\tstock_records\taccel_records\tstock_sha256\taccel_sha256\tidentical\tstock_sec\taccel_sec\tspeedup\n" > "$RESULTS_TSV"
 
@@ -194,7 +194,7 @@ for BAM_IN in "${BAMS[@]}"; do
   T1=$(python3 -c 'import time; print(time.monotonic())')
   STOCK_SEC=$(python3 -c "print(f'{$T1 - $T0:.2f}')")
 
-  echo "  -> Running gatk-accel-pro on $SAMPLE_ID (-ERC $ERC_MODE, --network=none)..."
+  echo "  -> Running CladeCall on $SAMPLE_ID (-ERC $ERC_MODE, --network=none)..."
   T2=$(python3 -c 'import time; print(time.monotonic())')
   docker run --rm --network=none \
     "${DOCKER_LIC_ARGS[@]}" \
@@ -283,7 +283,7 @@ with open(tsv_path, newline="", encoding="utf-8") as f:
         })
 
 report = {
-    "schema": "gatk-accel-pro.equivalence-verification.v1",
+    "schema": "cladecall.equivalence-verification.v1",
     "generated_utc": ts,
     "laboratory": lab,
     "host": {
@@ -307,7 +307,7 @@ report = {
 
 verdict = "PASS (100.000% SHA-256 BIT-IDENTICAL — 0 DIFFS)" if all_passed else "FAIL (MISMATCH DETECTED)"
 md = [
-    "# GATK-Accel-Pro — Self-Verification Equivalence Report",
+    "# CladeCall — Self-Verification Equivalence Report",
     "",
     f"- **Verdict:** **{verdict}**",
     f"- **Laboratory:** {lab}",
@@ -316,7 +316,7 @@ md = [
     f"- **Container Digest:** `{digest}` (`--network=none`)",
     f"- **Unmodified Broad GATK 4.5.0.0 JAR SHA-256:** `{jar_sha}`",
     "",
-    "| Sample | Mode | Intervals | Records | Broad 4.5.0.0 | gatk-accel-pro | Speedup | Status | Identical 64-Char Body SHA-256 |",
+    "| Sample | Mode | Intervals | Records | Broad 4.5.0.0 | CladeCall | Speedup | Status | Identical 64-Char Body SHA-256 |",
     "|---|---|---|---:|---:|---:|---:|---|---|",
 ]
 html_rows = []
@@ -338,7 +338,7 @@ for s in samples:
 (out / "verification_report.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 
 doc_html = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/>
-<title>GATK-Accel-Pro Self-Verification Report — {html.escape(lab)}</title>
+<title>CladeCall Self-Verification Report — {html.escape(lab)}</title>
 <style>
 body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;margin:32px;color:#0f172a;font-size:13px;line-height:1.5;}}
 .hdr{{background:#0b2545;color:#fff;padding:18px 22px;border-radius:8px;display:flex;justify-content:space-between;align-items:center;}}
@@ -360,7 +360,7 @@ td{{padding:7px 8px;border-bottom:1px solid #e2e8f0;vertical-align:top;}}
 <b>Container Digest:</b> <span class="mono">{html.escape(digest)}</span> (<span class="mono">--network=none</span>)<br/>
 <b>Unmodified Broad GATK 4.5.0.0 JAR SHA-256:</b> <span class="mono">{html.escape(jar_sha)}</span>
 </div>
-<table><thead><tr><th>Sample</th><th>Mode</th><th>Intervals</th><th class="num">Records</th><th class="num">Broad 4.5.0.0</th><th class="num">gatk-accel-pro</th><th class="num">Speedup</th><th>Status</th><th>64-Char Body SHA-256 (Stock == Accel)</th></tr></thead>
+<table><thead><tr><th>Sample</th><th>Mode</th><th>Intervals</th><th class="num">Records</th><th class="num">Broad 4.5.0.0</th><th class="num">CladeCall</th><th class="num">Speedup</th><th>Status</th><th>64-Char Body SHA-256 (Stock == Accel)</th></tr></thead>
 <tbody>{''.join(html_rows)}</tbody></table>
 <p style="font-size:11px;color:#475569;">Verification method: <code>gzip -dc output.g.vcf.gz | grep -v '^#' | sha256sum</code>. Supports Lightweight Bit-Exact Equivalence Verification under CAP MOL.34229/MOL.35815, AMP/CAP (Roy et al., 2018), CLIA 42 CFR &sect;493.1253, and ISO 15189:2022, subject to Laboratory Director approval.</p>
 <p style="font-size:12px;margin-top:24px;"><b>Laboratory Director Signature:</b> _______________________________ &nbsp;&nbsp; <b>Date:</b> _______________</p>
