@@ -20,7 +20,7 @@ Measured live on a single AWS Graviton4 `c8gd.16xlarge` (64 vCPU, NVMe, `us-east
 | **Full 30× GRCh38 WGS `BAM → GVCF` (2.92 Gb, BWA-MEM `-Y`)** | ~66.6 min est. (8.31× parity) | **8.01 min** | **~8.3×** | `$0.12` Spot / `$0.42` On-Demand |
 | **Full Turnkey 30× GRCh38 WGS `FASTQ → GVCF` (89 GB HG002)** | Broad Terra WARP ~$5.23 Spot | **20.90 min** | **94% cheaper** | `$0.30` Spot / `$1.09` On-Demand (`--network=none`) |
 
-Full 64-character SHA-256 digests, S3 input URIs (`s3://broad-references/...`, `s3://giab/...`), per-shard latency distributions, and CAP/CLIA Laboratory Director sign-off tables are published in [`docs/GATK-Accel-Pro-Validation-Report-HG002-GRCh38.pdf`](docs/GATK-Accel-Pro-Validation-Report-HG002-GRCh38.pdf).
+Full 64-character SHA-256 digests, S3 input URIs (`s3://broad-references/...`, `s3://giab/...`), per-shard latency distributions, and CAP/CLIA Laboratory Director sign-off tables are published in [`docs/CladeCall-Validation-Report-HG002-GRCh38.pdf`](docs/CladeCall-Validation-Report-HG002-GRCh38.pdf).
 
 ---
 
@@ -58,9 +58,9 @@ Deploy [`aws/CLOUDFORMATION_SELF_VERIFY_GRAVITON4.yaml`](aws/CLOUDFORMATION_SELF
 
 ## Published Technical & Regulatory Documentation
 
-- **[HG002 GRCh38 Audit-Grade Validation Report (PDF)](docs/GATK-Accel-Pro-Validation-Report-HG002-GRCh38.pdf)** — Exact AWS provenance, 64-char SHA-256 digests, shard histograms, CAP/CLIA sign-off sheet.
-- **[Clinical Validation & CAP/AMP Equivalence Brief (PDF)](docs/GATK-Accel-Pro-Clinical-Validation-Brief.pdf)** — Lightweight verification pathway under CAP `MOL.34229`/`MOL.35815`, CLIA `42 CFR §493.1253`, and ISO 15189:2022.
-- **[Technical Architecture Whitepaper (PDF)](docs/GATK-Accel-Pro-Technical-Whitepaper.pdf)** — Native Rust JNI assembly, ARM64 NEON & x86_64 AVX-512 PairHMM/SW, 401-shard hotspot balancing, and MIT/BSD Stage 1 (`bwa-mem3` + `dupblaster` + `mako`).
+- **[HG002 GRCh38 Audit-Grade Validation Report (PDF)](docs/CladeCall-Validation-Report-HG002-GRCh38.pdf)** — Exact AWS provenance, 64-char SHA-256 digests, shard histograms, CAP/CLIA sign-off sheet.
+- **[Clinical Validation & CAP/AMP Equivalence Brief (PDF)](docs/CladeCall-Clinical-Validation-Brief.pdf)** — Lightweight verification pathway under CAP `MOL.34229`/`MOL.35815`, CLIA `42 CFR §493.1253`, and ISO 15189:2022.
+- **[Technical Architecture Whitepaper (PDF)](docs/CladeCall-Technical-Whitepaper.pdf)** — Native Rust JNI assembly, ARM64 NEON & x86_64 AVX-512 PairHMM/SW, 401-shard hotspot balancing, and MIT/BSD Stage 1 (`bwa-mem3` + `dupblaster` + `mako`).
 - **[Third-Party Open-Source License Notices](THIRD_PARTY_LICENSES.txt)** — Complete permissive dependency ledger (zero GPLv3 bioinformatics binaries).
 
 ---
