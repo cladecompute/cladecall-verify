@@ -321,7 +321,7 @@ Resources:
                              "stock_wall_sec": s_sec, "accel_wall_sec": a_sec, "speedup": spd}]
             }
             open("/mnt/nvme/out/verification_report.json", "w").write(json.dumps(rep, indent=2) + "\n")
-            verdict = "PASS (100.000% SHA-256 IDENTICAL)" if ok else "FAIL (MISMATCH)"
+            verdict = "PASS (0 RECORD-BODY DIFFS)" if ok else "FAIL (MISMATCH)"
             md_lines = [
                 f"# CladeCall Self-Verification Report ({verdict})", "",
                 "- **Generated (UTC):** `" + ts + "`",
