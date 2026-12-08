@@ -1,0 +1,1 @@
+Pulled CladeCall v1.1.2 ARM64 image: <AWS_ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/cladecall@sha256:99b410b38171a9af7c169b89ee9a28068398af56aaf77e94a54813b77a4d28b8

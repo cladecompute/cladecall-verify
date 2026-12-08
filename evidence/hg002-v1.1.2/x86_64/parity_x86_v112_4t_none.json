@@ -1,0 +1,26 @@
+{
+  "label_a": "broad47_gkl_f64_4t_none",
+  "label_b": "cladecall_v112_fgkl_f64_4t_none",
+  "records_a": 16935,
+  "records_b": 16935,
+  "sha256_a": "3b7b973bbff7edd64cfd39648f493f0844fbb5fd1575841db7f4acf66af0e870",
+  "sha256_b": "3b7b973bbff7edd64cfd39648f493f0844fbb5fd1575841db7f4acf66af0e870",
+  "body_identical": true,
+  "body_diff_lines": 0,
+  "diff_summary": {
+    "gt_diffs": 0,
+    "qual_diffs": 0,
+    "gq_diffs": 0,
+    "ad_diffs": 0,
+    "alt_diffs": 0,
+    "info_diffs": 0,
+    "nonref_pl_only": 0,
+    "refblock_dp_only": 0,
+    "qd_only": 0,
+    "other": 0,
+    "max_pl_delta": 0
+  },
+  "structural_header_identical": true,
+  "structural_header_diff": [],
+  "body_diff_examples": []
+}

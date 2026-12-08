@@ -1,0 +1,22 @@
+{
+  "mode": "position_keyed",
+  "label_a": "broad47_chr20_10m_none",
+  "label_b": "cladecall_v112_chr20_10m_none",
+  "records_a": 16935,
+  "records_b": 16935,
+  "sha256_a": "3b7b973bbff7edd64cfd39648f493f0844fbb5fd1575841db7f4acf66af0e870",
+  "sha256_b": "3b7b973bbff7edd64cfd39648f493f0844fbb5fd1575841db7f4acf66af0e870",
+  "structural_header_identical": true,
+  "shared_keys": 16935,
+  "shared_byte_identical": 16935,
+  "shared_qd_only_diff": 0,
+  "shared_same_gt_other_diff": 0,
+  "shared_gt_diff": 0,
+  "only_in_a_count": 0,
+  "only_in_b_count": 0,
+  "only_in_a_records": [],
+  "only_in_b_records": [],
+  "gt_diff_examples": [],
+  "same_gt_other_examples": [],
+  "qd_only_examples": []
+}

@@ -1,0 +1,745 @@
+Dec-08 16:42:29.348 [main] DEBUG nextflow.cli.Launcher - $> nextflow run nf-core/sarek -r 3.12.0 -profile docker -c /work/scripts/nf-core-sarek.config -params-file /work/sarek/params.json
+Dec-08 16:42:29.393 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 26.10.7
+Dec-08 16:42:29.423 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/.nextflow/plugins; core-plugins: nf-agent-pi@0.6.0,nf-agent@0.2.0,nf-amazon@3.12.1,nf-azure@1.24.5,nf-cloudcache@0.6.2,nf-codecommit@0.6.1,nf-console@1.3.1,nf-google@1.29.1,nf-k8s@1.6.2,nf-seqera@0.26.3,nf-tower@1.32.2,nf-wave@1.22.7
+Dec-08 16:42:29.443 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Dec-08 16:42:29.444 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Dec-08 16:42:29.446 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.14.1 in 'deployment' mode
+Dec-08 16:42:29.463 [main] DEBUG nextflow.util.RetryConfig - Missing nextflow session - using default retry config
+Dec-08 16:42:29.554 [main] DEBUG nextflow.plugin.PluginUpdater - Using plugin repository: HttpPluginRepository [registry]; url=https://registry.nextflow.io/api
+Dec-08 16:42:29.559 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Dec-08 16:42:29.567 [main] DEBUG nextflow.scm.ProviderConfig - Using SCM config path: /.nextflow/scm
+Dec-08 16:42:29.583 [main] DEBUG nextflow.scm.AssetManager - Selecting multi-revision strategy
+Dec-08 16:42:29.631 [main] DEBUG nextflow.scm.RepositoryFactory - Found Git repository result: [RepositoryFactory]
+Dec-08 16:42:29.643 [main] INFO  nextflow.cli.CmdRun - Pulling nf-core/sarek:3.12.0 ...
+Dec-08 16:42:29.646 [main] DEBUG nextflow.scm.RepositoryProvider - Request [credentials -:-] -> https://api.github.com/repos/nf-core/sarek/contents/nextflow.config?ref=3.12.0
+Dec-08 16:42:29.913 [main] DEBUG nextflow.config.ConfigParserFactory - Using config parser v2
+Dec-08 16:42:30.440 [main] DEBUG nextflow.scm.RepositoryProvider - Request [credentials -:-] -> https://api.github.com/repos/nf-core/sarek/contents/main.nf?ref=3.12.0
+Dec-08 16:42:30.552 [main] DEBUG nextflow.scm.RepositoryProvider - Request [credentials -:-] -> https://api.github.com/repos/nf-core/sarek
+Dec-08 16:42:30.724 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Pulling bare repo for nf-core/sarek -- Using remote clone url: https://github.com/nf-core/sarek.git
+Dec-08 16:42:40.956 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetching (updating) bare repo for nf-core/sarek [revision: 3.12.0]
+Dec-08 16:42:41.050 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Pulling nf-core/sarek -- Using remote clone url: /.nextflow/assets/.repos/nf-core/sarek/bare
+Dec-08 16:42:41.331 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/2.5 <- refs/tags/2.5 => NEW (old=0000000000000000000000000000000000000000, new=c5fc54788bdd5b8a0d39dba9d93a039a564f0e4b)
+Dec-08 16:42:41.332 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/2.5.1 <- refs/tags/2.5.1 => NEW (old=0000000000000000000000000000000000000000, new=05c6e0b63251af83b9e7d5b259cec9e679fccf57)
+Dec-08 16:42:41.332 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/2.5.2 <- refs/tags/2.5.2 => NEW (old=0000000000000000000000000000000000000000, new=5c30fd821ab7cdf27fd4105464a1fba5eabdfcd5)
+Dec-08 16:42:41.332 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/2.6 <- refs/tags/2.6 => NEW (old=0000000000000000000000000000000000000000, new=75fe254f0b5d93d1f3f0173f2163afa83686f6fd)
+Dec-08 16:42:41.332 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/2.6.1 <- refs/tags/2.6.1 => NEW (old=0000000000000000000000000000000000000000, new=bce378e09de25bb26c388b917f93f84806d3ba27)
+Dec-08 16:42:41.332 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/2.7 <- refs/tags/2.7 => NEW (old=0000000000000000000000000000000000000000, new=7ccfb36509d8380946c048065129b29d69c8443b)
+Dec-08 16:42:41.332 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/2.7.1 <- refs/tags/2.7.1 => NEW (old=0000000000000000000000000000000000000000, new=68b9930a74962f3c42eee71f51e6dd2646269199)
+Dec-08 16:42:41.332 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/2.7.2 <- refs/tags/2.7.2 => NEW (old=0000000000000000000000000000000000000000, new=e8f56e5bbb6f8a34793a6b5a2945981eb43090aa)
+Dec-08 16:42:41.332 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.0 <- refs/tags/3.0 => NEW (old=0000000000000000000000000000000000000000, new=5bb160ddb2cee50c811585e450b16cba13c95a02)
+Dec-08 16:42:41.332 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.0.1 <- refs/tags/3.0.1 => NEW (old=0000000000000000000000000000000000000000, new=ad2b34f39fead34d7a09051e67506229e827e892)
+Dec-08 16:42:41.332 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.0.2 <- refs/tags/3.0.2 => NEW (old=0000000000000000000000000000000000000000, new=bcd7bf9cb98cddec27bb54fb47ee122c09388c02)
+Dec-08 16:42:41.332 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.1 <- refs/tags/3.1 => NEW (old=0000000000000000000000000000000000000000, new=0b7f0e2b6f0be7053838ba1884b2eb03e9f83f9e)
+Dec-08 16:42:41.332 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.1.1 <- refs/tags/3.1.1 => NEW (old=0000000000000000000000000000000000000000, new=96749f742197e828f4632cc2a7481190e7f642ac)
+Dec-08 16:42:41.332 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.1.2 <- refs/tags/3.1.2 => NEW (old=0000000000000000000000000000000000000000, new=c87f4eb694a7183e4f99c70fca0f1d4e91750b33)
+Dec-08 16:42:41.332 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.10.0 <- refs/tags/3.10.0 => NEW (old=0000000000000000000000000000000000000000, new=8ccac7ad37b05dd792447763bf9671b719824587)
+Dec-08 16:42:41.332 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.11.0 <- refs/tags/3.11.0 => NEW (old=0000000000000000000000000000000000000000, new=6e9b164daa2a54c98f7dda538645d340c561ac24)
+Dec-08 16:42:41.332 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.12.0 <- refs/tags/3.12.0 => NEW (old=0000000000000000000000000000000000000000, new=786a11bb4f989751d1c4bb87908ffc6096635ff3)
+Dec-08 16:42:41.332 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.2.0 <- refs/tags/3.2.0 => NEW (old=0000000000000000000000000000000000000000, new=71fac185a93e7f31213ca77610a05b7f1489a31e)
+Dec-08 16:42:41.332 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.2.1 <- refs/tags/3.2.1 => NEW (old=0000000000000000000000000000000000000000, new=6c0d335e17fb4406f527540631da7b26a5fe1464)
+Dec-08 16:42:41.332 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.2.2 <- refs/tags/3.2.2 => NEW (old=0000000000000000000000000000000000000000, new=6ec8c1c945fb132adf152e196053bd7f72f1dfdc)
+Dec-08 16:42:41.332 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.2.3 <- refs/tags/3.2.3 => NEW (old=0000000000000000000000000000000000000000, new=ed1cc8499366dcefea216fe37e36c6189537d57b)
+Dec-08 16:42:41.332 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.3.0 <- refs/tags/3.3.0 => NEW (old=0000000000000000000000000000000000000000, new=1a263a2bac181199317217afc8d2fafba9c3e0df)
+Dec-08 16:42:41.332 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.3.1 <- refs/tags/3.3.1 => NEW (old=0000000000000000000000000000000000000000, new=59026dc07633edb83aab3bfb2f65f79db38437a1)
+Dec-08 16:42:41.332 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.3.2 <- refs/tags/3.3.2 => NEW (old=0000000000000000000000000000000000000000, new=f034b737630972e90aeae851e236f9d4292b9a4f)
+Dec-08 16:42:41.333 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.4.0 <- refs/tags/3.4.0 => NEW (old=0000000000000000000000000000000000000000, new=6aeac929c924ba382baa42a0fe969b4e0e753ca9)
+Dec-08 16:42:41.333 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.4.1 <- refs/tags/3.4.1 => NEW (old=0000000000000000000000000000000000000000, new=ea88402912c329b4fd234ad07294ce05bbd2590c)
+Dec-08 16:42:41.333 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.4.2 <- refs/tags/3.4.2 => NEW (old=0000000000000000000000000000000000000000, new=b5b766d3b4ac89864f2fa07441cdc8844e70a79e)
+Dec-08 16:42:41.333 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.4.3 <- refs/tags/3.4.3 => NEW (old=0000000000000000000000000000000000000000, new=e92242ead3dff8e24e13adbbd81bfbc0b6862e4c)
+Dec-08 16:42:41.333 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.4.4 <- refs/tags/3.4.4 => NEW (old=0000000000000000000000000000000000000000, new=5cc30494a6b8e7e53be64d308b582190ca7d2585)
+Dec-08 16:42:41.333 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.5.0 <- refs/tags/3.5.0 => NEW (old=0000000000000000000000000000000000000000, new=ae4dd11acc8b7e13fd6d4d45a92ff29a8e2b958d)
+Dec-08 16:42:41.333 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.5.1 <- refs/tags/3.5.1 => NEW (old=0000000000000000000000000000000000000000, new=5fe5cdff171e3baed603b3990cab7f7fd3fcb992)
+Dec-08 16:42:41.333 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.6.0 <- refs/tags/3.6.0 => NEW (old=0000000000000000000000000000000000000000, new=08887a88b66d24167db6633d022a939b1499e199)
+Dec-08 16:42:41.333 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.6.1 <- refs/tags/3.6.1 => NEW (old=0000000000000000000000000000000000000000, new=9b85c0f04b5d7f279f407125a8cad6bcc2d801f5)
+Dec-08 16:42:41.333 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.7.0 <- refs/tags/3.7.0 => NEW (old=0000000000000000000000000000000000000000, new=185ab6e35c1ace1e691d8634eb246e955bdf68c6)
+Dec-08 16:42:41.333 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.7.1 <- refs/tags/3.7.1 => NEW (old=0000000000000000000000000000000000000000, new=20f41d1ce8b7ba296ee22adc71fe2da2ebcae93f)
+Dec-08 16:42:41.333 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.8.0 <- refs/tags/3.8.0 => NEW (old=0000000000000000000000000000000000000000, new=e9f175045340f34be9f273ca5a543d08ab90c661)
+Dec-08 16:42:41.333 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.8.1 <- refs/tags/3.8.1 => NEW (old=0000000000000000000000000000000000000000, new=4bd2948f98c5bf7b785c91cf6708fffccab25467)
+Dec-08 16:42:41.333 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: nf-core/sarek [revision: 3.12.0]: refs/tags/3.9.0 <- refs/tags/3.9.0 => NEW (old=0000000000000000000000000000000000000000, new=b97952e5bac68d5deb93d4a3349a45f146be9830)
+Dec-08 16:42:41.606 [main] INFO  nextflow.cli.CmdRun -  downloaded from https://github.com/nf-core/sarek.git
+Dec-08 16:42:41.623 [main] DEBUG nextflow.config.ConfigCmdAdapter - Found config base: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/nextflow.config
+Dec-08 16:42:41.625 [main] DEBUG nextflow.config.ConfigCmdAdapter - User config file: /work/scripts/nf-core-sarek.config
+Dec-08 16:42:41.626 [main] DEBUG nextflow.config.ConfigCmdAdapter - Parsing config file: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/nextflow.config
+Dec-08 16:42:41.626 [main] DEBUG nextflow.config.ConfigCmdAdapter - Parsing config file: /work/scripts/nf-core-sarek.config
+Dec-08 16:42:41.627 [main] DEBUG nextflow.config.ConfigParserFactory - Using config parser v2
+Dec-08 16:42:41.629 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `docker`
+Dec-08 16:42:43.003 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `docker`
+Dec-08 16:42:43.021 [main] DEBUG nextflow.config.ConfigBuilder - Available config profiles: [debug, conda, mamba, docker, arm64, emulate_amd64, singularity, podman, shifter, charliecloud, apptainer, wave, gpu, spark, test, test_aws, test_full, test_full_aws, test_full_germline, test_full_germline_aws, test_full_germline_ncbench_agilent, mutect, abims, adcra, alice, alliance_canada, apollo, arcc, awsbatch, azurebatch, bi, bigpurple, bih, binac2, biohpc_gen, biowulf, bluebear, cambridge, cannon, cbe, ccga_dx, ccga_cau, ceci_dragon2, ceci_nic5, cedars, ceres, cfc, cfc_dev, charite, cheaha, computerome, create, crg, crick, cropdiversityhpc, crukmi, csiro_petrichor, czbiohub_aws, daisybio, denbi_qbic, dkfz, dirac, ebc, eddie, ebi_codon, ebi_codon_slurm, einstein, embl_hd, engaging, ethz_euler, eva, eva_grace, fgcz, fred_hutch, fsu_draco, fub_curta, genotoul, genouest, giga, gis, googlebatch, hasta, hazel, hki_genie, hypatia, humantechnopole, icr_alma, ifb_core, imb, imperial, incliva, ipop_up, iris, janelia, jax, jex, unsw_katana, ku_sund_danhead, kaust, kelvin2, ki_luria, leicester, lovelace, lrz_cm4, lugh, m3c, maestro, mahuika, mana, marjorie, marvin, mccleary, mcw_rcc, medair, mjolnir_globe, mpcdf, mpcdf_viper, mssm, munin, naiss, nci_gadi, nu_genomics, nygc, nyu_hpc, oist, palmetto, pasteur, pawsey_setonix, pdc_kth, phoenix, psmn, purdue_bell, purdue_gautschi, purdue_negishi, qmul_apocrita, rki, rosalind, rosalind_uge, roslin, saga_sigma2, sage, sahmri, sanger, ilifu, seadragon, seattlechildrens, seawulf, seg_globe, self_hosted_runner, shu_bmrc, snellius, stjude, tes, tigem, tubingen_apg, tufts, tuos_stanage, ucd_sonic, ucl_cscluster, ucl_myriad, uct_hpc, uge, unc_lccc, unc_longleaf, unibe_ibu, unity, uod_hpc, uppmax, utd_juno, uw_hyak_pedslabs, uzh, uzl_omics, vai, verily_workbench, vsc_calcua, vsc_kul_uhasselt, vsc_ugent, vt_arc, wehi, xanadu, york_viking, icr_davros]
+Dec-08 16:42:43.038 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins declared=[nf-core-utils@0.4.0, nf-fgbio@1.0.0, nf-prov@1.7.0, nf-schema@2.7.2]
+Dec-08 16:42:43.038 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Dec-08 16:42:43.038 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[nf-core-utils@0.4.0, nf-fgbio@1.0.0, nf-prov@1.7.0, nf-schema@2.7.2]
+Dec-08 16:42:43.309 [main] DEBUG n.plugin.HttpPluginRepository - Registry request: https://registry.nextflow.io/api/v1/plugins/dependencies?plugins=nf-core-utils%400.4.0%2Cnf-fgbio%401.0.0%2Cnf-prov%401.7.0%2Cnf-schema%402.7.2&nextflowVersion=26.10.7
+- code: 200
+- body: {"plugins":[{"id":"nf-core-utils","releases":[{"version":"0.4.0","url":"https://registry.nextflow.io/api/v1/plugins/nf-core-utils/0.4.0/download/nf-core-utils-0.4.0.zip","date":"2025-10-31T10:26:21.611196Z","sha512sum":"9b3318b298b972120979bd49dffa83861f207285d3c9b248e25823cc1b5713caae4d7ec3e07fa1cefa389c8b717211df50697b2bca2f52fee24ebb168b216c1f","requires":">=25.10.0","dependsOn":[],"status":"PUBLISHED"}],"projectUrl":"https://github.com/nf-core/nf-core-utils","provider":"nf-core"},{"id":"nf-fgbio","releases":[{"version":"1.0.0","url":"https://registry.nextflow.io/api/v1/plugins/nf-fgbio/1.0.0/download/nf-fgbio-1.0.0.zip","date":"2025-05-17T09:00:00.130986Z","sha512sum":"a5987c72f52831e0fb0b4cf5ba8d7a3376ce983111be55b393e6e49aa5c65fa000186ffbfe35fd48393eb47a55bd57b5f0a7fdb1e0b7403fcb86be1f99aa6f7c","requires":">=22.10.2","dependsOn":[],"status":"PUBLISHED"}],"projectUrl":"https://github.com/fulcrumgenomics/nf-fgbio","provider":"Fulcrum Genomics"},{"id":"nf-prov","releases":[{"version":"1.7.0","url":"https://registry.nextflow.io/api/v1/plugins/nf-prov/1.7.0/download/nf-prov-1.7.0.zip","date":"2026-01-05T15:55:06.837997Z","sha512sum":"aea3cd0c9cbf49dd2bb346c3f10c191c6c4d5b4a08ca4868b93118fdadd73bd1c277f8b9d9840c23e9699e462a1f44f85c89af0fd68a65def58e9d15205b66f6","requires":">=25.10.0","dependsOn":[],"status":"PUBLISHED"}],"projectUrl":"https://github.com/nextflow-io/nf-prov","provider":"nextflow"},{"id":"nf-schema","releases":[{"version":"2.7.2","url":"https://registry.nextflow.io/api/v1/plugins/nf-schema/2.7.2/download/nf-schema-2.7.2.zip","date":"2026-04-17T14:29:04.88809Z","sha512sum":"40cf8669c81bda21a0914d985874b0546f23c430fa5dc60e88a82c17252892d4b447e12746febbbdba49eff04adc1a8007b88549e45a3c6d346a9f64a4049ddb","requires":">=25.10.0","dependsOn":[],"status":"PUBLISHED"}],"projectUrl":"https://github.com/nextflow-io/nf-schema","provider":"nextflow-io"}]}
+Dec-08 16:42:43.334 [main] DEBUG nextflow.plugin.PluginUpdater - Installing plugin nf-core-utils version: 0.4.0
+Dec-08 16:42:43.337 [main] INFO  nextflow.plugin.PluginUpdater - Downloading plugin nf-core-utils@0.4.0
+Dec-08 16:42:43.728 [main] INFO  org.pf4j.util.FileUtils - Expanded plugin zip 'nf-core-utils-0.4.0.zip' in 'nf-core-utils-0.4.0'
+Dec-08 16:42:43.732 [main] INFO  org.pf4j.AbstractPluginManager - Plugin 'nf-core-utils@0.4.0' resolved
+Dec-08 16:42:43.732 [main] INFO  org.pf4j.AbstractPluginManager - Start plugin 'nf-core-utils@0.4.0'
+Dec-08 16:42:43.735 [main] DEBUG nextflow.plugin.BasePlugin - Plugin started nf-core-utils@0.4.0
+Dec-08 16:42:43.735 [main] DEBUG nextflow.plugin.PluginUpdater - Installing plugin nf-fgbio version: 1.0.0
+Dec-08 16:42:43.735 [main] INFO  nextflow.plugin.PluginUpdater - Downloading plugin nf-fgbio@1.0.0
+Dec-08 16:42:44.580 [main] INFO  org.pf4j.util.FileUtils - Expanded plugin zip 'nf-fgbio-1.0.0.zip' in 'nf-fgbio-1.0.0'
+Dec-08 16:42:44.582 [main] INFO  org.pf4j.AbstractPluginManager - Plugin 'nf-fgbio@1.0.0' resolved
+Dec-08 16:42:44.582 [main] INFO  org.pf4j.AbstractPluginManager - Start plugin 'nf-fgbio@1.0.0'
+Dec-08 16:42:44.589 [main] DEBUG nextflow.plugin.BasePlugin - Plugin started nf-fgbio@1.0.0
+Dec-08 16:42:44.589 [main] DEBUG nextflow.plugin.PluginUpdater - Installing plugin nf-prov version: 1.7.0
+Dec-08 16:42:44.590 [main] INFO  nextflow.plugin.PluginUpdater - Downloading plugin nf-prov@1.7.0
+Dec-08 16:42:44.949 [main] INFO  org.pf4j.util.FileUtils - Expanded plugin zip 'nf-prov-1.7.0.zip' in 'nf-prov-1.7.0'
+Dec-08 16:42:44.950 [main] INFO  org.pf4j.AbstractPluginManager - Plugin 'nf-prov@1.7.0' resolved
+Dec-08 16:42:44.950 [main] INFO  org.pf4j.AbstractPluginManager - Start plugin 'nf-prov@1.7.0'
+Dec-08 16:42:44.951 [main] DEBUG nextflow.plugin.BasePlugin - Plugin started nf-prov@1.7.0
+Dec-08 16:42:44.951 [main] DEBUG nextflow.plugin.PluginUpdater - Installing plugin nf-schema version: 2.7.2
+Dec-08 16:42:44.952 [main] INFO  nextflow.plugin.PluginUpdater - Downloading plugin nf-schema@2.7.2
+Dec-08 16:42:45.299 [main] INFO  org.pf4j.util.FileUtils - Expanded plugin zip 'nf-schema-2.7.2.zip' in 'nf-schema-2.7.2'
+Dec-08 16:42:45.300 [main] INFO  org.pf4j.AbstractPluginManager - Plugin 'nf-schema@2.7.2' resolved
+Dec-08 16:42:45.300 [main] INFO  org.pf4j.AbstractPluginManager - Start plugin 'nf-schema@2.7.2'
+Dec-08 16:42:45.302 [main] DEBUG nextflow.plugin.BasePlugin - Plugin started nf-schema@2.7.2
+Dec-08 16:42:45.307 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /.nextflow/secrets/store.json
+Dec-08 16:42:45.309 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [LocalSecretsProvider] - activable => LocalSecretsProvider
+Dec-08 16:42:45.309 [main] DEBUG nextflow.cli.CmdRun - Launching `https://github.com/nf-core/sarek` [jolly_rutherford] - revision: 786a11bb4f [3.12.0]
+Dec-08 16:42:45.383 [main] DEBUG nextflow.Session - Session UUID: ac80c69a-5759-4275-92ff-690f3f874ea4
+Dec-08 16:42:45.384 [main] DEBUG nextflow.Session - Run name: jolly_rutherford
+Dec-08 16:42:45.384 [main] DEBUG nextflow.Session - Executor pool size: 8
+Dec-08 16:42:45.390 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Dec-08 16:42:45.393 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=24; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Dec-08 16:42:45.402 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 26.10.7 build 15252
+  Created: 20-11-2026 17:50 UTC 
+  System: Linux 7.0.0-1021-aws
+  Runtime: Groovy 4.0.33 on OpenJDK 64-Bit Server VM 21.0.13.1+2-1-24.04.1-Ubuntu
+  Encoding: UTF-8 (UTF-8)
+  Process: 3796@ip-172-31-29-38 [172.31.29.38]
+  CPUs: 8 - Mem: 15.3 GB (6.6 GB) - Swap: 0 (0)
+Dec-08 16:42:45.407 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Dec-08 16:42:45.421 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 9; maxThreads: 1000
+Dec-08 16:42:45.472 [main] DEBUG nextflow.Session - Work-dir: /work/sarek/work [ext2/ext3]
+Dec-08 16:42:45.496 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[K8sExecutor]
+Dec-08 16:42:45.503 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+Dec-08 16:42:45.504 [main] DEBUG nextflow.Session - Observer factory (v2): DefaultObserverFactory
+Dec-08 16:42:45.515 [main] DEBUG nextflow.Session - Observer factory (v2): ProvObserverFactory
+Dec-08 16:42:45.520 [main] DEBUG nextflow.Session - Observer factory (v2): ValidationObserverFactory
+Dec-08 16:42:45.523 [main] DEBUG nextflow.Session - Observer factory: NfcorePipelineObserverFactory
+Dec-08 16:42:45.544 [main] DEBUG nextflow.Session - Session start
+Dec-08 16:42:45.549 [main] WARN  n.p.nfcore.NfcoreConfigValidator - [nf-core/sarek] You are attempting to run the pipeline without any custom configuration!
+
+This will be dependent on your local compute environment but can be achieved via one or more of the following:
+   (1) Using an existing pipeline profile e.g. `-profile docker` or `-profile singularity`
+   (2) Using an existing nf-core/configs for your Institution e.g. `-profile crick` or `-profile uppmax`
+   (3) Using your own local custom config e.g. `-c /path/to/your/custom.config`
+
+Please refer to the quick start section and usage docs for the pipeline.
+ 
+Dec-08 16:42:45.551 [main] WARN  n.p.nfcore.NfcoreConfigValidator - nf-core pipelines do not accept positional arguments. The positional argument `nextflow` has been detected.
+HINT: A common mistake is to provide multiple values separated by spaces e.g. `-profile test, docker`.
+
+Dec-08 16:42:45.553 [main] DEBUG nextflow.trace.TraceFileObserver - Workflow started -- trace file: /work/sarek/results/pipeline_info/execution_trace_2026-12-08_16-42-41.txt
+Dec-08 16:42:45.555 [main] DEBUG nextflow.script.ScriptLoaderFactory - Using script parser v2
+Dec-08 16:42:52.941 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Dec-08 16:42:52.947 [main] DEBUG nextflow.script.IncludeDef - Loading included plugin extensions with names: [paramsSummaryMap:paramsSummaryMap]; plugin Id: nf-schema
+Dec-08 16:42:52.951 [main] DEBUG n.validation.config.ValidationConfig - Set `validation.monochromeLogs` to false
+Dec-08 16:42:52.954 [main] DEBUG n.validation.config.ValidationConfig - Added the following parameters to the ignored parameters: [genomes, freebayes_filter, vep_cache_version, igenomes_base, snpeff_cache, vep_cache]
+Dec-08 16:42:52.969 [main] DEBUG nextflow.script.IncludeDef - Loading included plugin extensions with names: [softwareVersionsToYAML:softwareVersionsToYAML]; plugin Id: nf-core-utils
+Dec-08 16:42:52.971 [main] DEBUG nextflow.script.IncludeDef - Loading included plugin extensions with names: [paramsSummaryLog:paramsSummaryLog]; plugin Id: nf-schema
+Dec-08 16:42:52.972 [main] DEBUG nextflow.script.IncludeDef - Loading included plugin extensions with names: [validateParameters:validateParameters]; plugin Id: nf-schema
+Dec-08 16:42:52.972 [main] DEBUG nextflow.script.IncludeDef - Loading included plugin extensions with names: [paramsHelp:paramsHelp]; plugin Id: nf-schema
+Dec-08 16:42:52.974 [main] DEBUG nextflow.script.IncludeDef - Loading included plugin extensions with names: [paramsSummaryMap:paramsSummaryMap]; plugin Id: nf-schema
+Dec-08 16:42:52.974 [main] DEBUG nextflow.script.IncludeDef - Loading included plugin extensions with names: [samplesheetToList:samplesheetToList]; plugin Id: nf-schema
+Dec-08 16:42:52.974 [main] DEBUG nextflow.script.IncludeDef - Loading included plugin extensions with names: [paramsHelp:paramsHelp]; plugin Id: nf-schema
+Dec-08 16:42:52.977 [main] DEBUG nextflow.script.IncludeDef - Loading included plugin extensions with names: [readStructure:readStructure]; plugin Id: nf-fgbio
+Dec-08 16:42:53.742 [main] DEBUG nextflow.script.IncludeDef - Loading included plugin extensions with names: [samplesheetToList:samplesheetToList]; plugin Id: nf-schema
+Dec-08 16:42:53.785 [main] INFO  nextflow.Nextflow - 
+-[2m----------------------------------------------------[0m-
+                                        [0;32m,--.[0;30m/[0;32m,-.[0m
+[0;34m        ___     __   __   __   ___     [0;32m/,-._.--~'[0m
+[0;34m  |\ | |__  __ /  ` /  \ |__) |__         [0;33m}  {[0m
+[0;34m  | \| |       \__, \__/ |  \ |___     [0;32m\`-._,-`-,[0m
+                                        [0;32m`._,._,'[0m
+[0;37m      ____[0m
+[0;37m    .´ _  `.[0m
+[0;37m   /  [0;32m|\[0m`-_ \[0m     [0;34m __        __   ___     [0m
+[0;37m  |   [0;32m| \[0m  `-|[0m    [0;34m|__`  /\  |__) |__  |__/[0m
+[0;37m   \ [0;32m|   \[0m  /[0m     [0;34m.__| /¯¯\ |  \ |___ |  \[0m
+[0;37m    `[0;32m|[0m____[0;32m\[0m´[0m
+
+[0;35m  nf-core/sarek 3.12.0[0m
+-[2m----------------------------------------------------[0m-
+
+Dec-08 16:42:53.811 [main] DEBUG n.validation.ValidationExtension - Containers specified in config:
+    .*:GATK4_HAPLOTYPECALLER: <AWS_ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/cladecall:v1.1.2
+Dec-08 16:42:53.816 [main] INFO  nextflow.Nextflow - [1mInput/output options[0m
+  [0;34minput              : [0;32m/work/sarek/samplesheet.csv[0m
+  [0;34mstep               : [0;32mvariant_calling[0m
+  [0;34moutdir             : [0;32m/work/sarek/results[0m
+
+[1mMain options[0m
+  [0;34mintervals          : [0;32m/work/sarek/chr20_10m.bed[0m
+  [0;34mtools              : [0;32mhaplotypecaller[0m
+  [0;34mskip_tools         : [0;32mfastqc,markduplicates,baserecalibrator,bcftools,vcftools,multiqc[0m
+
+[1mVariant Calling[0m
+  [0;34mjoint_germline     : [0;32mtrue[0m
+
+[1mGeneral reference genome options[0m
+  [0;34migenomes_ignore    : [0;32mtrue[0m
+
+[1mReference genome options[0m
+  [0;34mdict               : [0;32m/work/ref/GRCh38_no_alt.dict[0m
+  [0;34mfasta              : [0;32m/work/ref/GRCh38_no_alt.fasta[0m
+  [0;34mfasta_fai          : [0;32m/work/ref/GRCh38_no_alt.fasta.fai[0m
+
+[1mGeneric options[0m
+  [0;34mtrace_report_suffix: [0;32m2026-12-08_16-42-41[0m
+
+[1mCore Nextflow options[0m
+  [0;34mrevision           : [0;32m3.12.0[0m
+  [0;34mrunName            : [0;32mjolly_rutherford[0m
+  [0;34mcontainerEngine    : [0;32mdocker[0m
+  [0;34mlaunchDir          : [0;32m/work/sarek[0m
+  [0;34mworkDir            : [0;32m/work/sarek/work[0m
+  [0;34mprojectDir         : [0;32m/.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3[0m
+  [0;34muserName           : [0;32mroot[0m
+  [0;34mprofile            : [0;32mdocker[0m
+  [0;34mconfigFiles        : [0;32m/.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/nextflow.config, /work/scripts/nf-core-sarek.config[0m
+
+!! Only displaying parameters that differ from the pipeline defaults !!
+-[2m----------------------------------------------------[0m-
+Dec-08 16:42:53.816 [main] INFO  nextflow.Nextflow - 
+* The pipeline
+    https://doi.org/10.12688/f1000research.16665.2
+    https://doi.org/10.1093/nargab/lqae031
+    https://doi.org/10.5281/zenodo.3476425
+
+* The nf-core framework
+    https://doi.org/10.1038/s41587-020-0439-x
+
+* Software dependencies
+    https://github.com/nf-core/sarek/blob/master/CITATIONS.md
+
+Dec-08 16:42:53.819 [main] DEBUG n.v.parameters.ParameterValidator - Starting parameters validation
+Dec-08 16:42:53.959 [main] DEBUG n.v.v.evaluators.SchemaEvaluator - Started validating /work/sarek/samplesheet.csv
+Dec-08 16:42:53.993 [main] DEBUG n.v.v.evaluators.SchemaEvaluator - Validation of file '/work/sarek/samplesheet.csv' passed!
+Dec-08 16:42:54.001 [main] DEBUG n.v.parameters.ParameterValidator - Finishing parameters validation
+Dec-08 16:42:54.109 [main] WARN  nextflow.Nextflow - If GATK's Haplotypecaller, Sentieon's Dnascope or Sentieon's Haplotyper is specified, without `--dbsnp` or `--known_indels no filtering will be done. For filtering, please provide at least one of `--dbsnp` or `--known_indels`.
+For more information see FilterVariantTranches (single-sample, default): https://gatk.broadinstitute.org/hc/en-us/articles/5358928898971-FilterVariantTranches
+For more information see VariantRecalibration (--joint_germline): https://gatk.broadinstitute.org/hc/en-us/articles/5358906115227-VariantRecalibrator
+For more information on GATK Best practice germline variant calling: https://gatk.broadinstitute.org/hc/en-us/articles/360035535932-Germline-short-variant-discovery-SNPs-Indels-
+Dec-08 16:42:54.110 [main] WARN  nextflow.Nextflow - If GATK's Haplotypecaller, Sentieon's Dnascope and/or Sentieon's Haplotyper is specified, but without `--dbsnp`, `--known_snps`, `--known_indels` or the associated resource labels (ie `known_snps_vqsr`), no variant recalibration will be done. For recalibration you must provide all of these resources.
+For more information see VariantRecalibration: https://gatk.broadinstitute.org/hc/en-us/articles/5358906115227-VariantRecalibrator
+Dec-08 16:42:54.148 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_SAREK:PREPARE_INTERVALS:BEDTOOLS_SORT
+Dec-08 16:42:54.150 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:BEDTOOLS_SORT` matches process NFCORE_SAREK:PREPARE_INTERVALS:BEDTOOLS_SORT
+Dec-08 16:42:54.157 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.157 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.161 [main] DEBUG nextflow.executor.Executor - [warm up] executor > local
+Dec-08 16:42:54.166 [main] DEBUG n.processor.LocalPollingMonitor - Creating local task monitor for executor 'local' > cpus=8; memory=15.3 GB; capacity=8; pollInterval=100ms; dumpInterval=5m
+Dec-08 16:42:54.171 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: local)
+Dec-08 16:42:54.194 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:PREPARE_INTERVALS:BEDTOOLS_SORT': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.213 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_SAREK:PREPARE_INTERVALS:CREATE_INTERVALS_BED
+Dec-08 16:42:54.214 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:UNZIP.*|UNTAR.*|TABIX.*|HTSLIB_BGZIPTABIX|BUILD_INTERVALS|CREATE_INTERVALS_BED|VCFTOOLS|BCFTOOLS.*|SAMTOOLS_INDEX` matches process NFCORE_SAREK:PREPARE_INTERVALS:CREATE_INTERVALS_BED
+Dec-08 16:42:54.214 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:CREATE_INTERVALS_BED` matches process NFCORE_SAREK:PREPARE_INTERVALS:CREATE_INTERVALS_BED
+Dec-08 16:42:54.217 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.217 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.218 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:PREPARE_INTERVALS:CREATE_INTERVALS_BED': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.239 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_SAREK:PREPARE_INTERVALS:TABIX_BGZIPTABIX_INTERVAL_SPLIT
+Dec-08 16:42:54.240 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:UNZIP.*|UNTAR.*|TABIX.*|HTSLIB_BGZIPTABIX|BUILD_INTERVALS|CREATE_INTERVALS_BED|VCFTOOLS|BCFTOOLS.*|SAMTOOLS_INDEX` matches process NFCORE_SAREK:PREPARE_INTERVALS:TABIX_BGZIPTABIX_INTERVAL_SPLIT
+Dec-08 16:42:54.240 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:UNZIP.*|UNTAR.*|TABIX.*|HTSLIB_BGZIPTABIX|BUILD_INTERVALS|CREATE_INTERVALS_BED|VCFTOOLS|BCFTOOLS.*|SAMTOOLS_INDEX` matches process NFCORE_SAREK:PREPARE_INTERVALS:TABIX_BGZIPTABIX_INTERVAL_SPLIT
+Dec-08 16:42:54.241 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:TABIX_BGZIPTABIX_INTERVAL_SPLIT|TABIX_BGZIPTABIX_INTERVAL_COMBINED` matches process NFCORE_SAREK:PREPARE_INTERVALS:TABIX_BGZIPTABIX_INTERVAL_SPLIT
+Dec-08 16:42:54.244 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.244 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.244 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:PREPARE_INTERVALS:TABIX_BGZIPTABIX_INTERVAL_SPLIT': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.256 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_SAREK:PREPARE_INTERVALS:TABIX_BGZIPTABIX_INTERVAL_COMBINED
+Dec-08 16:42:54.256 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:UNZIP.*|UNTAR.*|TABIX.*|HTSLIB_BGZIPTABIX|BUILD_INTERVALS|CREATE_INTERVALS_BED|VCFTOOLS|BCFTOOLS.*|SAMTOOLS_INDEX` matches process NFCORE_SAREK:PREPARE_INTERVALS:TABIX_BGZIPTABIX_INTERVAL_COMBINED
+Dec-08 16:42:54.257 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:UNZIP.*|UNTAR.*|TABIX.*|HTSLIB_BGZIPTABIX|BUILD_INTERVALS|CREATE_INTERVALS_BED|VCFTOOLS|BCFTOOLS.*|SAMTOOLS_INDEX` matches process NFCORE_SAREK:PREPARE_INTERVALS:TABIX_BGZIPTABIX_INTERVAL_COMBINED
+Dec-08 16:42:54.257 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:TABIX_BGZIPTABIX_INTERVAL_SPLIT|TABIX_BGZIPTABIX_INTERVAL_COMBINED` matches process NFCORE_SAREK:PREPARE_INTERVALS:TABIX_BGZIPTABIX_INTERVAL_COMBINED
+Dec-08 16:42:54.260 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.260 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.260 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:PREPARE_INTERVALS:TABIX_BGZIPTABIX_INTERVAL_COMBINED': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.313 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_SAREK:SAREK:CRAM_SAMPLEQC:BAM_NGSCHECKMATE:BCFTOOLS_MPILEUP
+Dec-08 16:42:54.314 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:UNZIP.*|UNTAR.*|TABIX.*|HTSLIB_BGZIPTABIX|BUILD_INTERVALS|CREATE_INTERVALS_BED|VCFTOOLS|BCFTOOLS.*|SAMTOOLS_INDEX` matches process NFCORE_SAREK:SAREK:CRAM_SAMPLEQC:BAM_NGSCHECKMATE:BCFTOOLS_MPILEUP
+Dec-08 16:42:54.314 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:BCFTOOLS_MPILEUP` matches process NFCORE_SAREK:SAREK:CRAM_SAMPLEQC:BAM_NGSCHECKMATE:BCFTOOLS_MPILEUP
+Dec-08 16:42:54.314 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:.*BAM_NGSCHECKMATE:BCFTOOLS_MPILEUP` matches process NFCORE_SAREK:SAREK:CRAM_SAMPLEQC:BAM_NGSCHECKMATE:BCFTOOLS_MPILEUP
+Dec-08 16:42:54.317 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.317 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.317 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:CRAM_SAMPLEQC:BAM_NGSCHECKMATE:BCFTOOLS_MPILEUP': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.328 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_SAREK:SAREK:CRAM_SAMPLEQC:BAM_NGSCHECKMATE:NGSCHECKMATE_NCM
+Dec-08 16:42:54.329 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:.*BAM_NGSCHECKMATE:NGSCHECKMATE_NCM` matches process NFCORE_SAREK:SAREK:CRAM_SAMPLEQC:BAM_NGSCHECKMATE:NGSCHECKMATE_NCM
+Dec-08 16:42:54.332 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.332 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.332 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:CRAM_SAMPLEQC:BAM_NGSCHECKMATE:NGSCHECKMATE_NCM': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.380 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:GATK4_HAPLOTYPECALLER
+Dec-08 16:42:54.381 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:GATK4_HAPLOTYPECALLER` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:GATK4_HAPLOTYPECALLER
+Dec-08 16:42:54.381 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:.*:GATK4_HAPLOTYPECALLER` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:GATK4_HAPLOTYPECALLER
+Dec-08 16:42:54.383 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.384 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.384 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:GATK4_HAPLOTYPECALLER': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.399 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:MERGE_HAPLOTYPECALLER
+Dec-08 16:42:54.399 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:GATK4_MERGEVCFS` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:MERGE_HAPLOTYPECALLER
+Dec-08 16:42:54.400 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:MERGE_HAPLOTYPECALLER` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:MERGE_HAPLOTYPECALLER
+Dec-08 16:42:54.403 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.403 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.403 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:MERGE_HAPLOTYPECALLER': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.416 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:BAM_MERGE_INDEX_SAMTOOLS:MERGE_BAM
+Dec-08 16:42:54.418 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:MERGE_BAM|INDEX_MERGE_BAM` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:BAM_MERGE_INDEX_SAMTOOLS:MERGE_BAM
+Dec-08 16:42:54.418 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:MERGE_BAM` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:BAM_MERGE_INDEX_SAMTOOLS:MERGE_BAM
+Dec-08 16:42:54.418 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:BAM_MERGE_INDEX_SAMTOOLS:(MERGE_BAM|INDEX_MERGE_BAM)` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:BAM_MERGE_INDEX_SAMTOOLS:MERGE_BAM
+Dec-08 16:42:54.421 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.421 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.421 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:BAM_MERGE_INDEX_SAMTOOLS:MERGE_BAM': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.426 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:BAM_MERGE_INDEX_SAMTOOLS:INDEX_MERGE_BAM
+Dec-08 16:42:54.427 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:UNZIP.*|UNTAR.*|TABIX.*|HTSLIB_BGZIPTABIX|BUILD_INTERVALS|CREATE_INTERVALS_BED|VCFTOOLS|BCFTOOLS.*|SAMTOOLS_INDEX` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:BAM_MERGE_INDEX_SAMTOOLS:INDEX_MERGE_BAM
+Dec-08 16:42:54.427 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:MERGE_BAM|INDEX_MERGE_BAM` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:BAM_MERGE_INDEX_SAMTOOLS:INDEX_MERGE_BAM
+Dec-08 16:42:54.428 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:BAM_MERGE_INDEX_SAMTOOLS:(MERGE_BAM|INDEX_MERGE_BAM)` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:BAM_MERGE_INDEX_SAMTOOLS:INDEX_MERGE_BAM
+Dec-08 16:42:54.430 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.430 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.430 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:BAM_MERGE_INDEX_SAMTOOLS:INDEX_MERGE_BAM': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.442 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:GATK4_GENOMICSDBIMPORT
+Dec-08 16:42:54.443 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:GATK4_GENOMICSDBIMPORT` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:GATK4_GENOMICSDBIMPORT
+Dec-08 16:42:54.446 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.446 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.446 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:GATK4_GENOMICSDBIMPORT': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.453 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:GATK4_GENOTYPEGVCFS
+Dec-08 16:42:54.454 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:GATK4_GENOTYPEGVCFS` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:GATK4_GENOTYPEGVCFS
+Dec-08 16:42:54.457 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.457 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.457 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:GATK4_GENOTYPEGVCFS': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.461 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:BCFTOOLS_SORT
+Dec-08 16:42:54.462 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:UNZIP.*|UNTAR.*|TABIX.*|HTSLIB_BGZIPTABIX|BUILD_INTERVALS|CREATE_INTERVALS_BED|VCFTOOLS|BCFTOOLS.*|SAMTOOLS_INDEX` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:BCFTOOLS_SORT
+Dec-08 16:42:54.462 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:BCFTOOLS_SORT` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:BCFTOOLS_SORT
+Dec-08 16:42:54.463 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:BCFTOOLS_SORT` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:BCFTOOLS_SORT
+Dec-08 16:42:54.465 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.465 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.465 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:BCFTOOLS_SORT': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.469 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:MERGE_GENOTYPEGVCFS
+Dec-08 16:42:54.470 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:GATK4_MERGEVCFS` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:MERGE_GENOTYPEGVCFS
+Dec-08 16:42:54.470 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:MERGE_GENOTYPEGVCFS` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:MERGE_GENOTYPEGVCFS
+Dec-08 16:42:54.473 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.473 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.473 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:MERGE_GENOTYPEGVCFS': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.484 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:VARIANTRECALIBRATOR_INDEL
+Dec-08 16:42:54.485 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:VARIANTRECALIBRATOR_INDEL` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:VARIANTRECALIBRATOR_INDEL
+Dec-08 16:42:54.488 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.488 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.488 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:VARIANTRECALIBRATOR_INDEL': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.495 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:VARIANTRECALIBRATOR_SNP
+Dec-08 16:42:54.496 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:VARIANTRECALIBRATOR_SNP` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:VARIANTRECALIBRATOR_SNP
+Dec-08 16:42:54.499 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.499 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.499 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:VARIANTRECALIBRATOR_SNP': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.512 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:GATK4_APPLYVQSR_SNP
+Dec-08 16:42:54.513 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:GATK4_APPLYVQSR_SNP` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:GATK4_APPLYVQSR_SNP
+Dec-08 16:42:54.515 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.515 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.516 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:GATK4_APPLYVQSR_SNP': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.529 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:GATK4_APPLYVQSR_INDEL
+Dec-08 16:42:54.530 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:GATK4_APPLYVQSR_INDEL` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:GATK4_APPLYVQSR_INDEL
+Dec-08 16:42:54.533 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.533 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.533 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:GATK4_APPLYVQSR_INDEL': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.581 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_high` matches labels `process_high,process_gpu` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_TUMOR_ONLY_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:PARABRICKS_MUTECTCALLER
+Dec-08 16:42:54.581 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_gpu` matches labels `process_high,process_gpu` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_TUMOR_ONLY_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:PARABRICKS_MUTECTCALLER
+Dec-08 16:42:54.581 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:PARABRICKS_MUTECTCALLER` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_TUMOR_ONLY_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:PARABRICKS_MUTECTCALLER
+Dec-08 16:42:54.584 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.584 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.584 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_TUMOR_ONLY_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:PARABRICKS_MUTECTCALLER': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.596 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_TUMOR_ONLY_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:VCF_VARIANT_FILTERING_MUTECT2:LEARNREADORIENTATIONMODEL
+Dec-08 16:42:54.597 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:.*VCF_VARIANT_FILTERING_MUTECT2:LEARNREADORIENTATIONMODEL` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_TUMOR_ONLY_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:VCF_VARIANT_FILTERING_MUTECT2:LEARNREADORIENTATIONMODEL
+Dec-08 16:42:54.600 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.600 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.600 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_TUMOR_ONLY_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:VCF_VARIANT_FILTERING_MUTECT2:LEARNREADORIENTATIONMODEL': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.612 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_TUMOR_ONLY_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:VCF_VARIANT_FILTERING_MUTECT2:FILTERMUTECTCALLS
+Dec-08 16:42:54.613 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:.*VCF_VARIANT_FILTERING_MUTECT2:FILTERMUTECTCALLS` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_TUMOR_ONLY_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:VCF_VARIANT_FILTERING_MUTECT2:FILTERMUTECTCALLS
+Dec-08 16:42:54.615 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.615 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.616 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_TUMOR_ONLY_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:VCF_VARIANT_FILTERING_MUTECT2:FILTERMUTECTCALLS': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.638 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_high` matches labels `process_high` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_SOMATIC_DEEPSOMATIC:DEEPSOMATIC
+Dec-08 16:42:54.639 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:DEEPSOMATIC` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_SOMATIC_DEEPSOMATIC:DEEPSOMATIC
+Dec-08 16:42:54.641 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.641 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.641 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_SOMATIC_DEEPSOMATIC:DEEPSOMATIC': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.649 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_SOMATIC_DEEPSOMATIC:MERGE_DEEPSOMATIC_VCF
+Dec-08 16:42:54.650 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:GATK4_MERGEVCFS` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_SOMATIC_DEEPSOMATIC:MERGE_DEEPSOMATIC_VCF
+Dec-08 16:42:54.650 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:MERGE_DEEPSOMATIC_VCF` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_SOMATIC_DEEPSOMATIC:MERGE_DEEPSOMATIC_VCF
+Dec-08 16:42:54.653 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.653 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.653 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_SOMATIC_DEEPSOMATIC:MERGE_DEEPSOMATIC_VCF': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.664 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_SOMATIC_DEEPSOMATIC:MERGE_DEEPSOMATIC_GVCF
+Dec-08 16:42:54.664 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:GATK4_MERGEVCFS` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_SOMATIC_DEEPSOMATIC:MERGE_DEEPSOMATIC_GVCF
+Dec-08 16:42:54.665 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:MERGE_DEEPSOMATIC_GVCF` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_SOMATIC_DEEPSOMATIC:MERGE_DEEPSOMATIC_GVCF
+Dec-08 16:42:54.668 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.668 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.668 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_SOMATIC_DEEPSOMATIC:MERGE_DEEPSOMATIC_GVCF': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.704 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_high` matches labels `process_high,process_gpu` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_SOMATIC_PARABRICKS_DEEPSOMATIC:PARABRICKS_DEEPSOMATIC
+Dec-08 16:42:54.704 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_gpu` matches labels `process_high,process_gpu` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_SOMATIC_PARABRICKS_DEEPSOMATIC:PARABRICKS_DEEPSOMATIC
+Dec-08 16:42:54.705 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:PARABRICKS_DEEPSOMATIC` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_SOMATIC_PARABRICKS_DEEPSOMATIC:PARABRICKS_DEEPSOMATIC
+Dec-08 16:42:54.707 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.707 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.707 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_SOMATIC_PARABRICKS_DEEPSOMATIC:PARABRICKS_DEEPSOMATIC': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.715 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_SOMATIC_PARABRICKS_DEEPSOMATIC:TABIX_VC_PARABRICKS_DEEPSOMATIC
+Dec-08 16:42:54.716 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:UNZIP.*|UNTAR.*|TABIX.*|HTSLIB_BGZIPTABIX|BUILD_INTERVALS|CREATE_INTERVALS_BED|VCFTOOLS|BCFTOOLS.*|SAMTOOLS_INDEX` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_SOMATIC_PARABRICKS_DEEPSOMATIC:TABIX_VC_PARABRICKS_DEEPSOMATIC
+Dec-08 16:42:54.716 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:UNZIP.*|UNTAR.*|TABIX.*|HTSLIB_BGZIPTABIX|BUILD_INTERVALS|CREATE_INTERVALS_BED|VCFTOOLS|BCFTOOLS.*|SAMTOOLS_INDEX` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_SOMATIC_PARABRICKS_DEEPSOMATIC:TABIX_VC_PARABRICKS_DEEPSOMATIC
+Dec-08 16:42:54.717 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:TABIX_VC_PARABRICKS_DEEPSOMATIC` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_SOMATIC_PARABRICKS_DEEPSOMATIC:TABIX_VC_PARABRICKS_DEEPSOMATIC
+Dec-08 16:42:54.718 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.718 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.719 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_SOMATIC_PARABRICKS_DEEPSOMATIC:TABIX_VC_PARABRICKS_DEEPSOMATIC': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.741 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_high` matches labels `process_high,process_gpu` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:PARABRICKS_MUTECTCALLER
+Dec-08 16:42:54.742 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_gpu` matches labels `process_high,process_gpu` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:PARABRICKS_MUTECTCALLER
+Dec-08 16:42:54.742 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:PARABRICKS_MUTECTCALLER` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:PARABRICKS_MUTECTCALLER
+Dec-08 16:42:54.745 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.745 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.746 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:PARABRICKS_MUTECTCALLER': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.760 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:VCF_VARIANT_FILTERING_MUTECT2:LEARNREADORIENTATIONMODEL
+Dec-08 16:42:54.761 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:.*VCF_VARIANT_FILTERING_MUTECT2:LEARNREADORIENTATIONMODEL` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:VCF_VARIANT_FILTERING_MUTECT2:LEARNREADORIENTATIONMODEL
+Dec-08 16:42:54.762 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.762 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.763 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:VCF_VARIANT_FILTERING_MUTECT2:LEARNREADORIENTATIONMODEL': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.776 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:VCF_VARIANT_FILTERING_MUTECT2:FILTERMUTECTCALLS
+Dec-08 16:42:54.776 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:.*VCF_VARIANT_FILTERING_MUTECT2:FILTERMUTECTCALLS` matches process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:VCF_VARIANT_FILTERING_MUTECT2:FILTERMUTECTCALLS
+Dec-08 16:42:54.778 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.778 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.778 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:VCF_VARIANT_FILTERING_MUTECT2:FILTERMUTECTCALLS': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.799 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_SAREK:SAREK:VCF_QC_BCFTOOLS_VCFTOOLS:BCFTOOLS_STATS
+Dec-08 16:42:54.800 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:UNZIP.*|UNTAR.*|TABIX.*|HTSLIB_BGZIPTABIX|BUILD_INTERVALS|CREATE_INTERVALS_BED|VCFTOOLS|BCFTOOLS.*|SAMTOOLS_INDEX` matches process NFCORE_SAREK:SAREK:VCF_QC_BCFTOOLS_VCFTOOLS:BCFTOOLS_STATS
+Dec-08 16:42:54.800 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:BCFTOOLS_STATS` matches process NFCORE_SAREK:SAREK:VCF_QC_BCFTOOLS_VCFTOOLS:BCFTOOLS_STATS
+Dec-08 16:42:54.801 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.801 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.802 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:VCF_QC_BCFTOOLS_VCFTOOLS:BCFTOOLS_STATS': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.811 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_SAREK:SAREK:VCF_QC_BCFTOOLS_VCFTOOLS:VCFTOOLS_TSTV_COUNT
+Dec-08 16:42:54.812 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:UNZIP.*|UNTAR.*|TABIX.*|HTSLIB_BGZIPTABIX|BUILD_INTERVALS|CREATE_INTERVALS_BED|VCFTOOLS|BCFTOOLS.*|SAMTOOLS_INDEX` matches process NFCORE_SAREK:SAREK:VCF_QC_BCFTOOLS_VCFTOOLS:VCFTOOLS_TSTV_COUNT
+Dec-08 16:42:54.812 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:VCFTOOLS_.*` matches process NFCORE_SAREK:SAREK:VCF_QC_BCFTOOLS_VCFTOOLS:VCFTOOLS_TSTV_COUNT
+Dec-08 16:42:54.812 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:VCFTOOLS_TSTV_COUNT` matches process NFCORE_SAREK:SAREK:VCF_QC_BCFTOOLS_VCFTOOLS:VCFTOOLS_TSTV_COUNT
+Dec-08 16:42:54.813 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.813 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.814 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:VCF_QC_BCFTOOLS_VCFTOOLS:VCFTOOLS_TSTV_COUNT': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.835 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_SAREK:SAREK:VCF_QC_BCFTOOLS_VCFTOOLS:VCFTOOLS_TSTV_QUAL
+Dec-08 16:42:54.835 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:UNZIP.*|UNTAR.*|TABIX.*|HTSLIB_BGZIPTABIX|BUILD_INTERVALS|CREATE_INTERVALS_BED|VCFTOOLS|BCFTOOLS.*|SAMTOOLS_INDEX` matches process NFCORE_SAREK:SAREK:VCF_QC_BCFTOOLS_VCFTOOLS:VCFTOOLS_TSTV_QUAL
+Dec-08 16:42:54.836 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:VCFTOOLS_.*` matches process NFCORE_SAREK:SAREK:VCF_QC_BCFTOOLS_VCFTOOLS:VCFTOOLS_TSTV_QUAL
+Dec-08 16:42:54.836 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:VCFTOOLS_TSTV_QUAL` matches process NFCORE_SAREK:SAREK:VCF_QC_BCFTOOLS_VCFTOOLS:VCFTOOLS_TSTV_QUAL
+Dec-08 16:42:54.837 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.837 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.838 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:VCF_QC_BCFTOOLS_VCFTOOLS:VCFTOOLS_TSTV_QUAL': maxForks=0; fair=false; array=0
+Dec-08 16:42:54.857 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_SAREK:SAREK:VCF_QC_BCFTOOLS_VCFTOOLS:VCFTOOLS_SUMMARY
+Dec-08 16:42:54.858 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:UNZIP.*|UNTAR.*|TABIX.*|HTSLIB_BGZIPTABIX|BUILD_INTERVALS|CREATE_INTERVALS_BED|VCFTOOLS|BCFTOOLS.*|SAMTOOLS_INDEX` matches process NFCORE_SAREK:SAREK:VCF_QC_BCFTOOLS_VCFTOOLS:VCFTOOLS_SUMMARY
+Dec-08 16:42:54.858 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:VCFTOOLS_.*` matches process NFCORE_SAREK:SAREK:VCF_QC_BCFTOOLS_VCFTOOLS:VCFTOOLS_SUMMARY
+Dec-08 16:42:54.858 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:VCFTOOLS_SUMMARY` matches process NFCORE_SAREK:SAREK:VCF_QC_BCFTOOLS_VCFTOOLS:VCFTOOLS_SUMMARY
+Dec-08 16:42:54.859 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:54.859 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:54.860 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:VCF_QC_BCFTOOLS_VCFTOOLS:VCFTOOLS_SUMMARY': maxForks=0; fair=false; array=0
+Dec-08 16:42:55.077 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_SAREK:SAREK:MULTIQC
+Dec-08 16:42:55.077 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:MULTIQC` matches process NFCORE_SAREK:SAREK:MULTIQC
+Dec-08 16:42:55.079 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Dec-08 16:42:55.079 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-08 16:42:55.079 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_SAREK:SAREK:MULTIQC': maxForks=0; fair=false; array=0
+Dec-08 16:42:55.101 [main] DEBUG nextflow.Session - Config process names validation disabled as requested
+Dec-08 16:42:55.105 [main] DEBUG nextflow.Session - Igniting dataflow network (173)
+Dec-08 16:42:55.112 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:PREPARE_INTERVALS:BEDTOOLS_SORT
+Dec-08 16:42:55.113 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:PREPARE_INTERVALS:CREATE_INTERVALS_BED
+Dec-08 16:42:55.113 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:PREPARE_INTERVALS:TABIX_BGZIPTABIX_INTERVAL_SPLIT
+Dec-08 16:42:55.113 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:PREPARE_INTERVALS:TABIX_BGZIPTABIX_INTERVAL_COMBINED
+Dec-08 16:42:55.115 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:CRAM_SAMPLEQC:BAM_NGSCHECKMATE:BCFTOOLS_MPILEUP
+Dec-08 16:42:55.116 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:CRAM_SAMPLEQC:BAM_NGSCHECKMATE:NGSCHECKMATE_NCM
+Dec-08 16:42:55.130 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:GATK4_HAPLOTYPECALLER
+Dec-08 16:42:55.131 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:MERGE_HAPLOTYPECALLER
+Dec-08 16:42:55.131 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:BAM_MERGE_INDEX_SAMTOOLS:MERGE_BAM
+Dec-08 16:42:55.131 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:BAM_MERGE_INDEX_SAMTOOLS:INDEX_MERGE_BAM
+Dec-08 16:42:55.131 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:GATK4_GENOMICSDBIMPORT
+Dec-08 16:42:55.131 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:GATK4_GENOTYPEGVCFS
+Dec-08 16:42:55.131 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:BCFTOOLS_SORT
+Dec-08 16:42:55.131 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:MERGE_GENOTYPEGVCFS
+Dec-08 16:42:55.131 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:VARIANTRECALIBRATOR_INDEL
+Dec-08 16:42:55.131 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:VARIANTRECALIBRATOR_SNP
+Dec-08 16:42:55.131 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:GATK4_APPLYVQSR_SNP
+Dec-08 16:42:55.131 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:GATK4_APPLYVQSR_INDEL
+Dec-08 16:42:55.157 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_TUMOR_ONLY_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:PARABRICKS_MUTECTCALLER
+Dec-08 16:42:55.157 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_TUMOR_ONLY_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:VCF_VARIANT_FILTERING_MUTECT2:LEARNREADORIENTATIONMODEL
+Dec-08 16:42:55.157 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_TUMOR_ONLY_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:VCF_VARIANT_FILTERING_MUTECT2:FILTERMUTECTCALLS
+Dec-08 16:42:55.162 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_SOMATIC_DEEPSOMATIC:DEEPSOMATIC
+Dec-08 16:42:55.162 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_SOMATIC_DEEPSOMATIC:MERGE_DEEPSOMATIC_VCF
+Dec-08 16:42:55.163 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_SOMATIC_DEEPSOMATIC:MERGE_DEEPSOMATIC_GVCF
+Dec-08 16:42:55.163 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_SOMATIC_PARABRICKS_DEEPSOMATIC:PARABRICKS_DEEPSOMATIC
+Dec-08 16:42:55.163 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_SOMATIC_PARABRICKS_DEEPSOMATIC:TABIX_VC_PARABRICKS_DEEPSOMATIC
+Dec-08 16:42:55.163 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:PARABRICKS_MUTECTCALLER
+Dec-08 16:42:55.163 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:VCF_VARIANT_FILTERING_MUTECT2:LEARNREADORIENTATIONMODEL
+Dec-08 16:42:55.163 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_SOMATIC_ALL:BAM_VARIANT_CALLING_PARABRICKS_MUTECTCALLER:VCF_VARIANT_FILTERING_MUTECT2:FILTERMUTECTCALLS
+Dec-08 16:42:55.163 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:VCF_QC_BCFTOOLS_VCFTOOLS:BCFTOOLS_STATS
+Dec-08 16:42:55.163 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:VCF_QC_BCFTOOLS_VCFTOOLS:VCFTOOLS_TSTV_COUNT
+Dec-08 16:42:55.164 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:VCF_QC_BCFTOOLS_VCFTOOLS:VCFTOOLS_TSTV_QUAL
+Dec-08 16:42:55.164 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:VCF_QC_BCFTOOLS_VCFTOOLS:VCFTOOLS_SUMMARY
+Dec-08 16:42:55.164 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_SAREK:SAREK:MULTIQC
+Dec-08 16:42:55.169 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  _nf_script_a2bcf88d70a4a512: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/untar/main.nf
+  _nf_script_77adc3a9fbb2edaf: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/local/add_info_to_vcf/main.nf
+  _nf_script_6175435e544171aa: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/bcftools/mpileup/main.nf
+  _nf_script_d1abdff48618f1d6: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/local/create_intervals_bed/main.nf
+  _nf_script_e750f44e6c3acf51: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/cram_sampleqc/main.nf
+  _nf_script_085ae54b44c17c45: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/cat/fastq/main.nf
+  _nf_script_39927cfa5ad8c2b5: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/manta/germline/main.nf
+  _nf_script_068111212e1fcf14: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/find/concatenate/main.nf
+  _nf_script_e23cdd20748fc347: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/ensemblvep/download/main.nf
+  _nf_script_840afe679b74ae7f: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/fgbio/fastqtobam/main.nf
+  _nf_script_334aaa824396481a: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_joint_calling_germline_sentieon/main.nf
+  _nf_script_2aba87eb10ceefe1: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/bcftools/norm/main.nf
+  _nf_script_0cad29a4049483cb: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_baserecalibrator/main.nf
+  _nf_script_259dbb802e51f586: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/parabricks/haplotypecaller/main.nf
+  _nf_script_215a4ee4fdf0637d: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_tumor_only_tnscope/main.nf
+  _nf_script_4bab31575f0887c5: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/samtools/bam2fq/main.nf
+  _nf_script_ceaf305bc9a3f7f1: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/varlociraptor/callvariants/main.nf
+  _nf_script_ce92cb1da4e4ad1f: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/nf-core/bam_applybqsr/main.nf
+  _nf_script_d587f8c33c41bee0: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/vcftools/main.nf
+  _nf_script_771857ff8c1d726d: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/channel_applybqsr_create_csv/main.nf
+  _nf_script_c01271264cd461a5: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/channel_markduplicates_create_csv/main.nf
+  _nf_script_cb2a4e263734309c: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/ensemblvep/vep/main.nf
+  _nf_script_d86b7a5581b80944: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_sentieon_haplotyper/main.nf
+  _nf_script_18244d6e301eafc3: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/bcftools/sort/main.nf
+  _nf_script_93fe609bc3648cc1: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/parabricks/fq2bam/main.nf
+  _nf_script_214e58b413e7422f: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gatk4/markduplicates/main.nf
+  _nf_script_f82b7d0d9042320c: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/varlociraptor/estimatealignmentproperties/main.nf
+  _nf_script_fb77aceb5ec1fd4e: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/rbt/vcfsplit/main.nf
+  _nf_script_f2c734dd0907a2f0: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gatk4/estimatelibrarycomplexity/main.nf
+  _nf_script_63becf21248a799c: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/svdb/merge/main.nf
+  _nf_script_1c79ae83826dc750: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/controlfreec/freec2bed/main.nf
+  _nf_script_d32f55caea819115: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_cnvkit/main.nf
+  _nf_script_861c5922b4864a70: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/deepsomatic/main.nf
+  _nf_script_c2cbcfc02bbe6c30: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/bcftools/merge/main.nf
+  _nf_script_a857a9c15971203e: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/strelka/somatic/main.nf
+  _nf_script_10ffc14eb2d7afd4: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/bwa/index/main.nf
+  _nf_script_63bebdaf39a303b3: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/controlfreec/assesssignificance/main.nf
+  _nf_script_3adf3b84311542c1: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/snpeff/snpeff/main.nf
+  _nf_script_d6576b8dfabe0f48: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_parabricks_haplotypecaller/main.nf
+  _nf_script_f18be6ee0fd65099: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/samtools/fixmate/main.nf
+  _nf_script_126240cccb246fbc: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/msisensorpro/scan/main.nf
+  _nf_script_fc11d34cc45a409b: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/vcf_normalization/main.nf
+  _nf_script_c7f3dce06cea1a3a: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/msisensor2/msi/main.nf
+  _nf_script_fc95ebbc29d0ad0a: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/bedtools/sort/main.nf
+  _nf_script_9b85f540ddc2c901: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/samplesheet_to_channel/main.nf
+  _nf_script_d9896903d6c2072c: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/fgbio/callmolecularconsensusreads/main.nf
+  _nf_script_1eed3f3b938e1a78: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/vcf_qc_bcftools_vcftools/main.nf
+  _nf_script_37a58593526c5b8c: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_indexcov/main.nf
+  _nf_script_d775964170b570a1: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_deepvariant/main.nf
+  _nf_script_cd88e4bd1268ae00: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/mosdepth/main.nf
+  _nf_script_8156c321da329088: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/dragmap/hashtable/main.nf
+  _nf_script_f9fd6f208e9cbb43: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/samtools/merge/main.nf
+  _nf_script_61314a513dc0984e: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/samtools/mpileup/main.nf
+  _nf_script_38b9c5133054ba00: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/channel_baserecalibrator_create_csv/main.nf
+  _nf_script_40195cadc8dad470: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/samtools/stats/main.nf
+  _nf_script_76e86c4ce1126da5: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/snpsift/annmem/main.nf
+  _nf_script_3b3c1a1d43b91e4a: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/vcf_variant_filtering_mutect2/main.nf
+  _nf_script_b55007f4aef70970: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_convert_samtools/main.nf
+  _nf_script_3f20669fae43ff00: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/manta/somatic/main.nf
+  _nf_script_5972f39ebc4a54ab: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_tumor_only_lofreq/main.nf
+  _nf_script_f0acc92e87acfc7b: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/vcf_varlociraptor_somatic/main.nf
+  _nf_script_350553290eb282cd: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_tumor_only_manta/main.nf
+  _nf_script_d48801332dcd8ac7: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_sentieon_dnascope/main.nf
+  _nf_script_e2c26c2ce6b11339: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/nf-core/utils_nextflow_pipeline/main.nf
+  _nf_script_06b327f229b442ee: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/varlociraptor/filterfdr/main.nf
+  _nf_script_a91ff3990f4445f1: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/samtools/faidx/main.nf
+  _nf_script_8c7596780f31d649: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/cnvkit/genemetrics/main.nf
+  _nf_script_60b6b04dd131d46e: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/bwamem2/index/main.nf
+  _nf_script_ab347056bf0f6813: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/ngscheckmate/ncm/main.nf
+  _nf_script_df338e88d3707b7c: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/parabricks/applybqsr/main.nf
+  _nf_script_f2ead733daee4e28: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/nf-core/utils_nfcore_pipeline/main.nf
+  _nf_script_0c771e359110d46d: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/utils_nfcore_sarek_pipeline/main.nf
+  _nf_script_c3222e72a2e2b90c: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_somatic_strelka/main.nf
+  _nf_script_dad1464b7a3b883c: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gatk4/baserecalibrator/main.nf
+  _nf_script_d8906516ec951dde: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gatk4spark/baserecalibrator/main.nf
+  _nf_script_2bc5826f46765dcc: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/fastp/main.nf
+  _nf_script_b9c779e704a850a5: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_mutect2/main.nf
+  _nf_script_1b0d61f1b6719c3c: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/strelka/germline/main.nf
+  _nf_script_aef0c195fc79c661: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/yte/main.nf
+  _nf_script_3a7953a6de4b0e8e: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/fastq_preprocess_parabricks/main.nf
+  _nf_script_78544a3b14276035: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/nf-core/utils_annotation_cache/main.nf
+  _nf_script_637ee1685c6d4b7a: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_single_strelka/main.nf
+  _nf_script_9a59f0da226d7fea: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/tiddit/sv/main.nf
+  _nf_script_6456b3d8c2a389dc: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_sentieon_dedup/main.nf
+  _nf_script_4ef987236091cdbd: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/sentieon/gvcftyper/main.nf
+  _nf_script_77ba4bddbaff7868: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gatk4/intervallisttobed/main.nf
+  _nf_script_8869b0c6f524ebb2: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/fastq_align/main.nf
+  _nf_script_c95061c462cd4bc7: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/goleft/indexcov/main.nf
+  _nf_script_2c30be7e212fbf3b: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/local/samtools/reindex_bam/main.nf
+  _nf_script_513b2c66480b1206: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/lofreq/callparallel/main.nf
+  _nf_script_487b61a89c4da8f3: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gatk4/getpileupsummaries/main.nf
+  _nf_script_3755e71d76b3bc48: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/bcftools/annotate/main.nf
+  _nf_script_11dd98584a1463ec: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/cnvkit/batch/main.nf
+  _nf_script_477c241404a4d6cc: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/cram_merge_index_samtools/main.nf
+  _nf_script_2c1ac00280679000: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gatk4/gatherbqsrreports/main.nf
+  _nf_script_7c2ad879da7f9bda: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/parabricks/deepsomatic/main.nf
+  _nf_script_97633d9dc1eff54a: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/nf-core/vcf_annotate_snpeff/main.nf
+  _nf_script_763bef1ff4e4074b: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/controlfreec/makegraph2/main.nf
+  _nf_script_f38d4a214ada3a0c: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gatk4spark/markduplicates/main.nf
+  _nf_script_4179efb80c5b0137: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/sentieon/dnascope/main.nf
+  _nf_script_a972f72b183f06a4: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gatk4/applyvqsr/main.nf
+  _nf_script_42af7c1bc3754b6e: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/samtools/convert/main.nf
+  _nf_script_d9cb0b7871690292: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/cnvkit/call/main.nf
+  _nf_script_04c2afa0180eb426: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/cnvkit/antitarget/main.nf
+  _nf_script_3c27ff735f72b745: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/freebayes/main.nf
+  _nf_script_ae9c024f274454ff: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/multiqc/main.nf
+  _nf_script_b2ed8f5cbe2ad3e0: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gatk4spark/applybqsr/main.nf
+  _nf_script_66a1aa2fee5a4248: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_parabricks_mutectcaller/main.nf
+  _nf_script_75df4e55de3a61fa: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_single_tiddit/main.nf
+  _nf_script_cffb6281e4c7ca81: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/sentieon/dnamodelapply/main.nf
+  _nf_script_8ffd4da8bc7520e7: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/snpeff/download/main.nf
+  _nf_script_b5efc6ed7cc1200c: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gatk4/variantrecalibrator/main.nf
+  _nf_script_41217d588c08370c: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/samtools/collatefastq/main.nf
+  _nf_script_e7d8d5b2cc592703: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/snpsift/annmemcreate/main.nf
+  _nf_script_767ceb97dccaa842: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_mpileup/main.nf
+  _nf_script_928fb663546282d6: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_tumor_only_controlfreec/main.nf
+  _nf_script_7fadb3b2844e9cf7: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/bbmap/bbsplit/main.nf
+  _nf_script_18e1f5d96c21ef77: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_markduplicates_spark/main.nf
+  _nf_script_d44b16741231d381: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/deepvariant/rundeepvariant/main.nf
+  _nf_script_1d673abb3df3cb87: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/cnvkit/export/main.nf
+  _nf_script_a674c95e689c2717: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/varlociraptor/preprocess/main.nf
+  _nf_script_3c414025399242ba: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/parabricks/deepvariant/main.nf
+  _nf_script_0b1ab7ad0206a022: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_germline_all/main.nf
+  _nf_script_8f9c551e8e9b17ad: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gatk4/genomicsdbimport/main.nf
+  _nf_script_a7d5b863f2c71ea3: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/fastq_create_umi_consensus_fgbio/main.nf
+  _nf_script_3a7e4760cf8a0c3c: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/ascat/main.nf
+  _nf_script_2fa838af583d539b: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gatk4/filtermutectcalls/main.nf
+  _nf_script_8b3aa29fc5da86bf: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/vcf_concatenate_germline/main.nf
+  _nf_script_3cb57b49071b53e2: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gatk4/applybqsr/main.nf
+  _nf_script_fce9c45cfeef5915: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_haplotypecaller/main.nf
+  _nf_script_da1e6e3d6438dc59: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/cram_qc_mosdepth_samtools/main.nf
+  _nf_script_11b9b5972b6d6e5c: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/fgbio/copyumifromreadname/main.nf
+  _nf_script_da9dc142792d78b0: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/spring/decompress/main.nf
+  _nf_script_716efca2fe114d7c: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_somatic_muse/main.nf
+  _nf_script_c3e28f537c7260f5: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/samtools/index/main.nf
+  _nf_script_775cb937bb9ef6f0: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_tumor_only_all/main.nf
+  _nf_script_019fc570f59ed188: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/prepare_reference_cnvkit/main.nf
+  _nf_script_9000112af3be3278: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/manta/tumoronly/main.nf
+  _nf_script_90aea0b693ee88d4: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gatk4/filtervarianttranches/main.nf
+  _nf_script_adbfe222e7680c96: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/channel_variant_calling_create_csv/main.nf
+  _nf_script_c963850cdf340256: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/muse/call/main.nf
+  _nf_script_cc60373922dfc10f: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/msisensorpro/msisomatic/main.nf
+  _nf_script_18cc521cc72dec1d: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gatk4/cnnscorevariants/main.nf
+  _nf_script_819beef0c5ae6d6b: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/local/consensus_from_sites/main.nf
+  _nf_script_09513128324b95e1: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/vcf_variant_filtering_haplotypecaller/main.nf
+  _nf_script_7eb874d22cd9629b: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/sentieon/applyvarcal/main.nf
+  _nf_script_84077c769e5c4491: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gatk4/learnreadorientationmodel/main.nf
+  _nf_script_63a83bb28a5a7199: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/vcf_varlociraptor_single/main.nf
+  _nf_script_7d4447644a1ced6a: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/bwamem2/mem/main.nf
+  _nf_script_904bd8c346dced23: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_markduplicates/main.nf
+  _nf_script_87ba37320bc47d0d: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gatk4/gatherpileupsummaries/main.nf
+  _nf_script_47866bd6c6f99657: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gatk4/genotypegvcfs/main.nf
+  _nf_script_5bcee37ef91900be: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/prepare_intervals/main.nf
+  _nf_script_5db03ca41fe8b94f: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/post_variantcalling/main.nf
+  _nf_script_7cbf4c8330edd5d1: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/vcf_annotate_all/main.nf
+  _nf_script_19210b8227ab72c2: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_parabricks_deepvariant/main.nf
+  _nf_script_a3fdf6d41109970e: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/sentieon/tnscope/main.nf
+  _nf_script_6eeb0745827a2ac6: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/sentieon/dedup/main.nf
+  _nf_script_ea7d4c90ed44fe8c: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gawk/main.nf
+  _nf_script_91784210f7a90e9b: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/prepare_genome/main.nf
+  _nf_script_72fdcf461770365a: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gatk4/mergemutectstats/main.nf
+  _nf_script_aac03d7e7be77256: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_joint_calling_germline_gatk/main.nf
+  _nf_script_98d6ac64c852a01a: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gatk4/mutect2/main.nf
+  _nf_script_7ed3e97abd3c902c: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/bcftools/stats/main.nf
+  _nf_script_39770be0d5a347bd: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/prepare_snpsift_databases/main.nf
+  _nf_script_d5c2e23137485626: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/nf-core/cache_download_ensemblvep_snpeff/main.nf
+  _nf_script_cbe76cca0067415a: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/bcftools/view/main.nf
+  _nf_script_f499c3c88add1ba6: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_baserecalibrator_spark/main.nf
+  _nf_script_1e611abe0dfa6069: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_freebayes/main.nf
+  _nf_script_ba46c29aba6bc36f: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/sentieon/bwamem/main.nf
+  _nf_script_41af8eef2293d5b3: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_somatic_all/main.nf
+  _nf_script_88d32ec6a5c158e0: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/muse/sump/main.nf
+  _nf_script_eaabf87709f2b130: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/htslib/bgziptabix/main.nf
+  _nf_script_9199539b13f42279: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/unzip/main.nf
+  _nf_script_825d864d49441c1a: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/dragmap/align/main.nf
+  _nf_script_95dfdbef3f6ef8d9: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/bwa/mem/main.nf
+  _nf_script_e9bf570b72813cdd: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/vcflib/vcffilter/main.nf
+  _nf_script_66c0776820465403: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/nf-core/bam_ngscheckmate/main.nf
+  _nf_script_4d19e3f15f38ec0d: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/cnvkit/reference/main.nf
+  _nf_script_4c5273da8271f5ce: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gatk4/calculatecontamination/main.nf
+  _nf_script_1ad0893752533e93: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_somatic_manta/main.nf
+  _nf_script_a6e8a8c1035a8b2e: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/parabricks/mutectcaller/main.nf
+  _nf_script_23ac43567977941c: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gatk4/haplotypecaller/main.nf
+  _nf_script_69c9e63b998187a3: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_merge_index_samtools/main.nf
+  _nf_script_af3716c24783b6bf: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/bcftools/isec/main.nf
+  _nf_script_85543de97b15d3b3: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/fastq_preprocess_gatk/main.nf
+  _nf_script_185b02e451814fab: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_somatic_tiddit/main.nf
+  _nf_script_8e186d1b2a97aa63: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/bcftools/concat/main.nf
+  _nf_script_7ed5a39ebf9206b6: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_somatic_controlfreec/main.nf
+  _nf_script_1001a7d7f43197d7: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_somatic_deepsomatic/main.nf
+  _nf_script_5543d3b36a0495c2: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/vcf_consensus/main.nf
+  _nf_script_f8a2fd89167a8537: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/fastqc/main.nf
+  _nf_script_55e3726c7de02f36: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/channel_align_create_csv/main.nf
+  _nf_script_22402d18ef5bf32e: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/sentieon/varcal/main.nf
+  _nf_script_f1e66d6759980096: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_applybqsr_spark/main.nf
+  _nf_script_b1df8851cd071e9c: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/nf-core/utils_nfschema_plugin/main.nf
+  _nf_script_175981bace2ff520: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/sentieon/haplotyper/main.nf
+  _nf_script_7597d9d61856f971: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_somatic_ascat/main.nf
+  _nf_script_306cde53957fdc46: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/fgbio/groupreadsbyumi/main.nf
+  _nf_script_5c85eccabd3fb711: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/controlfreec/freec2circos/main.nf
+  _nf_script_89e3f54b71a8f39f: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gatk4/mergevcfs/main.nf
+  _nf_script_1f241f76262d74d7: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_somatic_tnscope/main.nf
+  _nf_script_28a41450a1e3c83c: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_somatic_parabricks_deepsomatic/main.nf
+  _nf_script_25dd6683374638a9: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/workflows/sarek.nf
+  _nf_script_6a944a4e7eae377b: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/controlfreec/freec/main.nf
+  _nf_script_ceeb4f0ae5528ed3: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/subworkflows/local/bam_variant_calling_germline_manta/main.nf
+  _nf_script_e13177edad4caaf7: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/samtools/view/main.nf
+  Main: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/main.nf
+  _nf_script_f69c03e5dfe8aa92: /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/modules/nf-core/gatk4/createsequencedictionary/main.nf
+Dec-08 16:42:55.171 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
+Dec-08 16:42:55.171 [main] DEBUG nextflow.Session - Session await
+Dec-08 16:42:55.257 [Actor Thread 13] DEBUG nextflow.sort.BigSort - Sort completed -- entries: 1; slices: 1; internal sort time: 0.001 s; external sort time: 0.013 s; total time: 0.014 s
+Dec-08 16:42:55.257 [Actor Thread 53] DEBUG nextflow.sort.BigSort - Sort completed -- entries: 1; slices: 1; internal sort time: 0.001 s; external sort time: 0.013 s; total time: 0.014 s
+Dec-08 16:42:55.263 [Actor Thread 13] DEBUG nextflow.file.FileCollector - Saved collect-files list to: /work/sarek/work/collect-file/d15691335502b073a41a438faffd540a
+Dec-08 16:42:55.263 [Actor Thread 53] DEBUG nextflow.file.FileCollector - Saved collect-files list to: /work/sarek/work/collect-file/6e34c6567cd4f042a9a6519c8b594615
+Dec-08 16:42:55.264 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-08 16:42:55.265 [Task submitter] INFO  nextflow.Session - [8b/6d0e6c] Submitted process > NFCORE_SAREK:PREPARE_INTERVALS:BEDTOOLS_SORT (chr20_10m)
+Dec-08 16:42:55.270 [Actor Thread 13] DEBUG nextflow.file.FileCollector - Deleting file collector temp dir: /tmp/nxf-3271944175726676377
+Dec-08 16:42:55.270 [Actor Thread 53] DEBUG nextflow.file.FileCollector - Deleting file collector temp dir: /tmp/nxf-5668884511478620552
+Dec-08 16:43:04.142 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 1; name: NFCORE_SAREK:PREPARE_INTERVALS:BEDTOOLS_SORT (chr20_10m); status: COMPLETED; exit: 0; error: -; workDir: /work/sarek/work/8b/6d0e6c3a412e3e278250869ef14ef1]
+Dec-08 16:43:04.143 [Task monitor] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'TaskFinalizer' minSize=10; maxSize=24; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Dec-08 16:43:04.177 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-08 16:43:04.177 [Task submitter] INFO  nextflow.Session - [6a/b76db0] Submitted process > NFCORE_SAREK:PREPARE_INTERVALS:CREATE_INTERVALS_BED (chr20_10m.sorted.bed)
+Dec-08 16:43:04.187 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-08 16:43:04.187 [Task submitter] INFO  nextflow.Session - [db/01b689] Submitted process > NFCORE_SAREK:PREPARE_INTERVALS:TABIX_BGZIPTABIX_INTERVAL_COMBINED (chr20_10m)
+Dec-08 16:43:07.292 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 3; name: NFCORE_SAREK:PREPARE_INTERVALS:CREATE_INTERVALS_BED (chr20_10m.sorted.bed); status: COMPLETED; exit: 0; error: -; workDir: /work/sarek/work/6a/b76db09f30513c2a4b6d9fb060c477]
+Dec-08 16:43:07.315 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-08 16:43:07.315 [Task submitter] INFO  nextflow.Session - [ec/134ba1] Submitted process > NFCORE_SAREK:PREPARE_INTERVALS:TABIX_BGZIPTABIX_INTERVAL_SPLIT (chr20_10000001-20000000)
+Dec-08 16:43:07.328 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-08 16:43:07.329 [Task submitter] INFO  nextflow.Session - [e9/2bdb3f] Submitted process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:GATK4_HAPLOTYPECALLER (HG002)
+Dec-08 16:43:08.311 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 2; name: NFCORE_SAREK:PREPARE_INTERVALS:TABIX_BGZIPTABIX_INTERVAL_COMBINED (chr20_10m); status: COMPLETED; exit: 0; error: -; workDir: /work/sarek/work/db/01b6896760e28a27ef789536e5621f]
+Dec-08 16:43:08.318 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 4; name: NFCORE_SAREK:PREPARE_INTERVALS:TABIX_BGZIPTABIX_INTERVAL_SPLIT (chr20_10000001-20000000); status: COMPLETED; exit: 0; error: -; workDir: /work/sarek/work/ec/134ba10b4d557517c7868b57c9db00]
+Dec-08 16:44:00.855 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 5; name: NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:GATK4_HAPLOTYPECALLER (HG002); status: COMPLETED; exit: 0; error: -; workDir: /work/sarek/work/e9/2bdb3f958fbd5460cf09518959eec1]
+Dec-08 16:44:00.919 [TaskFinalizer-5] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_VARIANT_CALLING_HAPLOTYPECALLER:GATK4_HAPLOTYPECALLER > Skipping output binding because one or more optional files are missing: fileoutparam<2:1>
+Dec-08 16:44:00.923 [TaskFinalizer-5] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'PublishDir' minSize=10; maxSize=24; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Dec-08 16:44:00.952 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-08 16:44:00.952 [Task submitter] INFO  nextflow.Session - [b6/e0075d] Submitted process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:GATK4_GENOMICSDBIMPORT (joint_variant_calling)
+Dec-08 16:44:15.782 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 6; name: NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:GATK4_GENOMICSDBIMPORT (joint_variant_calling); status: COMPLETED; exit: 0; error: -; workDir: /work/sarek/work/b6/e0075d5b86c5afba5d655220f8ee2c]
+Dec-08 16:44:15.786 [TaskFinalizer-6] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:GATK4_GENOMICSDBIMPORT > Skipping output binding because one or more optional files are missing: fileoutparam<1:1>
+Dec-08 16:44:15.786 [TaskFinalizer-6] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:GATK4_GENOMICSDBIMPORT > Skipping output binding because one or more optional files are missing: fileoutparam<2:1>
+Dec-08 16:44:15.802 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-08 16:44:15.803 [Task submitter] INFO  nextflow.Session - [8a/344bba] Submitted process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:GATK4_GENOTYPEGVCFS (joint_variant_calling)
+Dec-08 16:44:21.961 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 7; name: NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:GATK4_GENOTYPEGVCFS (joint_variant_calling); status: COMPLETED; exit: 0; error: -; workDir: /work/sarek/work/8a/344bba5207767f8d5629975168fc6f]
+Dec-08 16:44:21.979 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-08 16:44:21.980 [Task submitter] INFO  nextflow.Session - [a6/7fd742] Submitted process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:BCFTOOLS_SORT (joint_variant_calling)
+Dec-08 16:44:28.573 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 8; name: NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:BCFTOOLS_SORT (joint_variant_calling); status: COMPLETED; exit: 0; error: -; workDir: /work/sarek/work/a6/7fd742e86d29a236d69dbc6fb81358]
+Dec-08 16:44:28.576 [TaskFinalizer-8] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:BCFTOOLS_SORT > Skipping output binding because one or more optional files are missing: fileoutparam<1:1>
+Dec-08 16:44:28.588 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Dec-08 16:44:28.588 [Task submitter] INFO  nextflow.Session - [b2/3fe05b] Submitted process > NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:MERGE_GENOTYPEGVCFS (joint_variant_calling)
+Dec-08 16:44:31.588 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 9; name: NFCORE_SAREK:SAREK:BAM_VARIANT_CALLING_GERMLINE_ALL:BAM_JOINT_CALLING_GERMLINE_GATK:MERGE_GENOTYPEGVCFS (joint_variant_calling); status: COMPLETED; exit: 0; error: -; workDir: /work/sarek/work/b2/3fe05b0382deea000d70c4e070d45b]
+Dec-08 16:44:31.617 [Actor Thread 23] DEBUG nextflow.sort.BigSort - Sort completed -- entries: 1; slices: 1; internal sort time: 0.0 s; external sort time: 0.0 s; total time: 0.0 s
+Dec-08 16:44:31.622 [Actor Thread 23] DEBUG nextflow.file.FileCollector - Saved collect-files list to: /work/sarek/work/collect-file/d152b4f022239dcb194cb4fe25729804
+Dec-08 16:44:31.623 [Actor Thread 23] DEBUG nextflow.file.FileCollector - Deleting file collector temp dir: /tmp/nxf-2670444826605252644
+Dec-08 16:44:31.652 [Actor Thread 23] DEBUG nextflow.sort.BigSort - Sort completed -- entries: 1; slices: 1; internal sort time: 0.0 s; external sort time: 0.001 s; total time: 0.001 s
+Dec-08 16:44:31.655 [Actor Thread 23] DEBUG nextflow.file.FileCollector - Saved collect-files list to: /work/sarek/work/collect-file/d4e060d60feb5ba91beb2c98413e21b0
+Dec-08 16:44:31.656 [Actor Thread 23] DEBUG nextflow.file.FileCollector - Deleting file collector temp dir: /tmp/nxf-15300569442064435383
+Dec-08 16:44:31.659 [main] DEBUG nextflow.Session - Session await > all processes finished
+Dec-08 16:44:31.688 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: local) - terminating tasks monitor poll loop
+Dec-08 16:44:31.688 [main] DEBUG nextflow.Session - Session await > all barriers passed
+Dec-08 16:44:31.691 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'TaskFinalizer' shutdown completed (hard=false)
+Dec-08 16:44:31.691 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'PublishDir' shutdown completed (hard=false)
+Dec-08 16:44:31.694 [main] INFO  nextflow.Nextflow - -[0;35m[nf-core/sarek][0;32m Pipeline completed successfully[0m-
+Dec-08 16:44:31.712 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=9; failedCount=0; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=2m 1s; failedDuration=0ms; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=3; peakCpus=4; peakMemory=14 GB; ]
+Dec-08 16:44:31.941 [main] DEBUG nextflow.trace.ReportObserver - Workflow completed -- rendering execution report
+Dec-08 16:44:32.330 [main] DEBUG nextflow.trace.TimelineObserver - Workflow completed -- rendering execution timeline
+Dec-08 16:44:32.406 [main] DEBUG nextflow.trace.TraceFileObserver - Workflow completed -- saving trace file
+Dec-08 16:44:32.458 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
+Dec-08 16:44:32.464 [main] INFO  org.pf4j.AbstractPluginManager - Stop plugin 'nf-schema@2.7.2'
+Dec-08 16:44:32.464 [main] DEBUG nextflow.plugin.BasePlugin - Plugin stopped nf-schema
+Dec-08 16:44:32.464 [main] INFO  org.pf4j.AbstractPluginManager - Stop plugin 'nf-prov@1.7.0'
+Dec-08 16:44:32.464 [main] DEBUG nextflow.plugin.BasePlugin - Plugin stopped nf-prov
+Dec-08 16:44:32.464 [main] INFO  org.pf4j.AbstractPluginManager - Stop plugin 'nf-fgbio@1.0.0'
+Dec-08 16:44:32.464 [main] DEBUG nextflow.plugin.BasePlugin - Plugin stopped nf-fgbio
+Dec-08 16:44:32.464 [main] INFO  org.pf4j.AbstractPluginManager - Stop plugin 'nf-core-utils@0.4.0'
+Dec-08 16:44:32.464 [main] DEBUG nextflow.plugin.BasePlugin - Plugin stopped nf-core-utils
+Dec-08 16:44:32.465 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'FileTransfer' shutdown completed (hard=false)
+Dec-08 16:44:32.466 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye

@@ -1,0 +1,11 @@
+{
+  "shards_parsed": 401,
+  "sum_core_sec": 23016.6,
+  "sum_core_hours": 6.393,
+  "min_sec": 0.6,
+  "p50_sec": 72.6,
+  "p95_sec": 106.2,
+  "max_sec": 294.6,
+  "scatter_wall_ms": 515136,
+  "gather_index_ms": 1513
+}

@@ -1,0 +1,4 @@
+>>> TIMING [broad47_chr20_10m_gvcf_4t]: 288.21s
+>>> TIMING [broad47_chr20_10m_none_4t]: 224.30s
+>>> TIMING [cladecall_v112_chr20_10m_gvcf_4t]: 20.03s
+>>> TIMING [cladecall_v112_chr20_10m_none_4t]: 12.70s

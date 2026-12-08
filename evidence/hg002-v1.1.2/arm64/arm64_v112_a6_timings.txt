@@ -1,0 +1,4 @@
+>>> TIMING [bwa_mem3_index]: 111.51s
+>>> TIMING [cladecall_v112_64c_turnkey_gvcf]: 1367.77s
+>>> TIMING [cladecall_v112_64c_full_gvcf_logless]: 10483.75s
+>>> TIMING [cladecall_v112_64c_full_none_default]: 364.33s

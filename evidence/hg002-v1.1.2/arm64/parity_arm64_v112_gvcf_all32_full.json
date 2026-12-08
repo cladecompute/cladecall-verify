@@ -1,0 +1,639 @@
+{
+  "label_a": "cladecall_v112_logless_equiv_broad47",
+  "label_b": "cladecall_v112_64c_default_neon_f64",
+  "records_a": 489975011,
+  "records_b": 489975011,
+  "sha256_a": "ef341850ca5a2399ff31affa2f59d4d2875831fd66970469f0ba51990066327f",
+  "sha256_b": "e64c6d3ab9066b91a8efad44cedbd6882e6ad5c5134a61adcd39178ab2f97c01",
+  "body_identical": false,
+  "body_diff_lines": 32,
+  "diff_summary": {
+    "gt_diffs": 0,
+    "qual_diffs": 0,
+    "gq_diffs": 0,
+    "ad_diffs": 0,
+    "alt_diffs": 0,
+    "info_diffs": 1,
+    "nonref_pl_only": 28,
+    "refblock_dp_only": 1,
+    "qd_only": 0,
+    "other": 3,
+    "max_pl_delta": 45
+  },
+  "structural_header_identical": true,
+  "structural_header_diff": [],
+  "body_diff_examples": [
+    {
+      "record_num": 21349037,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 22,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr1\t123926494\t.\tC\tG,T,<NON_REF>\t6055.64\t.\tBaseQRankSum=1.346;DP=347;ExcessHet=0.0000;MLEAC=1,0,0;MLEAF=0.500,0.00,0.00;MQRankSum=-4.374;RAW_MQandDP=302834,347;ReadPosRankSum=-1.933\tGT:AD:DP:GQ:PL:SB\t0/1:72,200,1,0:273:99:6063,0,1706,6742,2553,13633,6717,2567,12127,11715:17,55,60,141",
+      "b": "chr1\t123926494\t.\tC\tG,T,<NON_REF>\t6055.64\t.\tBaseQRankSum=1.346;DP=347;ExcessHet=0.0000;MLEAC=1,0,0;MLEAF=0.500,0.00,0.00;MQRankSum=-4.374;RAW_MQandDP=302834,347;ReadPosRankSum=-1.933\tGT:AD:DP:GQ:PL:SB\t0/1:72,200,1,0:273:99:6063,0,1706,6742,2553,13633,6717,2567,12147,11737:17,55,60,141"
+    },
+    {
+      "record_num": 21547084,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 23,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr1\t143192966\t.\tT\tA,<NON_REF>\t1627.64\t.\tBaseQRankSum=-7.985;DP=621;ExcessHet=0.0000;MLEAC=1,0;MLEAF=0.500,0.00;MQRankSum=5.831;RAW_MQandDP=562827,621;ReadPosRankSum=-2.216\tGT:AD:DP:GQ:PL:SB\t0/1:528,91,0:619:99:1635,0,21350,3310,19454,22458:345,109,87,4",
+      "b": "chr1\t143192966\t.\tT\tA,<NON_REF>\t1627.64\t.\tBaseQRankSum=-7.985;DP=621;ExcessHet=0.0000;MLEAC=1,0;MLEAF=0.500,0.00;MQRankSum=5.831;RAW_MQandDP=562827,621;ReadPosRankSum=-2.216\tGT:AD:DP:GQ:PL:SB\t0/1:528,91,0:619:99:1635,0,21350,3310,19434,22435:345,109,87,4"
+    },
+    {
+      "record_num": 21557237,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 23,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr1\t143255609\t.\tTATTCGATTGCATTCGATAATTCC\tT,AATTCGATTGCATTCGATAATTCC,<NON_REF>\t2959.60\t.\tBaseQRankSum=1.056;DP=1813;ExcessHet=0.0000;MLEAC=1,0,0;MLEAF=0.500,0.00,0.00;MQRankSum=-6.151;RAW_MQandDP=1844468,1813;ReadPosRankSum=-3.234\tGT:AD:DP:GQ:PL:SB\t0/1:1395,214,1,0:1610:99:2967,0,58152,7911,54569,69155,7993,57296,67474,69079:413,982,102,113",
+      "b": "chr1\t143255609\t.\tTATTCGATTGCATTCGATAATTCC\tT,AATTCGATTGCATTCGATAATTCC,<NON_REF>\t2959.60\t.\tBaseQRankSum=1.056;DP=1813;ExcessHet=0.0000;MLEAC=1,0,0;MLEAF=0.500,0.00,0.00;MQRankSum=-6.151;RAW_MQandDP=1844468,1813;ReadPosRankSum=-3.234\tGT:AD:DP:GQ:PL:SB\t0/1:1395,214,1,0:1610:99:2967,0,58152,7911,54569,69155,7993,57316,67474,69102:413,982,102,113"
+    },
+    {
+      "record_num": 21559048,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 22,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr1\t143267085\t.\tGGAATGGAATTATCGAATGCAATCGAATGGAATTATCGAATGCAATC\tG,TGAATGGAATTATCGAATGCAATCGAATGGAATTATCGAATGCAATC,CGAATGGAATTATCGAATGCAATCGAATGGAATTATCGAATGCAATC,AGAATGGAATTATCGAATGCAATCGAATGGAATTATCGAATGCAATC,<NON_REF>\t6965.60\t.\tBaseQRankSum=-3.651;DP=1854;ExcessHet=0.0000;MLEAC=1,0,0,0,0;MLEAF=0.500,0.00,0.00,0.00,0.00;MQRankSum=-11.009;RAW_MQandDP=3707430,1854;ReadPosRankSum=-0.647\tGT:AD:DP:GQ:PL:SB\t0/1:1269,285,36,144,18,0:1752:99:6973,0,54593,9788,54040,67474,5452,45684,57516,58365,10396,52393,64184,58053,65598,11308,54857,66653,59157,65856,68165:575,694,260,223",
+      "b": "chr1\t143267085\t.\tGGAATGGAATTATCGAATGCAATCGAATGGAATTATCGAATGCAATC\tG,TGAATGGAATTATCGAATGCAATCGAATGGAATTATCGAATGCAATC,CGAATGGAATTATCGAATGCAATCGAATGGAATTATCGAATGCAATC,AGAATGGAATTATCGAATGCAATCGAATGGAATTATCGAATGCAATC,<NON_REF>\t6965.60\t.\tBaseQRankSum=-3.651;DP=1854;ExcessHet=0.0000;MLEAC=1,0,0,0,0;MLEAF=0.500,0.00,0.00,0.00,0.00;MQRankSum=-11.009;RAW_MQandDP=3707430,1854;ReadPosRankSum=-0.647\tGT:AD:DP:GQ:PL:SB\t0/1:1269,285,36,144,18,0:1752:99:6973,0,54593,9788,54040,67474,5452,45684,57516,58365,10396,52393,64184,58053,65598,11308,54837,66633,59157,65856,68143:575,694,260,223"
+    },
+    {
+      "record_num": 31941825,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 14,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr1\t207617600\t.\tTATATATATATATAGAGAGAGAG\tT,TAG,<NON_REF>\t54.60\t.\tBaseQRankSum=-0.191;DP=21;ExcessHet=0.0000;MLEAC=0,1,0;MLEAF=0.00,0.500,0.00;MQRankSum=0.000;RAW_MQandDP=72612,21;ReadPosRankSum=1.393\tGT:AD:DP:GQ:PL:SB\t0/2:11,1,2,0:14:30:62,30,527,0,440,477,85,529,481,584:4,7,3,0",
+      "b": "chr1\t207617600\t.\tTATATATATATATAGAGAGAGAG\tT,TAG,<NON_REF>\t54.60\t.\tBaseQRankSum=-0.191;DP=21;ExcessHet=0.0000;MLEAC=0,1,0;MLEAF=0.00,0.500,0.00;MQRankSum=0.000;RAW_MQandDP=72612,21;ReadPosRankSum=1.393\tGT:AD:DP:GQ:PL:SB\t0/2:11,1,2,0:14:30:62,30,527,0,440,477,85,519,480,570:4,7,3,0"
+    },
+    {
+      "record_num": 31941826,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 14,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr1\t207617602\t.\tTATATATATATAGAGAGAGAGAGAGAGAG\tT,TAGAGAGAG,*,TAGAGAGAGAG,<NON_REF>\t202.01\t.\tDP=21;ExcessHet=0.0000;MLEAC=1,0,1,0,0;MLEAF=0.500,0.00,0.500,0.00,0.00;RAW_MQandDP=72612,21\tGT:AD:DP:GQ:PL:SB\t1/3:0,6,0,3,0,0:9:99:321,112,345,344,270,611,212,0,352,435,341,248,570,349,588,347,273,605,355,583,613:0,0,5,4",
+      "b": "chr1\t207617602\t.\tTATATATATATAGAGAGAGAGAGAGAGAG\tT,TAGAGAGAG,*,TAGAGAGAGAG,<NON_REF>\t202.01\t.\tDP=21;ExcessHet=0.0000;MLEAC=1,0,1,0,0;MLEAF=0.500,0.00,0.500,0.00,0.00;RAW_MQandDP=72612,21\tGT:AD:DP:GQ:PL:SB\t1/3:0,6,0,3,0,0:9:99:321,112,345,344,270,611,212,0,352,435,341,248,570,349,588,347,259,594,355,583,600:0,0,5,4"
+    },
+    {
+      "record_num": 53734375,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 23,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr2\t90389934\t.\tC\tT,<NON_REF>\t6385.64\t.\tBaseQRankSum=1.065;DP=1047;ExcessHet=0.0000;MLEAC=1,0;MLEAF=0.500,0.00;MQRankSum=-5.495;RAW_MQandDP=1553162,1047;ReadPosRankSum=-2.267\tGT:AD:DP:GQ:PL:SB\t0/1:766,240,0:1006:99:6393,0,28306,9036,29631,41020:458,308,162,78",
+      "b": "chr2\t90389934\t.\tC\tT,<NON_REF>\t6385.64\t.\tBaseQRankSum=1.065;DP=1047;ExcessHet=0.0000;MLEAC=1,0;MLEAF=0.500,0.00;MQRankSum=-5.495;RAW_MQandDP=1553162,1047;ReadPosRankSum=-2.267\tGT:AD:DP:GQ:PL:SB\t0/1:766,240,0:1006:99:6393,0,28306,9035,29631,40997:458,308,162,78"
+    },
+    {
+      "record_num": 53734376,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 22,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr2\t90389935\t.\tT\t*,C,<NON_REF>\t6307.64\t.\tBaseQRankSum=-1.087;DP=1049;ExcessHet=0.0000;MLEAC=0,1,0;MLEAF=0.00,0.500,0.00;MQRankSum=0.361;RAW_MQandDP=1554044,1049;ReadPosRankSum=1.142\tGT:AD:DP:GQ:PL:SB\t0/2:767,4,258,0:1029:99:6315,8984,43766,0,29298,27837,9031,41507,29255,40701:481,286,154,108",
+      "b": "chr2\t90389935\t.\tT\t*,C,<NON_REF>\t6307.64\t.\tBaseQRankSum=-1.087;DP=1049;ExcessHet=0.0000;MLEAC=0,1,0;MLEAF=0.00,0.500,0.00;MQRankSum=0.361;RAW_MQandDP=1554044,1049;ReadPosRankSum=1.142\tGT:AD:DP:GQ:PL:SB\t0/2:767,4,258,0:1029:99:6315,8984,43766,0,29298,27837,9031,41487,29255,40679:481,286,154,108"
+    },
+    {
+      "record_num": 53734393,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 1,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr2\t90390109\t.\tC\tCCAATGGACACGAATGGA,CCAATGGACAGGAATGGA,CCAATGGACAAGAATGGA,CCAGTGGACAGGAATGGA,<NON_REF>\t21063.02\t.\tDP=526;ExcessHet=0.0000;MLEAC=1,1,0,0,0;MLEAF=0.500,0.500,0.00,0.00,0.00;RAW_MQandDP=800230,526\tGT:AD:DP:GQ:PL:SB\t1/2:0,122,209,10,0,0:341:99:21080,8579,7476,6321,0,5111,13859,7652,4082,13058,19507,8344,6215,13368,19214,18347,8458,6201,13659,17847,17843:0,0,239,102",
+      "b": "chr2\t90390109\t.\tC\tCCAATGGACACGAATGGA,CCAATGGACAGGAATGGA,CCAATGGACAAGAATGGA,CCAGTGGACAGGAATGGA,<NON_REF>\t21063.02\t.\tDP=526;ExcessHet=0.0000;MLEAC=1,1,0,0,0;MLEAF=0.500,0.500,0.00,0.00,0.00;RAW_MQandDP=800230,526\tGT:AD:DP:GQ:PL:SB\t1/2:0,122,209,10,0,0:341:99:21080,8579,7476,6321,0,5111,13859,7652,4082,13058,19507,8344,6215,13368,19214,18347,8458,6202,13659,17847,17843:0,0,239,102"
+    },
+    {
+      "record_num": 57622041,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 23,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr2\t116513264\t.\tA\tG,ATG,ATATG,<NON_REF>\t1353.06\t.\tDP=36;ExcessHet=0.0000;MLEAC=1,0,1,0;MLEAF=0.500,0.00,0.500,0.00;RAW_MQandDP=120934,36\tGT:AD:DP:GQ:PL:SB\t1/3:0,12,4,14,0:30:99:1370,651,615,777,276,704,518,0,380,450,1247,647,775,516,1231:0,0,18,12",
+      "b": "chr2\t116513264\t.\tA\tG,ATG,ATATG,<NON_REF>\t1353.06\t.\tDP=36;ExcessHet=0.0000;MLEAC=1,0,1,0;MLEAF=0.500,0.00,0.500,0.00;RAW_MQandDP=120934,36\tGT:AD:DP:GQ:PL:SB\t1/3:0,12,4,14,0:30:99:1370,651,615,777,276,704,518,0,380,450,1224,644,772,513,1209:0,0,18,12"
+    },
+    {
+      "record_num": 64656796,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 45,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr2\t161226860\t.\tA\tATGAGAAGGGTAATAAACAACCATGAGGTCTTTTTCTTTTGTCAATATACAACGTGATTATAC,ATGAGAAGGTTAATAAACAACCATGAGGTCTTTTTCTTTTGTCAATATACAACGTGATTATAC,<NON_REF>\t2916.02\t.\tDP=84;ExcessHet=0.0000;MLEAC=1,1,0;MLEAF=0.500,0.500,0.00;RAW_MQandDP=302400,84\tGT:AD:DP:GQ:PL:SB\t1/2:0,17,24,0:41:99:2933,847,687,744,0,956,2833,878,953,2978:0,0,23,18",
+      "b": "chr2\t161226860\t.\tA\tATGAGAAGGGTAATAAACAACCATGAGGTCTTTTTCTTTTGTCAATATACAACGTGATTATAC,ATGAGAAGGTTAATAAACAACCATGAGGTCTTTTTCTTTTGTCAATATACAACGTGATTATAC,<NON_REF>\t2916.02\t.\tDP=84;ExcessHet=0.0000;MLEAC=1,1,0;MLEAF=0.500,0.500,0.00;RAW_MQandDP=302400,84\tGT:AD:DP:GQ:PL:SB\t1/2:0,17,24,0:41:99:2933,847,687,744,0,956,2794,878,953,2933:0,0,23,18"
+    },
+    {
+      "record_num": 114968596,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 17,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr4\t35224087\t.\tA\tAC,C,<NON_REF>\t1058.06\t.\tDP=32;ExcessHet=0.0000;MLEAC=1,1,0;MLEAF=0.500,0.500,0.00;RAW_MQandDP=115200,32\tGT:AD:DP:GQ:PL:SB\t1/2:0,13,13,0:26:99:1075,473,408,472,0,484,1048,471,506,1060:0,0,11,15",
+      "b": "chr4\t35224087\t.\tA\tAC,C,<NON_REF>\t1058.06\t.\tDP=32;ExcessHet=0.0000;MLEAC=1,1,0;MLEAF=0.500,0.500,0.00;RAW_MQandDP=115200,32\tGT:AD:DP:GQ:PL:SB\t1/2:0,13,13,0:26:99:1075,473,408,472,0,484,1034,470,506,1043:0,0,11,15"
+    },
+    {
+      "record_num": 262664766,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 22,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr10\t1867898\t.\tA\tAAATACTACATAAATACTGCAATGTACATAAATAGTACAGTGTACATAAATACTAAATAAATACTGCAATGTACATG,AAATACTACATAAATACTGCAATGTACATAAATAGTACAGTGTACCTAAATACTAAATAAATACTGCAATGTACATG,<NON_REF>\t2356.02\t.\tDP=59;ExcessHet=0.0000;MLEAC=1,1,0;MLEAF=0.500,0.500,0.00;RAW_MQandDP=207800,59\tGT:AD:DP:GQ:PL:SB\t1/2:0,30,17,0:47:99:2373,722,598,1208,0,1103,2276,721,1200,2245:0,0,28,19",
+      "b": "chr10\t1867898\t.\tA\tAAATACTACATAAATACTGCAATGTACATAAATAGTACAGTGTACATAAATACTAAATAAATACTGCAATGTACATG,AAATACTACATAAATACTGCAATGTACATAAATAGTACAGTGTACCTAAATACTAAATAAATACTGCAATGTACATG,<NON_REF>\t2356.02\t.\tDP=59;ExcessHet=0.0000;MLEAC=1,1,0;MLEAF=0.500,0.500,0.00;RAW_MQandDP=207800,59\tGT:AD:DP:GQ:PL:SB\t1/2:0,30,17,0:47:99:2373,722,598,1208,0,1103,2256,721,1200,2223:0,0,28,19"
+    },
+    {
+      "record_num": 268985103,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 16,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr10\t38528496\t.\tTTCGAATGGAATGGAATGCAATGGACTCGAATGAAATGG\t*,T,<NON_REF>\t0\t.\tBaseQRankSum=-0.048;DP=581;ExcessHet=0.0000;MLEAC=1,0,0;MLEAF=0.500,0.00,0.00;MQRankSum=-2.232;RAW_MQandDP=2066905,581;ReadPosRankSum=-5.391\tGT:AD:DP:GQ:PGT:PID:PL:PS:SB\t1|0:249,161,73,0:483:99:0|1:38528493_GGA_*:3153,0,9181,1751,6765,14143,4263,9617,13254,15762:38528493:123,126,119,115",
+      "b": "chr10\t38528496\t.\tTTCGAATGGAATGGAATGCAATGGACTCGAATGAAATGG\t*,T,<NON_REF>\t0\t.\tBaseQRankSum=-0.048;DP=581;ExcessHet=0.0000;MLEAC=1,0,0;MLEAF=0.500,0.00,0.00;MQRankSum=-2.232;RAW_MQandDP=2066905,581;ReadPosRankSum=-5.391\tGT:AD:DP:GQ:PGT:PID:PL:PS:SB\t1|0:249,161,73,0:483:99:0|1:38528493_GGA_*:3153,0,9181,1751,6765,14143,4262,9617,13241,15746:38528493:123,126,119,115"
+    },
+    {
+      "record_num": 349629602,
+      "classification": {
+        "category": "refblock_dp_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "DP"
+        ],
+        "max_pl_delta": 0,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr14\t52837364\t.\tG\t<NON_REF>\t.\t.\tEND=52837399\tGT:DP:GQ:MIN_DP:PL\t0/0:59:99:54:0,120,1800",
+      "b": "chr14\t52837364\t.\tG\t<NON_REF>\t.\t.\tEND=52837399\tGT:DP:GQ:MIN_DP:PL\t0/0:58:99:54:0,120,1800"
+    },
+    {
+      "record_num": 379705099,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 16,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr16\t46394352\t.\tAACCATC\tAATC,A,<NON_REF>\t19616.01\t.\tBaseQRankSum=-2.142;DP=2242;ExcessHet=0.0000;MLEAC=1,0,0;MLEAF=0.500,0.00,0.00;MQRankSum=-8.086;RAW_MQandDP=2664883,2242;ReadPosRankSum=6.672\tGT:AD:DP:GQ:PL:SB\t0/1:276,1045,288,0:1609:99:37076,0,5187,27663,2790,46514,34393,8884,39357,45455:147,61,985,58",
+      "b": "chr16\t46394352\t.\tAACCATC\tAATC,A,<NON_REF>\t19616.01\t.\tBaseQRankSum=-2.142;DP=2242;ExcessHet=0.0000;MLEAC=1,0,0;MLEAF=0.500,0.00,0.00;MQRankSum=-8.086;RAW_MQandDP=2664883,2242;ReadPosRankSum=6.672\tGT:AD:DP:GQ:PL:SB\t0/1:276,1045,288,0:1609:99:37076,0,5187,27663,2790,46514,34391,8882,39342,45439:147,61,985,58"
+    },
+    {
+      "record_num": 379705102,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 1,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr16\t46394357\t.\tTCATCGAATTGAACCCAATGGAATCATTAAATGGACTCGAATAGAA\t*,TTTGAACCCAATGGAATCATTAAATGGACTCGAATAGAA,T,GCATCGAATTGAACCCAATGGAATCATTAAATGGACTCGAATAGAA,<NON_REF>\t0\t.\tBaseQRankSum=-3.313;DP=2035;ExcessHet=0.0000;MLEAC=1,0,0,0,0;MLEAF=0.500,0.00,0.00,0.00,0.00;MQRankSum=6.168;RAW_MQandDP=2451289,2035;ReadPosRankSum=0.249\tGT:AD:DP:GQ:PL:SB\t0/1:1092,431,4,5,8,0:1540:99:11286,0,33040,16397,37725,84613,16489,36524,74998,72566,16282,36885,75668,70930,74693,16633,37161,76325,72616,72840,73985:966,126,420,28",
+      "b": "chr16\t46394357\t.\tTCATCGAATTGAACCCAATGGAATCATTAAATGGACTCGAATAGAA\t*,TTTGAACCCAATGGAATCATTAAATGGACTCGAATAGAA,T,GCATCGAATTGAACCCAATGGAATCATTAAATGGACTCGAATAGAA,<NON_REF>\t0\t.\tBaseQRankSum=-3.313;DP=2035;ExcessHet=0.0000;MLEAC=1,0,0,0,0;MLEAF=0.500,0.00,0.00,0.00,0.00;MQRankSum=6.168;RAW_MQandDP=2451289,2035;ReadPosRankSum=0.249\tGT:AD:DP:GQ:PL:SB\t0/1:1092,431,4,5,8,0:1540:99:11286,0,33040,16397,37725,84613,16489,36524,74998,72566,16282,36885,75668,70930,74693,16633,37161,76325,72616,72840,73984:966,126,420,28"
+    },
+    {
+      "record_num": 379705103,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 16,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr16\t46394359\t.\tATCGAATTGAACCCAATGGAATCATTAAATGGACTCGAATAGAATCATCGAATGGAC\t*,A,<NON_REF>\t0\t.\tBaseQRankSum=-1.657;DP=1980;ExcessHet=0.0000;MLEAC=1,0,0;MLEAF=0.500,0.00,0.00;MQRankSum=6.289;RAW_MQandDP=2384406,1980;ReadPosRankSum=1.383\tGT:AD:DP:GQ:PGT:PID:PL:PS:SB\t1|0:1271,253,8,0:1532:99:0|1:46394359_ATCGAATTGAACCCAATGGAATCATTAAATGGACTCGAATAGAATCATCGAATGGAC_*:4322,0,39789,9692,43282,74389,9788,43135,66091,63805:46394359:1129,142,245,16",
+      "b": "chr16\t46394359\t.\tATCGAATTGAACCCAATGGAATCATTAAATGGACTCGAATAGAATCATCGAATGGAC\t*,A,<NON_REF>\t0\t.\tBaseQRankSum=-1.657;DP=1980;ExcessHet=0.0000;MLEAC=1,0,0;MLEAF=0.500,0.00,0.00;MQRankSum=6.289;RAW_MQandDP=2384406,1980;ReadPosRankSum=1.383\tGT:AD:DP:GQ:PGT:PID:PL:PS:SB\t1|0:1271,253,8,0:1532:99:0|1:46394359_ATCGAATTGAACCCAATGGAATCATTAAATGGACTCGAATAGAATCATCGAATGGAC_*:4322,0,39789,9692,43282,74389,9788,43135,66078,63789:46394359:1129,142,245,16"
+    },
+    {
+      "record_num": 379705104,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 1,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr16\t46394361\t.\tCGAATTGAACCCAATGGAATCATTAAATGGACTCGAATAGAATCATCGAATGGACTCGAATGGAATCATCATCGAATGGAATAGAATGGAGTCTGGA\tC,*,CATCATTAAATGGACTCGAATAGAATCATCGAATGGACTCGAATGGAATCATCATCGAATGGAATAGAATGGAGTCTGGA,CAATTGAACCCAATGGAATCATTAAATGGACTCGAATAGAATCATCGAATGGACTCGAATGGAATCATCATCGAATGGAATAGAATGGAGTCTGGA,TGAATTGAACCCAATGGAATCATTAAATGGACTCGAATAGAATCATCGAATGGACTCGAATGGAATCATCATCGAATGGAATAGAATGGAGTCTGGA,<NON_REF>\t15604.04\t.\tBaseQRankSum=-3.693;DP=1987;ExcessHet=0.0000;MLEAC=1,0,0,0,0,0;MLEAF=0.500,0.00,0.00,0.00,0.00,0.00;MQRankSum=-7.344;RAW_MQandDP=2418444,1987;ReadPosRankSum=3.880\tGT:AD:DP:GQ:PL:SB\t0/1:367,830,268,4,5,16,0:1490:99:30249,0,12109,15575,4186,29135,32289,16151,31852,57659,34627,16445,33311,60046,72265,33984,14721,31996,57086,65574,65084,32720,16186,31999,56696,59617,57592,57074:287,80,1059,64",
+      "b": "chr16\t46394361\t.\tCGAATTGAACCCAATGGAATCATTAAATGGACTCGAATAGAATCATCGAATGGACTCGAATGGAATCATCATCGAATGGAATAGAATGGAGTCTGGA\tC,*,CATCATTAAATGGACTCGAATAGAATCATCGAATGGACTCGAATGGAATCATCATCGAATGGAATAGAATGGAGTCTGGA,CAATTGAACCCAATGGAATCATTAAATGGACTCGAATAGAATCATCGAATGGACTCGAATGGAATCATCATCGAATGGAATAGAATGGAGTCTGGA,TGAATTGAACCCAATGGAATCATTAAATGGACTCGAATAGAATCATCGAATGGACTCGAATGGAATCATCATCGAATGGAATAGAATGGAGTCTGGA,<NON_REF>\t15604.04\t.\tBaseQRankSum=-3.693;DP=1987;ExcessHet=0.0000;MLEAC=1,0,0,0,0,0;MLEAF=0.500,0.00,0.00,0.00,0.00,0.00;MQRankSum=-7.344;RAW_MQandDP=2418444,1987;ReadPosRankSum=3.880\tGT:AD:DP:GQ:PL:SB\t0/1:367,830,268,4,5,16,0:1490:99:30249,0,12109,15575,4186,29135,32289,16151,31852,57659,34627,16445,33311,60046,72265,33984,14721,31996,57086,65574,65084,32720,16186,31999,56696,59617,57592,57073:287,80,1059,64"
+    },
+    {
+      "record_num": 379705437,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 22,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr16\t46399107\t.\tT\tC,<NON_REF>\t3295.64\t.\tBaseQRankSum=-3.586;DP=5322;ExcessHet=0.0000;MLEAC=1,0;MLEAF=0.500,0.00;MQRankSum=-29.913;RAW_MQandDP=15463758,5322;ReadPosRankSum=-21.674\tGT:AD:DP:GQ:PL:SB\t0/1:4517,488,0:5005:99:3303,0,185117,17654,185784,206517:2348,2082,249,239",
+      "b": "chr16\t46399107\t.\tT\tC,<NON_REF>\t3295.64\t.\tBaseQRankSum=-3.586;DP=5322;ExcessHet=0.0000;MLEAC=1,0;MLEAF=0.500,0.00;MQRankSum=-29.913;RAW_MQandDP=15463758,5322;ReadPosRankSum=-21.674\tGT:AD:DP:GQ:PL:SB\t0/1:4517,488,0:5005:99:3303,0,185117,17654,185784,206495:2348,2082,249,239"
+    },
+    {
+      "record_num": 403156912,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 23,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr18\t110324\t.\tCTCTGCACTGATCACCCAGGTGATGGAAGTCTTGTCTAGGCTCTGTCTATGGGGGCATTGTGTCAAATA\tC,GTCTGCACTGATCACCCAGGTGATGGAAGTCTTGTCTAGGCTCTGTCTATGGGGGCATTGTGTCAAATA,ATCTGCACTGATCACCCAGGTGATGGAAGTCTTGTCTAGGCTCTGTCTATGGGGGCATTGTGTCAAATA,<NON_REF>\t1240.64\t.\tBaseQRankSum=-1.055;DP=1157;ExcessHet=0.0000;MLEAC=0,0,1,0;MLEAF=0.00,0.00,0.500,0.00;MQRankSum=-1.010;RAW_MQandDP=1745721,1157;ReadPosRankSum=-0.099\tGT:AD:DP:GQ:PL:SB\t0/3:501,7,41,81,0:630:99:1248,2827,28233,1096,22027,21837,0,22856,18836,22784,3100,27165,22349,23184,27334:340,161,74,55",
+      "b": "chr18\t110324\t.\tCTCTGCACTGATCACCCAGGTGATGGAAGTCTTGTCTAGGCTCTGTCTATGGGGGCATTGTGTCAAATA\tC,GTCTGCACTGATCACCCAGGTGATGGAAGTCTTGTCTAGGCTCTGTCTATGGGGGCATTGTGTCAAATA,ATCTGCACTGATCACCCAGGTGATGGAAGTCTTGTCTAGGCTCTGTCTATGGGGGCATTGTGTCAAATA,<NON_REF>\t1240.64\t.\tBaseQRankSum=-1.055;DP=1157;ExcessHet=0.0000;MLEAC=0,0,1,0;MLEAF=0.00,0.00,0.500,0.00;MQRankSum=-1.010;RAW_MQandDP=1745721,1157;ReadPosRankSum=-0.099\tGT:AD:DP:GQ:PL:SB\t0/3:501,7,41,81,0:630:99:1248,2827,28233,1096,22027,21837,0,22856,18836,22784,3097,27142,22346,23181,27312:340,161,74,55"
+    },
+    {
+      "record_num": 427142134,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 23,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr19\t55024289\t.\tT\tTGCACACACATGCACGCACACACACACGCACGCATGCACACACACACGCACGCACACACACATGCACGCACAC,TGCACACACATGCACGCACACACACACGCACGCATGCACACACACACGCACGCACACGCACATGCACGCACAC,TGCACACAC,<NON_REF>\t861.01\t.\tDP=20;ExcessHet=0.0000;MLEAC=1,1,0,0;MLEAF=0.500,0.500,0.00,0.00;RAW_MQandDP=67934,20\tGT:AD:DP:GQ:PL:SB\t1/2:0,1,4,0,0:5:12:878,168,112,97,0,39,275,88,12,229,590,164,89,268,550:0,0,3,2",
+      "b": "chr19\t55024289\t.\tT\tTGCACACACATGCACGCACACACACACGCACGCATGCACACACACACGCACGCACACACACATGCACGCACAC,TGCACACACATGCACGCACACACACACGCACGCATGCACACACACACGCACGCACACGCACATGCACGCACAC,TGCACACAC,<NON_REF>\t861.01\t.\tDP=20;ExcessHet=0.0000;MLEAC=1,1,0,0;MLEAF=0.500,0.500,0.00,0.00;RAW_MQandDP=67934,20\tGT:AD:DP:GQ:PL:SB\t1/2:0,1,4,0,0:5:12:878,168,112,97,0,39,275,88,12,229,567,161,87,265,527:0,0,3,2"
+    },
+    {
+      "record_num": 432873707,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 23,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr20\t31063494\t.\tTGAATG\tGGAATG,T,TGAATGGAATGGAATG,TGAATGGAATGGAATGGAATG,<NON_REF>\t4670.64\t.\tBaseQRankSum=2.407;DP=388;ExcessHet=0.0000;MLEAC=1,0,0,0,0;MLEAF=0.500,0.00,0.00,0.00,0.00;MQRankSum=-2.306;RAW_MQandDP=812295,388;ReadPosRankSum=2.982\tGT:AD:DP:GQ:PL:SB\t0/1:201,54,4,28,24,0:311:99:4678,0,8166,5090,8254,13533,1411,7429,9665,9644,1751,7521,10004,8385,9979,5190,8545,13438,9951,10290,13710:112,89,55,55",
+      "b": "chr20\t31063494\t.\tTGAATG\tGGAATG,T,TGAATGGAATGGAATG,TGAATGGAATGGAATGGAATG,<NON_REF>\t4670.64\t.\tBaseQRankSum=2.407;DP=388;ExcessHet=0.0000;MLEAC=1,0,0,0,0;MLEAF=0.500,0.00,0.00,0.00,0.00;MQRankSum=-2.306;RAW_MQandDP=812295,388;ReadPosRankSum=2.982\tGT:AD:DP:GQ:PL:SB\t0/1:201,54,4,28,24,0:311:99:4678,0,8166,5090,8254,13533,1411,7429,9665,9644,1751,7521,10004,8385,9979,5171,8545,13419,9951,10290,13687:112,89,55,55"
+    },
+    {
+      "record_num": 432874584,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 1,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr20\t31068709\t.\tT\t*,TGAATG,TGAATGGAATG,G,TGAATGGAATGGAATG,TGAATGGAATGGAATGGAATG,<NON_REF>\t4586.01\t.\tBaseQRankSum=-2.544;DP=1299;ExcessHet=0.0000;MLEAC=0,0,0,0,0,1,0;MLEAF=0.00,0.00,0.00,0.00,0.00,0.500,0.00;MQRankSum=-6.423;RAW_MQandDP=4069599,1299;ReadPosRankSum=4.854\tGT:AD:DP:GQ:PL:SB\t0/6:419,143,147,15,1,78,137,0:940:99:10235,4566,21841,686,11953,17533,7659,18503,16277,25071,11100,22335,18081,25191,29280,1578,13034,12814,18439,19684,18912,0,11442,10881,16825,18055,14004,17205,10380,21635,18201,25286,28353,19664,18087,28315:212,207,213,267",
+      "b": "chr20\t31068709\t.\tT\t*,TGAATG,TGAATGGAATG,G,TGAATGGAATGGAATG,TGAATGGAATGGAATGGAATG,<NON_REF>\t4586.01\t.\tBaseQRankSum=-2.544;DP=1299;ExcessHet=0.0000;MLEAC=0,0,0,0,0,1,0;MLEAF=0.00,0.00,0.00,0.00,0.00,0.500,0.00;MQRankSum=-6.423;RAW_MQandDP=4069599,1299;ReadPosRankSum=4.854\tGT:AD:DP:GQ:PL:SB\t0/6:419,143,147,15,1,78,137,0:940:99:10235,4566,21841,686,11953,17533,7659,18503,16277,25071,11100,22335,18081,25191,29280,1578,13034,12814,18439,19684,18912,0,11442,10881,16825,18055,14004,17205,10380,21635,18201,25286,28353,19664,18087,28314:212,207,213,267"
+    },
+    {
+      "record_num": 439501757,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 22,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr21\t10401735\t.\tC\t*,A,<NON_REF>\t291.04\t.\tBaseQRankSum=-0.996;DP=116;ExcessHet=0.0000;MLEAC=0,1,0;MLEAF=0.00,0.500,0.00;MQRankSum=-1.836;RAW_MQandDP=345225,116;ReadPosRankSum=-0.699\tGT:AD:DP:GQ:PGT:PID:PL:PS:SB\t0|2:35,19,28,0:82:99:0|1:10401735_C_*:781,271,1725,0,707,2524,1023,1823,2437,3476:10401735:17,18,22,25",
+      "b": "chr21\t10401735\t.\tC\t*,A,<NON_REF>\t291.04\t.\tBaseQRankSum=-0.996;DP=116;ExcessHet=0.0000;MLEAC=0,1,0;MLEAF=0.00,0.500,0.00;MQRankSum=-1.836;RAW_MQandDP=345225,116;ReadPosRankSum=-0.699\tGT:AD:DP:GQ:PGT:PID:PL:PS:SB\t0|2:35,19,28,0:82:99:0|1:10401735_C_*:781,271,1725,0,707,2524,1023,1823,2457,3498:10401735:17,18,22,25"
+    },
+    {
+      "record_num": 439516229,
+      "classification": {
+        "category": "other",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "MIN_DP"
+        ],
+        "max_pl_delta": 0,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr21\t10673802\t.\tA\t<NON_REF>\t.\t.\tEND=10673809\tGT:DP:GQ:MIN_DP:PL\t0/0:108:99:105:0,120,1800",
+      "b": "chr21\t10673802\t.\tA\t<NON_REF>\t.\t.\tEND=10673809\tGT:DP:GQ:MIN_DP:PL\t0/0:108:99:106:0,120,1800"
+    },
+    {
+      "record_num": 439516230,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 23,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr21\t10673810\t.\tCCATTCTATTCCATTCGAGTCCATTG\tC,<NON_REF>\t1803.04\t.\tBaseQRankSum=-0.755;DP=141;ExcessHet=0.0000;MLEAC=1,0;MLEAF=0.500,0.00;MQRankSum=-3.943;RAW_MQandDP=495098,141;ReadPosRankSum=-0.513\tGT:AD:DP:GQ:PL:SB\t0/1:62,58,0:120:99:2263,0,2368,2216,2565,4779:31,31,22,26",
+      "b": "chr21\t10673810\t.\tCCATTCTATTCCATTCGAGTCCATTG\tC,<NON_REF>\t1803.04\t.\tBaseQRankSum=-0.755;DP=141;ExcessHet=0.0000;MLEAC=1,0;MLEAF=0.500,0.00;MQRankSum=-3.943;RAW_MQandDP=495098,141;ReadPosRankSum=-0.513\tGT:AD:DP:GQ:PL:SB\t0/1:62,58,0:120:99:2263,0,2368,2236,2565,4802:31,31,22,26"
+    },
+    {
+      "record_num": 439516231,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 22,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr21\t10673834\t.\tT\t*,C,<NON_REF>\t0\t.\tBaseQRankSum=-2.377;DP=128;ExcessHet=0.0000;MLEAC=1,0,0;MLEAF=0.500,0.00,0.00;MQRankSum=-3.550;RAW_MQandDP=448298,128;ReadPosRankSum=1.293\tGT:AD:DP:GQ:PGT:PID:PL:PS:SB\t1|0:52,48,2,0:102:99:0|1:10673834_T_*:2292,0,1984,1767,2044,3865,2210,2169,3933,4332:10673834:29,23,24,26",
+      "b": "chr21\t10673834\t.\tT\t*,C,<NON_REF>\t0\t.\tBaseQRankSum=-2.377;DP=128;ExcessHet=0.0000;MLEAC=1,0,0;MLEAF=0.500,0.00,0.00;MQRankSum=-3.550;RAW_MQandDP=448298,128;ReadPosRankSum=1.293\tGT:AD:DP:GQ:PGT:PID:PL:PS:SB\t1|0:52,48,2,0:102:99:0|1:10673834_T_*:2292,0,1984,1767,2044,3865,2229,2169,3933,4354:10673834:29,23,24,26"
+    },
+    {
+      "record_num": 439516232,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 22,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr21\t10673835\t.\tG\t*,C,<NON_REF>\t0\t.\tBaseQRankSum=-1.028;DP=128;ExcessHet=0.0000;MLEAC=1,0,0;MLEAF=0.500,0.00,0.00;MQRankSum=-3.550;RAW_MQandDP=448298,128;ReadPosRankSum=1.331\tGT:AD:DP:GQ:PGT:PID:PL:PS:SB\t1|0:52,48,2,0:102:99:0|1:10673834_T_*:2292,0,1984,1767,2044,3865,2210,2169,3933,4332:10673834:29,23,24,26",
+      "b": "chr21\t10673835\t.\tG\t*,C,<NON_REF>\t0\t.\tBaseQRankSum=-1.028;DP=128;ExcessHet=0.0000;MLEAC=1,0,0;MLEAF=0.500,0.00,0.00;MQRankSum=-3.550;RAW_MQandDP=448298,128;ReadPosRankSum=1.331\tGT:AD:DP:GQ:PGT:PID:PL:PS:SB\t1|0:52,48,2,0:102:99:0|1:10673834_T_*:2292,0,1984,1767,2044,3865,2229,2169,3933,4354:10673834:29,23,24,26"
+    },
+    {
+      "record_num": 462474619,
+      "classification": {
+        "category": "other",
+        "col_diffs": [
+          "INFO"
+        ],
+        "fmt_diffs": [
+          "MIN_DP"
+        ],
+        "max_pl_delta": 0,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": true
+      },
+      "a": "chrX\t44486055\t.\tA\t<NON_REF>\t.\t.\tEND=44486063\tGT:DP:GQ:MIN_DP:PL\t0/0:4:6:4:0,6,90",
+      "b": "chrX\t44486055\t.\tA\t<NON_REF>\t.\t.\tEND=44486065\tGT:DP:GQ:MIN_DP:PL\t0/0:4:6:3:0,6,90"
+    },
+    {
+      "record_num": 462474620,
+      "classification": {
+        "category": "other",
+        "col_diffs": [
+          "POS"
+        ],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 3,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chrX\t44486064\t.\tT\t<NON_REF>\t.\t.\tEND=44486076\tGT:DP:GQ:MIN_DP:PL\t0/0:3:9:3:0,9,90",
+      "b": "chrX\t44486066\t.\tT\t<NON_REF>\t.\t.\tEND=44486076\tGT:DP:GQ:MIN_DP:PL\t0/0:3:9:3:0,9,93"
+    },
+    {
+      "record_num": 462474621,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 16,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chrX\t44486077\t.\tA\tT,ATT,<NON_REF>\t88.77\t.\tDP=9;ExcessHet=0.0000;MLEAC=1,0,0;MLEAF=0.500,0.00,0.00;RAW_MQandDP=17110,9\tGT:AD:DP:GQ:PL:SB\t1/1:0,1,0,0:1:3:102,9,0,44,3,45,90,9,48,90:0,0,0,1",
+      "b": "chrX\t44486077\t.\tA\tT,ATT,<NON_REF>\t88.77\t.\tDP=9;ExcessHet=0.0000;MLEAC=1,0,0;MLEAF=0.500,0.00,0.00;RAW_MQandDP=17110,9\tGT:AD:DP:GQ:PL:SB\t1/1:0,1,0,0:1:3:102,9,0,44,3,45,76,9,48,74:0,0,0,1"
+    }
+  ]
+}

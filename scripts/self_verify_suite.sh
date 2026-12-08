@@ -10,8 +10,9 @@
 #   2. verification_report.md    (Markdown CAP/CLIA audit log)
 #   3. verification_report.html  (standalone printable QMS report w/ sign-off)
 #
-# Note: Broad GATK 4.6.0.0, 4.6.1.0, 4.6.2.0, and 4.7.0.0 are verified
-# SHA-256 bit-identical on HaplotypeCaller (-ERC GVCF and -ERC NONE). Use
+# Note: On chr20:10M-20M (-ERC GVCF), CladeCall matches unmodified Broad GATK
+# 4.6.0.0, 4.6.2.0, and 4.7.0.0 (on x86_64, Broad is run with
+# --native-pair-hmm-use-double-precision to match CladeCall's f64 default). Use
 # --stock-jar to verify directly against any pinned Broad 4.6.x or 4.7.0.0 JAR.
 #
 # Modes:
@@ -20,17 +21,17 @@
 #        ./scripts/self_verify_suite.sh \
 #          --giab-chr20 \
 #          --lab-name "Your Clinical Lab" \
-#          --image ghcr.io/cladecompute/cladecall:v1.1.0 \
+#          --image ghcr.io/cladecompute/cladecall:v1.1.2 \
 #          --license /etc/gatk-accel/eval.lic \
 #          --out-dir ./verification_dossier
 #
 #   B) Air-gapped customer BAM verification (--network=none, zero PHI egress):
 #        ./scripts/self_verify_suite.sh \
 #          --lab-name "Your Clinical Lab" \
-#          --image ghcr.io/cladecompute/cladecall:v1.1.0 \
+#          --image ghcr.io/cladecompute/cladecall:v1.1.2 \
 #          --stock-jar /opt/broad/gatk-package-4.7.0.0-local.jar \
 #          --license /etc/gatk-accel/eval.lic \
-#          --reference /data/Homo_sapiens_assembly38.fasta \
+#          --reference /data/GCA_000001405.15_GRCh38_no_alt_analysis_set.fasta \
 #          --bam /data/clinical_val_01.bam \
 #          --intervals chr20 --erc GVCF \
 #          --out-dir ./verification_dossier
@@ -38,7 +39,7 @@
 set -euo pipefail
 
 LAB_NAME="Clinical Genomics Verification Lab"
-IMAGE="${GATK_ACCEL_IMAGE:-ghcr.io/cladecompute/cladecall:v1.1.0}"
+IMAGE="${GATK_ACCEL_IMAGE:-ghcr.io/cladecompute/cladecall:v1.1.2}"
 LICENSE_FILE="${GATK_ACCEL_LICENSE_FILE:-}"
 STOCK_JAR=""
 REFERENCE=""
@@ -272,7 +273,7 @@ PY
   IDENTICAL="false"
   if [[ "$S_SHA" == "$A_SHA" && "$S_RECS" == "$A_RECS" && "$HEADER_OK" == "true" ]]; then
     IDENTICAL="true"
-    echo "  PASS: 100.000% SHA-256 IDENTICAL (records=$A_RECS, structural headers identical) | stock=${STOCK_SEC}s | accel=${ACCEL_SEC}s (${SPEEDUP}x)"
+    echo "  PASS: 0 SHA-256 RECORD DIFFS (records=$A_RECS, structural headers identical) | stock=${STOCK_SEC}s | accel=${ACCEL_SEC}s (${SPEEDUP}x)"
     echo "        SHA-256: $A_SHA"
   else
     ALL_PASSED=0
@@ -330,7 +331,7 @@ report = {
     "provenance": {
         "container_image": image,
         "container_digest": digest,
-        "broad_gatk_4_5_0_0_jar_sha256": jar_sha,
+        "broad_gatk_4_7_0_0_jar_sha256": jar_sha,
         "network_isolation": "--network=none",
     },
     "reference": ref,
@@ -341,7 +342,7 @@ report = {
 
 (out / "verification_report.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
 
-verdict = "PASS (100.000% SHA-256 BIT-IDENTICAL — 0 DIFFS)" if all_passed else "FAIL (MISMATCH DETECTED)"
+verdict = "PASS (0 SHA-256 RECORD DIFFS ON TESTED SAMPLES)" if all_passed else "FAIL (MISMATCH DETECTED)"
 md = [
     "# CladeCall — Self-Verification Equivalence Report",
     "",
@@ -412,6 +413,6 @@ if [[ "$ALL_PASSED" -ne 1 ]]; then
   exit 2
 fi
 echo "=============================================================================="
-echo " ALL SAMPLES PASSED — 100.000% SHA-256 BIT-IDENTICAL TO BROAD GATK 4.7.0.0"
+echo " ALL TESTED SAMPLES PASSED — 0 SHA-256 RECORD DIFFS VS BROAD GATK 4.7.0.0"
 echo " Reports ready in: $OUT_DIR"
 echo "=============================================================================="

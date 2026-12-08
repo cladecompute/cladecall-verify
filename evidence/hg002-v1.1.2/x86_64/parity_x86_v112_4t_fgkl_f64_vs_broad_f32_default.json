@@ -1,0 +1,160 @@
+{
+  "label_a": "broad47_gkl_f32_default_4t",
+  "label_b": "cladecall_v112_fgkl_f64_4t",
+  "records_a": 1607359,
+  "records_b": 1607359,
+  "sha256_a": "a52b7e58f56ceaf94ff5355b6289467016d853b642134cc33217d63829bc527e",
+  "sha256_b": "fba73fbcbc23cc114cfe4e25fb9bcc20a9aa6916c9409f605d79132668cc3752",
+  "body_identical": false,
+  "body_diff_lines": 7,
+  "diff_summary": {
+    "gt_diffs": 0,
+    "qual_diffs": 0,
+    "gq_diffs": 0,
+    "ad_diffs": 0,
+    "alt_diffs": 0,
+    "info_diffs": 0,
+    "nonref_pl_only": 7,
+    "refblock_dp_only": 0,
+    "qd_only": 0,
+    "other": 0,
+    "max_pl_delta": 45
+  },
+  "structural_header_identical": true,
+  "structural_header_diff": [],
+  "body_diff_examples": [
+    {
+      "record_num": 58508,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 1,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr20\t10363371\t.\tA\tG,<NON_REF>\t784.64\t.\tBaseQRankSum=-0.347;DP=51;ExcessHet=0.0000;MLEAC=1,0;MLEAF=0.500,0.00;MQRankSum=0.000;RAW_MQandDP=249900,51;ReadPosRankSum=-0.526\tGT:AD:DP:GQ:PL:SB\t0/1:27,23,0:50:99:792,0,976,874,1045,1919:8,19,7,16",
+      "b": "chr20\t10363371\t.\tA\tG,<NON_REF>\t784.64\t.\tBaseQRankSum=-0.347;DP=51;ExcessHet=0.0000;MLEAC=1,0;MLEAF=0.500,0.00;MQRankSum=0.000;RAW_MQandDP=249900,51;ReadPosRankSum=-0.526\tGT:AD:DP:GQ:PL:SB\t0/1:27,23,0:50:99:792,0,976,874,1045,1918:8,19,7,16"
+    },
+    {
+      "record_num": 162878,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 36,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr20\t11003712\t.\tT\tC,TTC,<NON_REF>\t971.06\t.\tDP=25;ExcessHet=0.0000;MLEAC=1,1,0;MLEAF=0.500,0.500,0.00;RAW_MQandDP=122500,25\tGT:AD:DP:GQ:PL:SB\t1/2:0,15,7,0:22:99:988,274,215,605,0,564,967,271,600,953:0,0,13,9",
+      "b": "chr20\t11003712\t.\tT\tC,TTC,<NON_REF>\t971.06\t.\tDP=25;ExcessHet=0.0000;MLEAC=1,1,0;MLEAF=0.500,0.500,0.00;RAW_MQandDP=122500,25\tGT:AD:DP:GQ:PL:SB\t1/2:0,15,7,0:22:99:988,274,215,605,0,564,936,271,600,917:0,0,13,9"
+    },
+    {
+      "record_num": 661938,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 1,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr20\t14231175\t.\tA\tG,<NON_REF>\t468.64\t.\tBaseQRankSum=0.570;DP=24;ExcessHet=0.0000;MLEAC=1,0;MLEAF=0.500,0.00;MQRankSum=0.000;RAW_MQandDP=117600,24;ReadPosRankSum=1.583\tGT:AD:DP:GQ:PL:SB\t0/1:10,14,0:24:99:476,0,301,506,344,850:8,2,10,4",
+      "b": "chr20\t14231175\t.\tA\tG,<NON_REF>\t468.64\t.\tBaseQRankSum=0.570;DP=24;ExcessHet=0.0000;MLEAC=1,0;MLEAF=0.500,0.00;MQRankSum=0.000;RAW_MQandDP=117600,24;ReadPosRankSum=1.583\tGT:AD:DP:GQ:PL:SB\t0/1:10,14,0:24:99:476,0,301,507,344,850:8,2,10,4"
+    },
+    {
+      "record_num": 717714,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 1,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr20\t14629953\t.\tG\tT,A,<NON_REF>\t1642.10\t.\tDP=44;ExcessHet=0.0000;MLEAC=1,1,0;MLEAF=0.500,0.500,0.00;RAW_MQandDP=215600,44\tGT:AD:DP:GQ:PL:SB\t1/2:0,16,17,0:33:99:1659,732,662,674,0,613,1535,733,681,1519:0,0,16,17",
+      "b": "chr20\t14629953\t.\tG\tT,A,<NON_REF>\t1642.10\t.\tDP=44;ExcessHet=0.0000;MLEAC=1,1,0;MLEAF=0.500,0.500,0.00;RAW_MQandDP=215600,44\tGT:AD:DP:GQ:PL:SB\t1/2:0,16,17,0:33:99:1659,732,662,674,0,613,1535,733,681,1518:0,0,16,17"
+    },
+    {
+      "record_num": 834240,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 1,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr20\t15380418\t.\tA\tC,<NON_REF>\t535.64\t.\tBaseQRankSum=0.451;DP=36;ExcessHet=0.0000;MLEAC=1,0;MLEAF=0.500,0.00;MQRankSum=0.000;RAW_MQandDP=176400,36;ReadPosRankSum=-0.677\tGT:AD:DP:GQ:PGT:PID:PL:PS:SB\t0|1:18,17,0:35:99:0|1:15380418_A_C:543,0,596,598,647,1244:15380418:8,10,12,5",
+      "b": "chr20\t15380418\t.\tA\tC,<NON_REF>\t535.64\t.\tBaseQRankSum=0.451;DP=36;ExcessHet=0.0000;MLEAC=1,0;MLEAF=0.500,0.00;MQRankSum=0.000;RAW_MQandDP=176400,36;ReadPosRankSum=-0.677\tGT:AD:DP:GQ:PGT:PID:PL:PS:SB\t0|1:18,17,0:35:99:0|1:15380418_A_C:543,0,596,598,647,1245:15380418:8,10,12,5"
+    },
+    {
+      "record_num": 1146878,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 1,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr20\t17337567\t.\tC\tA,<NON_REF>\t694.64\t.\tBaseQRankSum=-1.822;DP=38;ExcessHet=0.0000;MLEAC=1,0;MLEAF=0.500,0.00;MQRankSum=0.000;RAW_MQandDP=186200,38;ReadPosRankSum=0.309\tGT:AD:DP:GQ:PL:SB\t0/1:17,21,0:38:99:702,0,605,753,668,1421:7,10,7,14",
+      "b": "chr20\t17337567\t.\tC\tA,<NON_REF>\t694.64\t.\tBaseQRankSum=-1.822;DP=38;ExcessHet=0.0000;MLEAC=1,0;MLEAF=0.500,0.00;MQRankSum=0.000;RAW_MQandDP=186200,38;ReadPosRankSum=0.309\tGT:AD:DP:GQ:PL:SB\t0/1:17,21,0:38:99:702,0,605,754,668,1421:7,10,7,14"
+    },
+    {
+      "record_num": 1173223,
+      "classification": {
+        "category": "nonref_pl_only",
+        "col_diffs": [],
+        "fmt_diffs": [
+          "PL"
+        ],
+        "max_pl_delta": 45,
+        "gt_diff": false,
+        "qual_diff": false,
+        "gq_diff": false,
+        "ad_diff": false,
+        "alt_diff": false,
+        "info_diff": false
+      },
+      "a": "chr20\t17497459\t.\tT\tC,TACACACAC,<NON_REF>\t1723.03\t.\tDP=43;ExcessHet=0.0000;MLEAC=0,2,0;MLEAF=0.00,1.00,0.00;RAW_MQandDP=210700,43\tGT:AD:DP:GQ:PL:SB\t2/2:0,2,31,0:33:60:1737,1320,1336,119,60,0,1677,1348,124,1685:0,0,16,17",
+      "b": "chr20\t17497459\t.\tT\tC,TACACACAC,<NON_REF>\t1723.03\t.\tDP=43;ExcessHet=0.0000;MLEAC=0,2,0;MLEAF=0.00,1.00,0.00;RAW_MQandDP=210700,43\tGT:AD:DP:GQ:PL:SB\t2/2:0,2,31,0:33:60:1737,1320,1336,119,60,0,1638,1348,124,1640:0,0,16,17"
+    }
+  ]
+}

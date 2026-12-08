@@ -1,0 +1,1 @@
+>>> TIMING [nf_core_sarek_3_12_0_cladecall_v112]: 124.32s (rc=0)

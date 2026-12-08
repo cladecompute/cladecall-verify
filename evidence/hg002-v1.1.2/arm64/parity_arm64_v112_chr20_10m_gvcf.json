@@ -1,0 +1,26 @@
+{
+  "label_a": "broad47_chr20_10m_gvcf",
+  "label_b": "cladecall_v112_chr20_10m_gvcf",
+  "records_a": 1607359,
+  "records_b": 1607359,
+  "sha256_a": "fba73fbcbc23cc114cfe4e25fb9bcc20a9aa6916c9409f605d79132668cc3752",
+  "sha256_b": "fba73fbcbc23cc114cfe4e25fb9bcc20a9aa6916c9409f605d79132668cc3752",
+  "body_identical": true,
+  "body_diff_lines": 0,
+  "diff_summary": {
+    "gt_diffs": 0,
+    "qual_diffs": 0,
+    "gq_diffs": 0,
+    "ad_diffs": 0,
+    "alt_diffs": 0,
+    "info_diffs": 0,
+    "nonref_pl_only": 0,
+    "refblock_dp_only": 0,
+    "qd_only": 0,
+    "other": 0,
+    "max_pl_delta": 0
+  },
+  "structural_header_identical": true,
+  "structural_header_diff": [],
+  "body_diff_examples": []
+}

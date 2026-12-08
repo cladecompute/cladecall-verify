@@ -1,0 +1,26 @@
+{
+  "label_a": "broad47_gkl_f32_default_4t",
+  "label_b": "cladecall_v112_intel_f32_optin_4t",
+  "records_a": 1607359,
+  "records_b": 1607359,
+  "sha256_a": "a52b7e58f56ceaf94ff5355b6289467016d853b642134cc33217d63829bc527e",
+  "sha256_b": "a52b7e58f56ceaf94ff5355b6289467016d853b642134cc33217d63829bc527e",
+  "body_identical": true,
+  "body_diff_lines": 0,
+  "diff_summary": {
+    "gt_diffs": 0,
+    "qual_diffs": 0,
+    "gq_diffs": 0,
+    "ad_diffs": 0,
+    "alt_diffs": 0,
+    "info_diffs": 0,
+    "nonref_pl_only": 0,
+    "refblock_dp_only": 0,
+    "qd_only": 0,
+    "other": 0,
+    "max_pl_delta": 0
+  },
+  "structural_header_identical": true,
+  "structural_header_diff": [],
+  "body_diff_examples": []
+}

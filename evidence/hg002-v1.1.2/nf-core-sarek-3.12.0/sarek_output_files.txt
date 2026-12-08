@@ -1,0 +1,13 @@
+/work/sarek/results/csv/variantcalled.csv
+/work/sarek/results/multiqc/index.json
+/work/sarek/results/pipeline_info/execution_report_2026-12-08_16-42-41.html
+/work/sarek/results/pipeline_info/execution_timeline_2026-12-08_16-42-41.html
+/work/sarek/results/pipeline_info/execution_trace_2026-12-08_16-42-41.txt
+/work/sarek/results/pipeline_info/manifest_2026-12-08_16-42-41.bco.json
+/work/sarek/results/pipeline_info/nf_core_sarek_software_mqc_versions.yml
+/work/sarek/results/pipeline_info/params_2026-12-08_16-42-53.json
+/work/sarek/results/pipeline_info/pipeline_dag_2026-12-08_16-42-41.html
+/work/sarek/results/variant_calling/haplotypecaller/HG002/HG002.haplotypecaller.g.vcf.gz
+/work/sarek/results/variant_calling/haplotypecaller/HG002/HG002.haplotypecaller.g.vcf.gz.tbi
+/work/sarek/results/variant_calling/haplotypecaller/joint_variant_calling/joint_germline.vcf.gz
+/work/sarek/results/variant_calling/haplotypecaller/joint_variant_calling/joint_germline.vcf.gz.tbi

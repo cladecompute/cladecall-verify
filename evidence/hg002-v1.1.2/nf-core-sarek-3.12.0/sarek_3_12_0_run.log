@@ -1,0 +1,464 @@
+
+ N E X T F L O W   ~  version 26.10.7
+
+Pulling nf-core/sarek:3.12.0 ...
+ downloaded from https://github.com/nf-core/sarek.git
+Downloading plugin nf-core-utils@0.4.0
+Downloading plugin nf-fgbio@1.0.0
+Downloading plugin nf-prov@1.7.0
+Downloading plugin nf-schema@2.7.2
+Launching `https://github.com/nf-core/sarek` [jolly_rutherford] revision: 786a11bb4f [3.12.0]
+
+
+------------------------------------------------------
+                                        ,--./,-.
+        ___     __   __   __   ___     /,-._.--~'
+  |\ | |__  __ /  ` /  \ |__) |__         }  {
+  | \| |       \__, \__/ |  \ |___     \`-._,-`-,
+                                        `._,._,'
+      ____
+    .´ _  `.
+   /  |\`-_ \      __        __   ___     
+  |   | \  `-|    |__`  /\  |__) |__  |__/
+   \ |   \  /     .__| /¯¯\ |  \ |___ |  \
+    `|____\´
+
+  nf-core/sarek 3.12.0
+------------------------------------------------------
+
+Input/output options
+  input              : /work/sarek/samplesheet.csv
+  step               : variant_calling
+  outdir             : /work/sarek/results
+
+Main options
+  intervals          : /work/sarek/chr20_10m.bed
+  tools              : haplotypecaller
+  skip_tools         : fastqc,markduplicates,baserecalibrator,bcftools,vcftools,multiqc
+
+Variant Calling
+  joint_germline     : true
+
+General reference genome options
+  igenomes_ignore    : true
+
+Reference genome options
+  dict               : /work/ref/GRCh38_no_alt.dict
+  fasta              : /work/ref/GRCh38_no_alt.fasta
+  fasta_fai          : /work/ref/GRCh38_no_alt.fasta.fai
+
+Generic options
+  trace_report_suffix: 2026-12-08_16-42-41
+
+Core Nextflow options
+  revision           : 3.12.0
+  runName            : jolly_rutherford
+  containerEngine    : docker
+  launchDir          : /work/sarek
+  workDir            : /work/sarek/work
+  projectDir         : /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3
+  userName           : root
+  profile            : docker
+  configFiles        : /.nextflow/assets/.repos/nf-core/sarek/clones/786a11bb4f989751d1c4bb87908ffc6096635ff3/nextflow.config, /work/scripts/nf-core-sarek.config
+
+!! Only displaying parameters that differ from the pipeline defaults !!
+------------------------------------------------------
+
+* The pipeline
+    https://doi.org/10.12688/f1000research.16665.2
+    https://doi.org/10.1093/nargab/lqae031
+    https://doi.org/10.5281/zenodo.3476425
+
+* The nf-core framework
+    https://doi.org/10.1038/s41587-020-0439-x
+
+* Software dependencies
+    https://github.com/nf-core/sarek/blob/master/CITATIONS.md
+
+WARN: If GATK's Haplotypecaller, Sentieon's Dnascope or Sentieon's Haplotyper is specified, without `--dbsnp` or `--known_indels no filtering will be done. For filtering, please provide at least one of `--dbsnp` or `--known_indels`.
+For more information see FilterVariantTranches (single-sample, default): https://gatk.broadinstitute.org/hc/en-us/articles/5358928898971-FilterVariantTranches
+For more information see VariantRecalibration (--joint_germline): https://gatk.broadinstitute.org/hc/en-us/articles/5358906115227-VariantRecalibrator
+For more information on GATK Best practice germline variant calling: https://gatk.broadinstitute.org/hc/en-us/articles/360035535932-Germline-short-variant-discovery-SNPs-Indels-
+WARN: If GATK's Haplotypecaller, Sentieon's Dnascope and/or Sentieon's Haplotyper is specified, but without `--dbsnp`, `--known_snps`, `--known_indels` or the associated resource labels (ie `known_snps_vqsr`), no variant recalibration will be done. For recalibration you must provide all of these resources.
+For more information see VariantRecalibration: https://gatk.broadinstitute.org/hc/en-us/articles/5358906115227-VariantRecalibrator
+[-        ] NFC…RE_INTERVALS:BEDTOOLS_SORT -
+[-        ] NFC…RVALS:CREATE_INTERVALS_BED -
+[-        ] NFC…_BGZIPTABIX_INTERVAL_SPLIT -
+[-        ] NFC…ZIPTABIX_INTERVAL_COMBINED -
+[-        ] NFC…CHECKMATE:BCFTOOLS_MPILEUP -
+[-        ] NFC…CHECKMATE:NGSCHECKMATE_NCM -
+
+[-        ] NFC…RE_INTERVALS:BEDTOOLS_SORT -
+[-        ] NFC…RVALS:CREATE_INTERVALS_BED -
+[-        ] NFC…_BGZIPTABIX_INTERVAL_SPLIT -
+[-        ] NFC…ZIPTABIX_INTERVAL_COMBINED -
+[-        ] NFC…CHECKMATE:BCFTOOLS_MPILEUP -
+[-        ] NFC…CHECKMATE:NGSCHECKMATE_NCM -
+[-        ] NFC…LLER:GATK4_HAPLOTYPECALLER -
+[-        ] NFC…LLER:MERGE_HAPLOTYPECALLER -
+[-        ] NFC…E_INDEX_SAMTOOLS:MERGE_BAM -
+[-        ] NFC…X_SAMTOOLS:INDEX_MERGE_BAM -
+[-        ] NFC…ATK:GATK4_GENOMICSDBIMPORT -
+[-        ] NFC…E_GATK:GATK4_GENOTYPEGVCFS -
+[-        ] NFC…ERMLINE_GATK:BCFTOOLS_SORT -
+[-        ] NFC…E_GATK:MERGE_GENOTYPEGVCFS -
+[-        ] NFC…:VARIANTRECALIBRATOR_INDEL -
+[-        ] NFC…TK:VARIANTRECALIBRATOR_SNP -
+[-        ] NFC…E_GATK:GATK4_APPLYVQSR_SNP -
+[-        ] NFC…GATK:GATK4_APPLYVQSR_INDEL -
+
+[-        ] NFC…RE_INTERVALS:BEDTOOLS_SORT -
+[-        ] NFC…RVALS:CREATE_INTERVALS_BED -
+[-        ] NFC…_BGZIPTABIX_INTERVAL_SPLIT -
+[-        ] NFC…ZIPTABIX_INTERVAL_COMBINED -
+[-        ] NFC…CHECKMATE:BCFTOOLS_MPILEUP -
+[-        ] NFC…CHECKMATE:NGSCHECKMATE_NCM -
+[-        ] NFC…LLER:GATK4_HAPLOTYPECALLER -
+[-        ] NFC…LLER:MERGE_HAPLOTYPECALLER -
+[-        ] NFC…E_INDEX_SAMTOOLS:MERGE_BAM -
+[-        ] NFC…X_SAMTOOLS:INDEX_MERGE_BAM -
+[-        ] NFC…ATK:GATK4_GENOMICSDBIMPORT -
+[-        ] NFC…E_GATK:GATK4_GENOTYPEGVCFS -
+[-        ] NFC…ERMLINE_GATK:BCFTOOLS_SORT -
+[-        ] NFC…E_GATK:MERGE_GENOTYPEGVCFS -
+[-        ] NFC…:VARIANTRECALIBRATOR_INDEL -
+[-        ] NFC…TK:VARIANTRECALIBRATOR_SNP -
+[-        ] NFC…E_GATK:GATK4_APPLYVQSR_SNP -
+[-        ] NFC…GATK:GATK4_APPLYVQSR_INDEL -
+[-        ] NFC…ER:PARABRICKS_MUTECTCALLER -
+[-        ] NFC…:LEARNREADORIENTATIONMODEL -
+Plus 8 more processes waiting for tasks…
+
+[-        ] NFC…RE_INTERVALS:BEDTOOLS_SORT -
+[-        ] NFC…RVALS:CREATE_INTERVALS_BED -
+[-        ] NFC…_BGZIPTABIX_INTERVAL_SPLIT -
+[-        ] NFC…ZIPTABIX_INTERVAL_COMBINED -
+[-        ] NFC…CHECKMATE:BCFTOOLS_MPILEUP -
+[-        ] NFC…CHECKMATE:NGSCHECKMATE_NCM -
+[-        ] NFC…LLER:GATK4_HAPLOTYPECALLER -
+[-        ] NFC…LLER:MERGE_HAPLOTYPECALLER -
+[-        ] NFC…E_INDEX_SAMTOOLS:MERGE_BAM -
+[-        ] NFC…X_SAMTOOLS:INDEX_MERGE_BAM -
+[-        ] NFC…ATK:GATK4_GENOMICSDBIMPORT -
+[-        ] NFC…E_GATK:GATK4_GENOTYPEGVCFS -
+[-        ] NFC…ERMLINE_GATK:BCFTOOLS_SORT -
+[-        ] NFC…E_GATK:MERGE_GENOTYPEGVCFS -
+[-        ] NFC…:VARIANTRECALIBRATOR_INDEL -
+[-        ] NFC…TK:VARIANTRECALIBRATOR_SNP -
+[-        ] NFC…E_GATK:GATK4_APPLYVQSR_SNP -
+[-        ] NFC…GATK:GATK4_APPLYVQSR_INDEL -
+[-        ] NFC…ER:PARABRICKS_MUTECTCALLER -
+[-        ] NFC…:LEARNREADORIENTATIONMODEL -
+Plus 13 more processes waiting for tasks…
+
+[-        ] NFC…RE_INTERVALS:BEDTOOLS_SORT -
+[-        ] NFC…RVALS:CREATE_INTERVALS_BED -
+[-        ] NFC…_BGZIPTABIX_INTERVAL_SPLIT -
+[-        ] NFC…ZIPTABIX_INTERVAL_COMBINED -
+[-        ] NFC…CHECKMATE:BCFTOOLS_MPILEUP -
+[-        ] NFC…CHECKMATE:NGSCHECKMATE_NCM -
+[-        ] NFC…LLER:GATK4_HAPLOTYPECALLER -
+[-        ] NFC…LLER:MERGE_HAPLOTYPECALLER -
+[-        ] NFC…E_INDEX_SAMTOOLS:MERGE_BAM -
+[-        ] NFC…X_SAMTOOLS:INDEX_MERGE_BAM -
+[-        ] NFC…ATK:GATK4_GENOMICSDBIMPORT -
+[-        ] NFC…E_GATK:GATK4_GENOTYPEGVCFS -
+[-        ] NFC…ERMLINE_GATK:BCFTOOLS_SORT -
+[-        ] NFC…E_GATK:MERGE_GENOTYPEGVCFS -
+[-        ] NFC…:VARIANTRECALIBRATOR_INDEL -
+[-        ] NFC…TK:VARIANTRECALIBRATOR_SNP -
+[-        ] NFC…E_GATK:GATK4_APPLYVQSR_SNP -
+[-        ] NFC…GATK:GATK4_APPLYVQSR_INDEL -
+[-        ] NFC…ER:PARABRICKS_MUTECTCALLER -
+[-        ] NFC…:LEARNREADORIENTATIONMODEL -
+Plus 14 more processes waiting for tasks…
+
+executor >  local (1)
+[8b/6d0e6c] NFC…:BEDTOOLS_SORT (chr20_10m) | 0 of 1
+[-        ] NFC…RVALS:CREATE_INTERVALS_BED -
+[-        ] NFC…_BGZIPTABIX_INTERVAL_SPLIT -
+[-        ] NFC…ZIPTABIX_INTERVAL_COMBINED -
+[-        ] NFC…CHECKMATE:BCFTOOLS_MPILEUP -
+[-        ] NFC…CHECKMATE:NGSCHECKMATE_NCM -
+[-        ] NFC…LLER:GATK4_HAPLOTYPECALLER -
+[-        ] NFC…LLER:MERGE_HAPLOTYPECALLER -
+[-        ] NFC…E_INDEX_SAMTOOLS:MERGE_BAM -
+[-        ] NFC…X_SAMTOOLS:INDEX_MERGE_BAM -
+[-        ] NFC…ATK:GATK4_GENOMICSDBIMPORT -
+[-        ] NFC…E_GATK:GATK4_GENOTYPEGVCFS -
+[-        ] NFC…ERMLINE_GATK:BCFTOOLS_SORT -
+[-        ] NFC…E_GATK:MERGE_GENOTYPEGVCFS -
+[-        ] NFC…:VARIANTRECALIBRATOR_INDEL -
+[-        ] NFC…TK:VARIANTRECALIBRATOR_SNP -
+[-        ] NFC…E_GATK:GATK4_APPLYVQSR_SNP -
+[-        ] NFC…GATK:GATK4_APPLYVQSR_INDEL -
+[-        ] NFC…ER:PARABRICKS_MUTECTCALLER -
+[-        ] NFC…:LEARNREADORIENTATIONMODEL -
+Plus 14 more processes waiting for tasks…
+
+executor >  local (3)
+[8b/6d0e6c] NFC…:BEDTOOLS_SORT (chr20_10m) | 1 of 1 ✔
+[6a/b76db0] NFC…BED (chr20_10m.sorted.bed) | 0 of 1
+[-        ] NFC…_BGZIPTABIX_INTERVAL_SPLIT -
+[db/01b689] NFC…ERVAL_COMBINED (chr20_10m) | 0 of 1
+[-        ] NFC…CHECKMATE:BCFTOOLS_MPILEUP -
+[-        ] NFC…CHECKMATE:NGSCHECKMATE_NCM -
+[-        ] NFC…LLER:GATK4_HAPLOTYPECALLER -
+[-        ] NFC…LLER:MERGE_HAPLOTYPECALLER -
+[-        ] NFC…E_INDEX_SAMTOOLS:MERGE_BAM -
+[-        ] NFC…X_SAMTOOLS:INDEX_MERGE_BAM -
+[-        ] NFC…ATK:GATK4_GENOMICSDBIMPORT -
+[-        ] NFC…E_GATK:GATK4_GENOTYPEGVCFS -
+[-        ] NFC…ERMLINE_GATK:BCFTOOLS_SORT -
+[-        ] NFC…E_GATK:MERGE_GENOTYPEGVCFS -
+[-        ] NFC…:VARIANTRECALIBRATOR_INDEL -
+[-        ] NFC…TK:VARIANTRECALIBRATOR_SNP -
+[-        ] NFC…E_GATK:GATK4_APPLYVQSR_SNP -
+[-        ] NFC…GATK:GATK4_APPLYVQSR_INDEL -
+[-        ] NFC…ER:PARABRICKS_MUTECTCALLER -
+[-        ] NFC…:LEARNREADORIENTATIONMODEL -
+Plus 14 more processes waiting for tasks…
+
+executor >  local (3)
+[8b/6d0e6c] NFC…:BEDTOOLS_SORT (chr20_10m) | 1 of 1 ✔
+[6a/b76db0] NFC…BED (chr20_10m.sorted.bed) | 0 of 1
+[-        ] NFC…_BGZIPTABIX_INTERVAL_SPLIT -
+[db/01b689] NFC…ERVAL_COMBINED (chr20_10m) | 0 of 1
+[-        ] NFC…CHECKMATE:BCFTOOLS_MPILEUP -
+[-        ] NFC…CHECKMATE:NGSCHECKMATE_NCM -
+[-        ] NFC…LLER:GATK4_HAPLOTYPECALLER -
+[-        ] NFC…LLER:MERGE_HAPLOTYPECALLER -
+[-        ] NFC…E_INDEX_SAMTOOLS:MERGE_BAM -
+[-        ] NFC…X_SAMTOOLS:INDEX_MERGE_BAM -
+[-        ] NFC…ATK:GATK4_GENOMICSDBIMPORT -
+[-        ] NFC…E_GATK:GATK4_GENOTYPEGVCFS -
+[-        ] NFC…ERMLINE_GATK:BCFTOOLS_SORT -
+[-        ] NFC…E_GATK:MERGE_GENOTYPEGVCFS -
+[-        ] NFC…:VARIANTRECALIBRATOR_INDEL -
+[-        ] NFC…TK:VARIANTRECALIBRATOR_SNP -
+[-        ] NFC…E_GATK:GATK4_APPLYVQSR_SNP -
+[-        ] NFC…GATK:GATK4_APPLYVQSR_INDEL -
+[-        ] NFC…ER:PARABRICKS_MUTECTCALLER -
+[-        ] NFC…:LEARNREADORIENTATIONMODEL -
+Plus 14 more processes waiting for tasks…
+
+executor >  local (5)
+[8b/6d0e6c] NFC…:BEDTOOLS_SORT (chr20_10m) | 1 of 1 ✔
+[6a/b76db0] NFC…BED (chr20_10m.sorted.bed) | 1 of 1 ✔
+[ec/134ba1] NFC… (chr20_10000001-20000000) | 0 of 1
+[db/01b689] NFC…ERVAL_COMBINED (chr20_10m) | 0 of 1
+[-        ] NFC…CHECKMATE:BCFTOOLS_MPILEUP -
+[-        ] NFC…CHECKMATE:NGSCHECKMATE_NCM -
+[e9/2bdb3f] NFC…K4_HAPLOTYPECALLER (HG002) | 0 of 1
+[-        ] NFC…LLER:MERGE_HAPLOTYPECALLER -
+[-        ] NFC…E_INDEX_SAMTOOLS:MERGE_BAM -
+[-        ] NFC…X_SAMTOOLS:INDEX_MERGE_BAM -
+[-        ] NFC…ATK:GATK4_GENOMICSDBIMPORT -
+[-        ] NFC…E_GATK:GATK4_GENOTYPEGVCFS -
+[-        ] NFC…ERMLINE_GATK:BCFTOOLS_SORT -
+[-        ] NFC…E_GATK:MERGE_GENOTYPEGVCFS -
+[-        ] NFC…:VARIANTRECALIBRATOR_INDEL -
+[-        ] NFC…TK:VARIANTRECALIBRATOR_SNP -
+[-        ] NFC…E_GATK:GATK4_APPLYVQSR_SNP -
+[-        ] NFC…GATK:GATK4_APPLYVQSR_INDEL -
+[-        ] NFC…ER:PARABRICKS_MUTECTCALLER -
+[-        ] NFC…:LEARNREADORIENTATIONMODEL -
+Plus 14 more processes waiting for tasks…
+
+executor >  local (5)
+[8b/6d0e6c] NFC…:BEDTOOLS_SORT (chr20_10m) | 1 of 1 ✔
+[6a/b76db0] NFC…BED (chr20_10m.sorted.bed) | 1 of 1 ✔
+[ec/134ba1] NFC… (chr20_10000001-20000000) | 1 of 1 ✔
+[db/01b689] NFC…ERVAL_COMBINED (chr20_10m) | 1 of 1 ✔
+[-        ] NFC…CHECKMATE:BCFTOOLS_MPILEUP -
+[-        ] NFC…CHECKMATE:NGSCHECKMATE_NCM -
+[e9/2bdb3f] NFC…K4_HAPLOTYPECALLER (HG002) | 0 of 1
+[-        ] NFC…LLER:MERGE_HAPLOTYPECALLER -
+[-        ] NFC…E_INDEX_SAMTOOLS:MERGE_BAM -
+[-        ] NFC…X_SAMTOOLS:INDEX_MERGE_BAM -
+[-        ] NFC…ATK:GATK4_GENOMICSDBIMPORT -
+[-        ] NFC…E_GATK:GATK4_GENOTYPEGVCFS -
+[-        ] NFC…ERMLINE_GATK:BCFTOOLS_SORT -
+[-        ] NFC…E_GATK:MERGE_GENOTYPEGVCFS -
+[-        ] NFC…:VARIANTRECALIBRATOR_INDEL -
+[-        ] NFC…TK:VARIANTRECALIBRATOR_SNP -
+[-        ] NFC…E_GATK:GATK4_APPLYVQSR_SNP -
+[-        ] NFC…GATK:GATK4_APPLYVQSR_INDEL -
+[-        ] NFC…ER:PARABRICKS_MUTECTCALLER -
+[-        ] NFC…:LEARNREADORIENTATIONMODEL -
+Plus 14 more processes waiting for tasks…
+
+executor >  local (6)
+[8b/6d0e6c] NFC…:BEDTOOLS_SORT (chr20_10m) | 1 of 1 ✔
+[6a/b76db0] NFC…BED (chr20_10m.sorted.bed) | 1 of 1 ✔
+[ec/134ba1] NFC… (chr20_10000001-20000000) | 1 of 1 ✔
+[db/01b689] NFC…ERVAL_COMBINED (chr20_10m) | 1 of 1 ✔
+[-        ] NFC…CHECKMATE:BCFTOOLS_MPILEUP -
+[-        ] NFC…CHECKMATE:NGSCHECKMATE_NCM -
+[e9/2bdb3f] NFC…K4_HAPLOTYPECALLER (HG002) | 1 of 1 ✔
+[-        ] NFC…LLER:MERGE_HAPLOTYPECALLER -
+[-        ] NFC…E_INDEX_SAMTOOLS:MERGE_BAM -
+[-        ] NFC…X_SAMTOOLS:INDEX_MERGE_BAM -
+[b6/e0075d] NFC…RT (joint_variant_calling) | 0 of 1
+[-        ] NFC…E_GATK:GATK4_GENOTYPEGVCFS -
+[-        ] NFC…ERMLINE_GATK:BCFTOOLS_SORT -
+[-        ] NFC…E_GATK:MERGE_GENOTYPEGVCFS -
+[-        ] NFC…:VARIANTRECALIBRATOR_INDEL -
+[-        ] NFC…TK:VARIANTRECALIBRATOR_SNP -
+[-        ] NFC…E_GATK:GATK4_APPLYVQSR_SNP -
+[-        ] NFC…GATK:GATK4_APPLYVQSR_INDEL -
+[-        ] NFC…ER:PARABRICKS_MUTECTCALLER -
+[-        ] NFC…:LEARNREADORIENTATIONMODEL -
+Plus 14 more processes waiting for tasks…
+
+executor >  local (7)
+[8b/6d0e6c] NFC…:BEDTOOLS_SORT (chr20_10m) | 1 of 1 ✔
+[6a/b76db0] NFC…BED (chr20_10m.sorted.bed) | 1 of 1 ✔
+[ec/134ba1] NFC… (chr20_10000001-20000000) | 1 of 1 ✔
+[db/01b689] NFC…ERVAL_COMBINED (chr20_10m) | 1 of 1 ✔
+[-        ] NFC…CHECKMATE:BCFTOOLS_MPILEUP -
+[-        ] NFC…CHECKMATE:NGSCHECKMATE_NCM -
+[e9/2bdb3f] NFC…K4_HAPLOTYPECALLER (HG002) | 1 of 1 ✔
+[-        ] NFC…LLER:MERGE_HAPLOTYPECALLER -
+[-        ] NFC…E_INDEX_SAMTOOLS:MERGE_BAM -
+[-        ] NFC…X_SAMTOOLS:INDEX_MERGE_BAM -
+[b6/e0075d] NFC…RT (joint_variant_calling) | 1 of 1 ✔
+[8a/344bba] NFC…FS (joint_variant_calling) | 0 of 1
+[-        ] NFC…ERMLINE_GATK:BCFTOOLS_SORT -
+[-        ] NFC…E_GATK:MERGE_GENOTYPEGVCFS -
+[-        ] NFC…:VARIANTRECALIBRATOR_INDEL -
+[-        ] NFC…TK:VARIANTRECALIBRATOR_SNP -
+[-        ] NFC…E_GATK:GATK4_APPLYVQSR_SNP -
+[-        ] NFC…GATK:GATK4_APPLYVQSR_INDEL -
+[-        ] NFC…ER:PARABRICKS_MUTECTCALLER -
+[-        ] NFC…:LEARNREADORIENTATIONMODEL -
+Plus 14 more processes waiting for tasks…
+
+executor >  local (7)
+[8b/6d0e6c] NFC…:BEDTOOLS_SORT (chr20_10m) | 1 of 1 ✔
+[6a/b76db0] NFC…BED (chr20_10m.sorted.bed) | 1 of 1 ✔
+[ec/134ba1] NFC… (chr20_10000001-20000000) | 1 of 1 ✔
+[db/01b689] NFC…ERVAL_COMBINED (chr20_10m) | 1 of 1 ✔
+[-        ] NFC…CHECKMATE:BCFTOOLS_MPILEUP -
+[-        ] NFC…CHECKMATE:NGSCHECKMATE_NCM -
+[e9/2bdb3f] NFC…K4_HAPLOTYPECALLER (HG002) | 1 of 1 ✔
+[-        ] NFC…LLER:MERGE_HAPLOTYPECALLER -
+[-        ] NFC…E_INDEX_SAMTOOLS:MERGE_BAM -
+[-        ] NFC…X_SAMTOOLS:INDEX_MERGE_BAM -
+[b6/e0075d] NFC…RT (joint_variant_calling) | 1 of 1 ✔
+[8a/344bba] NFC…FS (joint_variant_calling) | 0 of 1
+[-        ] NFC…ERMLINE_GATK:BCFTOOLS_SORT -
+[-        ] NFC…E_GATK:MERGE_GENOTYPEGVCFS -
+[-        ] NFC…:VARIANTRECALIBRATOR_INDEL -
+[-        ] NFC…TK:VARIANTRECALIBRATOR_SNP -
+[-        ] NFC…E_GATK:GATK4_APPLYVQSR_SNP -
+[-        ] NFC…GATK:GATK4_APPLYVQSR_INDEL -
+[-        ] NFC…ER:PARABRICKS_MUTECTCALLER -
+[-        ] NFC…:LEARNREADORIENTATIONMODEL -
+Plus 14 more processes waiting for tasks…
+
+executor >  local (8)
+[8b/6d0e6c] NFC…:BEDTOOLS_SORT (chr20_10m) | 1 of 1 ✔
+[6a/b76db0] NFC…BED (chr20_10m.sorted.bed) | 1 of 1 ✔
+[ec/134ba1] NFC… (chr20_10000001-20000000) | 1 of 1 ✔
+[db/01b689] NFC…ERVAL_COMBINED (chr20_10m) | 1 of 1 ✔
+[-        ] NFC…CHECKMATE:BCFTOOLS_MPILEUP -
+[-        ] NFC…CHECKMATE:NGSCHECKMATE_NCM -
+[e9/2bdb3f] NFC…K4_HAPLOTYPECALLER (HG002) | 1 of 1 ✔
+[-        ] NFC…LLER:MERGE_HAPLOTYPECALLER -
+[-        ] NFC…E_INDEX_SAMTOOLS:MERGE_BAM -
+[-        ] NFC…X_SAMTOOLS:INDEX_MERGE_BAM -
+[b6/e0075d] NFC…RT (joint_variant_calling) | 1 of 1 ✔
+[8a/344bba] NFC…FS (joint_variant_calling) | 1 of 1 ✔
+[a6/7fd742] NFC…RT (joint_variant_calling) | 0 of 1
+[-        ] NFC…E_GATK:MERGE_GENOTYPEGVCFS -
+[-        ] NFC…:VARIANTRECALIBRATOR_INDEL -
+[-        ] NFC…TK:VARIANTRECALIBRATOR_SNP -
+[-        ] NFC…E_GATK:GATK4_APPLYVQSR_SNP -
+[-        ] NFC…GATK:GATK4_APPLYVQSR_INDEL -
+[-        ] NFC…ER:PARABRICKS_MUTECTCALLER -
+[-        ] NFC…:LEARNREADORIENTATIONMODEL -
+Plus 14 more processes waiting for tasks…
+
+executor >  local (9)
+[8b/6d0e6c] NFC…:BEDTOOLS_SORT (chr20_10m) | 1 of 1 ✔
+[6a/b76db0] NFC…BED (chr20_10m.sorted.bed) | 1 of 1 ✔
+[ec/134ba1] NFC… (chr20_10000001-20000000) | 1 of 1 ✔
+[db/01b689] NFC…ERVAL_COMBINED (chr20_10m) | 1 of 1 ✔
+[-        ] NFC…CHECKMATE:BCFTOOLS_MPILEUP -
+[-        ] NFC…CHECKMATE:NGSCHECKMATE_NCM -
+[e9/2bdb3f] NFC…K4_HAPLOTYPECALLER (HG002) | 1 of 1 ✔
+[-        ] NFC…LLER:MERGE_HAPLOTYPECALLER -
+[-        ] NFC…E_INDEX_SAMTOOLS:MERGE_BAM -
+[-        ] NFC…X_SAMTOOLS:INDEX_MERGE_BAM -
+[b6/e0075d] NFC…RT (joint_variant_calling) | 1 of 1 ✔
+[8a/344bba] NFC…FS (joint_variant_calling) | 1 of 1 ✔
+[a6/7fd742] NFC…RT (joint_variant_calling) | 1 of 1 ✔
+[b2/3fe05b] NFC…FS (joint_variant_calling) | 0 of 1
+[-        ] NFC…:VARIANTRECALIBRATOR_INDEL -
+[-        ] NFC…TK:VARIANTRECALIBRATOR_SNP -
+[-        ] NFC…E_GATK:GATK4_APPLYVQSR_SNP -
+[-        ] NFC…GATK:GATK4_APPLYVQSR_INDEL -
+[-        ] NFC…ER:PARABRICKS_MUTECTCALLER -
+[-        ] NFC…:LEARNREADORIENTATIONMODEL -
+Plus 14 more processes waiting for tasks…
+
+executor >  local (9)
+[8b/6d0e6c] NFC…:BEDTOOLS_SORT (chr20_10m) | 1 of 1 ✔
+[6a/b76db0] NFC…BED (chr20_10m.sorted.bed) | 1 of 1 ✔
+[ec/134ba1] NFC… (chr20_10000001-20000000) | 1 of 1 ✔
+[db/01b689] NFC…ERVAL_COMBINED (chr20_10m) | 1 of 1 ✔
+[-        ] NFC…CHECKMATE:BCFTOOLS_MPILEUP -
+[-        ] NFC…CHECKMATE:NGSCHECKMATE_NCM -
+[e9/2bdb3f] NFC…K4_HAPLOTYPECALLER (HG002) | 1 of 1 ✔
+[-        ] NFC…LLER:MERGE_HAPLOTYPECALLER -
+[-        ] NFC…E_INDEX_SAMTOOLS:MERGE_BAM -
+[-        ] NFC…X_SAMTOOLS:INDEX_MERGE_BAM -
+[b6/e0075d] NFC…RT (joint_variant_calling) | 1 of 1 ✔
+[8a/344bba] NFC…FS (joint_variant_calling) | 1 of 1 ✔
+[a6/7fd742] NFC…RT (joint_variant_calling) | 1 of 1 ✔
+[b2/3fe05b] NFC…FS (joint_variant_calling) | 1 of 1 ✔
+[-        ] NFC…:VARIANTRECALIBRATOR_INDEL -
+[-        ] NFC…TK:VARIANTRECALIBRATOR_SNP -
+[-        ] NFC…E_GATK:GATK4_APPLYVQSR_SNP -
+[-        ] NFC…GATK:GATK4_APPLYVQSR_INDEL -
+[-        ] NFC…ER:PARABRICKS_MUTECTCALLER -
+[-        ] NFC…:LEARNREADORIENTATIONMODEL -
+Plus 14 more processes waiting for tasks…
+
+executor >  local (9)
+[8b/6d0e6c] NFC…:BEDTOOLS_SORT (chr20_10m) | 1 of 1 ✔
+[6a/b76db0] NFC…BED (chr20_10m.sorted.bed) | 1 of 1 ✔
+[ec/134ba1] NFC… (chr20_10000001-20000000) | 1 of 1 ✔
+[db/01b689] NFC…ERVAL_COMBINED (chr20_10m) | 1 of 1 ✔
+[-        ] NFC…CHECKMATE:BCFTOOLS_MPILEUP -
+[-        ] NFC…CHECKMATE:NGSCHECKMATE_NCM -
+[e9/2bdb3f] NFC…K4_HAPLOTYPECALLER (HG002) | 1 of 1 ✔
+[-        ] NFC…LLER:MERGE_HAPLOTYPECALLER -
+[-        ] NFC…E_INDEX_SAMTOOLS:MERGE_BAM -
+[-        ] NFC…X_SAMTOOLS:INDEX_MERGE_BAM -
+[b6/e0075d] NFC…RT (joint_variant_calling) | 1 of 1 ✔
+[8a/344bba] NFC…FS (joint_variant_calling) | 1 of 1 ✔
+[a6/7fd742] NFC…RT (joint_variant_calling) | 1 of 1 ✔
+[b2/3fe05b] NFC…FS (joint_variant_calling) | 1 of 1 ✔
+[-        ] NFC…:VARIANTRECALIBRATOR_INDEL -
+[-        ] NFC…TK:VARIANTRECALIBRATOR_SNP -
+[-        ] NFC…E_GATK:GATK4_APPLYVQSR_SNP -
+[-        ] NFC…GATK:GATK4_APPLYVQSR_INDEL -
+[-        ] NFC…ER:PARABRICKS_MUTECTCALLER -
+[-        ] NFC…:LEARNREADORIENTATIONMODEL -
+Plus 14 more processes waiting for tasks…
+-[nf-core/sarek] Pipeline completed successfully-
+
+Outputs:
+
+  /work/sarek/results
+
+  multiqc: multiqc/index.json
+
+Completed at: 08-Dec-2026 16:44:31
+Duration    : 1m 46s
+CPU hours   : (a few seconds)
+Succeeded   : 9
+
+

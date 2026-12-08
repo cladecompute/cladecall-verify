@@ -1,0 +1,51 @@
+# Verbatim AWS Verification Evidence — `CladeCall v1.1.2` (GIAB HG002 · No-Alt GRCh38)
+
+Unmodified, verbatim primary logs, host specs, parity JSONs, and live `nf-core/sarek 3.12.0` workflow traces captured on **2026-12-08** (`us-east-1`, AWS Account ID redacted to `<AWS_ACCOUNT_ID>`).
+
+**Container Image:** `ghcr.io/cladecompute/cladecall:v1.1.2` (`sha256:99b410b38171a9af7c169b89ee9a28068398af56aaf77e94a54813b77a4d28b8`, multi-arch `linux/arm64` + `linux/amd64`)  
+**Baseline Broad GATK:** `gatk-package-4.7.0.0-local.jar` (`SHA-256: 882e180707e0e6887885853fc486fa54098620fe9a80bdcdaaa655c7e3861365`)  
+**Version Note:** `CladeCall v1.1.x` targets Broad GATK `4.7.0.0` (verified `0` diffs across `4.6.0.0`, `4.6.2.0`, and `4.7.0.0` on `chr20:10M–20M`); `v1.0.x` remains available for labs pinned to `4.5.0.0` (`4.4.x` and older are outside the supported range).
+
+---
+
+## 1. AWS Graviton4 (`c8gd.16xlarge`, 64 vCPU ARM64) — [`arm64/`](arm64/)
+
+### A. Full 2.92 Gb 30× GRCh38 WGS (`401` identical shards, `-ERC GVCF`)
+- **`cladecall_v112_64c_core_sec_summary.json` & `cladecall_v112_64c_default_gvcf.log`:**
+  - **Turnkey `FASTQ → GVCF` (`--network=none`, BQSR-free, excl. `111.51 s` ref index):** **`1,367.77 s` (`22.80 min`)** = **`$1.19` OD** (`$0.42` Spot @ 65% off).
+  - **Drop-In `HaplotypeCaller -ERC GVCF` (401 shards, 64 cores):**
+    - **Total CPU work (`sum_core_sec`):** **`23,016.6 s` (`6.393 core-hrs`)** = **`$0.31` OD / `$0.11` Spot (65% off)** vs. Stock Broad `4.7.0.0` **`187,914.19 s` (`52.20 core-hrs`)** = **`$2.56` OD / `$0.90` Spot** → **`8.16×` less total CPU work**.
+    - **Dedicated 64-vCPU wall-clock:** **`515.14 s` (`8.59 min`, `$0.45` OD)** vs. Stock Broad `4.7.0.0` **`10,657.23 s` (`177.62 min`, `$9.28` OD, 28% node util, `1,600 MB/JVM`)** → **`20.69×` faster wall-clock**.
+    - **Per-shard latency (Spot reliability):** `min 0.6 s`, `p50 72.6 s`, `p95 106.2 s`, **`max 294.6 s` (`4.91 min`)** vs. Stock Broad's **`10,541 s` (`2.93 hrs`)** (**`35.8×` shorter worst shard**).
+- **`cladecall_v112_64c_logless_gvcf.log` & `parity_arm64_v112_gvcf_all32_full.json` (Full-Genome `LOGLESS_CACHING` Proof & All 32/32 Untruncated Diffs):**
+  - `CladeCall v1.1.2 --pair-hmm-implementation LOGLESS_CACHING` (`401/401` shards, `10,483.75 s`) produced record-body SHA-256 **`ef341850ca5a2399ff31affa2f59d4d2875831fd66970469f0ba51990066327f`** — **exact `0 / 489,975,011` match** to archived unmodified Stock Broad `4.7.0.0` (`evidence/hg002-v1.1.1/node-a-graviton4/parity_arm64_gvcf_broad_vs_cladecall.json`).
+  - Default NEON `f64` (`e64c6d3a…`) vs. `LOGLESS_CACHING` (`ef341850…`): **`489,974,979 / 489,975,011` (`99.9999935%`) byte-identical**, `structural_header_identical: true`, **`0` `GT`, `QUAL`, `GQ`, `AD`, or `ALT` diffs**. All **32 / 32 full untruncated differing lines** are archived inside `parity_arm64_v112_gvcf_all32_full.json`:
+    - `28` `<NON_REF>` `PL`-only lines (max PL Δ `45`),
+    - `1` `<NON_REF>` ref-block `DP`-only line,
+    - `1` `<NON_REF>` ref-block `MIN_DP`-only line (`chr21:10673802`),
+    - `2` adjacent `<NON_REF>` `0/0` ref-block lines (`chrX:44486055`–`44486066`) where a 1-ULP PL shift moved one reference-block `END=`/`POS` boundary by 2 bp (`info_diffs: 1`, `0` variant-line `INFO` diffs).
+
+### B. Regional Parity (`chr20:10M–20M`, 4t vs. 4t, `-ERC GVCF` & `-ERC NONE`)
+- **`parity_arm64_v112_chr20_10m_gvcf.json`:** **`0 / 1,607,359` diffs** (`19.77 s` vs. `278.82 s` = **`14.10×`**; SHA-256 `fba73fbcbc23cc114cfe4e25fb9bcc20a9aa6916c9409f605d79132668cc3752`, **100% cross-arch identical to x86_64**).
+- **`parity_arm64_v112_chr20_10m_none.json` & `_poskeyed.json`:** **`0 / 16,935` diffs** (`12.47 s` vs. `216.90 s` = **`17.39×`**; SHA-256 `3b7b973bbff7edd64cfd39648f493f0844fbb5fd1575841db7f4acf66af0e870`, **100% cross-arch identical to x86_64**).
+- **`cladecall_v112_gatk_version.txt` & `cladecall_v112_selftest.txt`:** Confirms `GATK v4.7.0.0`, `HTSJDK Version: 5.0.0`, `Picard Version: 3.5.0`, `--network=none` offline Ed25519 self-test PASS.
+
+---
+
+## 2. AWS Intel Xeon Sapphire Rapids (`c7i.16xlarge`, 64 vCPU AVX-512, `libgomp1`) — [`x86_64/`](x86_64/)
+
+Confirmed `IntelPairHmm - Using CPU-supported AVX-512 instructions` in `broad47_gkl_f64_4t.log` and `broad47_gkl_f32_default_4t.log`.
+
+- **`parity_x86_v112_4t_fgkl_f64_vs_broad_f64.json`:** `CladeCall v1.1.2` default (`fgkl f64`, **`17.22 s`**) vs. Broad `4.7.0.0 --native-pair-hmm-use-double-precision` (**`128.85 s`**) = **`7.48×` faster**, **`0 / 1,607,359` diffs** (SHA-256 `fba73fbc…`, identical to ARM64).
+- **`parity_x86_v112_4t_fgkl_f64_vs_broad_f32_default.json`:** `CladeCall v1.1.2` default (`fgkl f64`) vs. Broad `4.7.0.0` default x86 (`f32`, `126.98 s`): **`7 / 1,607,359` diffs** (all `7` are `nonref_pl_only`, `0` GT/QUAL/GQ/AD/ALT/INFO diffs, max PL Δ `45`).
+- **`parity_x86_v112_4t_intel_f32_vs_broad_f32_default.json`:** `CladeCall v1.1.2 --java-options "-Dgatk.useIntelPairHmm=true"` (**`64.14 s`**) vs. Broad `4.7.0.0` default x86 (`f32`, `126.98 s`) = **`1.98×` faster**, **`0 / 1,607,359` diffs** (SHA-256 `a52b7e58f56ceaf94ff5355b6289467016d853b642134cc33217d63829bc527e`).
+- **`parity_x86_v112_4t_none.json`:** `CladeCall v1.1.2 -ERC NONE` (**`11.24 s`**) vs. Broad `4.7.0.0` `f64` (**`86.95 s`**) = **`7.74×` faster**, **`0 / 16,935` diffs** (SHA-256 `3b7b973b…`, identical to ARM64).
+- **`parity_x86_v112_full_chr20_{default,broad_nodlog10_vs_cladecall_default,both_nodlog10}.json`:** Full `chr20` (`64.44 Mb`, 64 vCPU): **`2.49×–2.83×` faster** (`148.25 s` / `130.37 s` vs. `369.27 s` / `376.08 s`), demonstrating that `-XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_dlog10` eliminates all 4 OpenJDK `_dlog10` JIT 1-ULP diffs (`chr20:26579504`, `28621224`, `30173595`, `30173702`).
+
+---
+
+## 3. Live End-to-End `nf-core/sarek 3.12.0` Verification (`--network=none`) — [`nf-core-sarek-3.12.0/`](nf-core-sarek-3.12.0/)
+
+- Executed on AWS `c7i.2xlarge` (Nextflow `26.10.7`, Docker) using unmodified [`integrations/nextflow/nf-core-sarek.config`](../../integrations/nextflow/nf-core-sarek.config) with `-params-file sarek_params.json` (`--step variant_calling --tools haplotypecaller --joint_germline`).
+- **`sarek_3_12_0_run.log` & `sarek_3_12_0_nextflow.log`:** **`-[nf-core/sarek] Pipeline completed successfully-`** (`9 / 9` processes PASS in `1m 46s`).
+- **`sarek_hc_command.run`, `sarek_hc_command.sh`, `sarek_hc_command.log`:** Confirms `GATK4_HAPLOTYPECALLER` ran inside `CladeCall v1.1.2` with `--network=none -e GATK_ACCEL_THREADS=2 -e GATK_ACCEL_SHARDS=4 -e GATK_ACCEL_HEAP=10g`, verified offline Ed25519 key, completed 4 shards in `51.94 s`, reported `GATK v4.7.0.0`, and fed cleanly through downstream `GATK4_GENOMICSDBIMPORT` and `GATK4_GENOTYPEGVCFS` (`sarek_output_files.txt`).

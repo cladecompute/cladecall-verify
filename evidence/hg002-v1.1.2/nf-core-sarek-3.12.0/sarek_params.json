@@ -1,0 +1,18 @@
+{
+  "gatk_accel_image": "<AWS_ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/cladecall:v1.1.2",
+  "gatk_accel_license": "/work/eval.lic",
+  "gatk_accel_shards": 4,
+  "input": "/work/sarek/samplesheet.csv",
+  "step": "variant_calling",
+  "tools": "haplotypecaller",
+  "joint_germline": true,
+  "fasta": "/work/ref/GRCh38_no_alt.fasta",
+  "fasta_fai": "/work/ref/GRCh38_no_alt.fasta.fai",
+  "dict": "/work/ref/GRCh38_no_alt.dict",
+  "intervals": "/work/sarek/chr20_10m.bed",
+  "igenomes_ignore": true,
+  "skip_tools": "fastqc,markduplicates,baserecalibrator,bcftools,vcftools,multiqc",
+  "max_cpus": 8,
+  "max_memory": "14.GB",
+  "outdir": "/work/sarek/results"
+}

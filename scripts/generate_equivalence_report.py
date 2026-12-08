@@ -110,7 +110,7 @@ def main() -> None:
             "accel_wall_sec": round(accel_sec, 2),
             "speedup": round(stock_sec / accel_sec, 2) if accel_sec > 0 else 0.0,
         })
-        status = "PASS (100.000% SHA-256 IDENTICAL)" if identical else "FAIL (MISMATCH)"
+        status = "PASS (0 SHA-256 RECORD DIFFS)" if identical else "FAIL (MISMATCH)"
         print(f"  -> {status} | records={a_recs} | stock={stock_sec:.2f}s | accel={accel_sec:.2f}s ({stock_sec/accel_sec:.2f}x)")
 
     report = {
@@ -138,7 +138,7 @@ def main() -> None:
         f"- **Host Environment:** `{platform.platform()}` (`{platform.machine()}`, `{os.cpu_count()}` vCPUs)",
         f"- **Reference Genome:** `{args.reference}`",
         f"- **Emission Mode:** `-ERC {args.erc}`",
-        f"- **Overall Result:** **{'PASS — 100.000% SHA-256 BIT-IDENTICAL' if all_passed else 'FAIL — REVIEW REQUIRED'}**",
+        f"- **Overall Result:** **{'PASS — 0 SHA-256 RECORD DIFFS ON TESTED SAMPLES' if all_passed else 'FAIL — REVIEW REQUIRED'}**",
         "",
         "## Purpose & Regulatory Context",
         "",
