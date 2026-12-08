@@ -1,0 +1,6 @@
+>>> TIMING [broad_gkl_f32_4t_chr20]: 128.11s
+>>> TIMING [broad_gkl_f64_4t_chr20]: 128.47s
+>>> TIMING [cladecall_intelomp_4t_chr20]: 67.69s
+>>> TIMING [cladecall_fgkl_f64_4t_chr20]: 18.03s
+>>> TIMING [cladecall_fgkl_f32_4t_chr20]: 17.18s
+>>> TIMING [broad_gkl_f32_4t_chr16]: 180.07s

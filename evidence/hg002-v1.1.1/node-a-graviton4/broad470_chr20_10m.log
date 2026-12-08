@@ -1,0 +1,95 @@
+05:10:04.537 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/mnt/nvme/gatk-4.7.0.0/gatk-package-4.7.0.0-local.jar!/com/intel/gkl/native/libgkl_compression.so
+05:10:04.550 WARN  NativeLibraryLoader - Unable to load libgkl_compression.so from native/libgkl_compression.so (/tmp/libgkl_compression4388209924330221073.so: /tmp/libgkl_compression4388209924330221073.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+05:10:04.554 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/mnt/nvme/gatk-4.7.0.0/gatk-package-4.7.0.0-local.jar!/com/intel/gkl/native/libgkl_compression.so
+05:10:04.558 WARN  NativeLibraryLoader - Unable to load libgkl_compression.so from native/libgkl_compression.so (/tmp/libgkl_compression7398793322791545531.so: /tmp/libgkl_compression7398793322791545531.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+05:10:04.662 INFO  HaplotypeCaller - ------------------------------------------------------------
+05:10:04.664 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v4.7.0.0
+05:10:04.664 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+05:10:04.664 INFO  HaplotypeCaller - Executing as root@ip-172-31-9-131 on Linux v7.0.0-1021-aws aarch64
+05:10:04.664 INFO  HaplotypeCaller - Java runtime: OpenJDK 64-Bit Server VM v21.0.13.1+2-1-24.04.1-Ubuntu
+05:10:04.665 INFO  HaplotypeCaller - Start Date/Time: December 8, 2026, 5:10:04 AM UTC
+05:10:04.665 INFO  HaplotypeCaller - ------------------------------------------------------------
+05:10:04.665 INFO  HaplotypeCaller - ------------------------------------------------------------
+05:10:04.665 INFO  HaplotypeCaller - HTSJDK Version: 5.0.0
+05:10:04.665 INFO  HaplotypeCaller - Picard Version: 3.5.0
+05:10:04.666 INFO  HaplotypeCaller - Built for Spark Version: 3.5.0
+05:10:04.667 INFO  HaplotypeCaller - HTSJDK Defaults.COMPRESSION_LEVEL : 2
+05:10:04.667 INFO  HaplotypeCaller - HTSJDK Defaults.USE_ASYNC_IO_READ_FOR_SAMTOOLS : false
+05:10:04.667 INFO  HaplotypeCaller - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_SAMTOOLS : true
+05:10:04.667 INFO  HaplotypeCaller - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_TRIBBLE : false
+05:10:04.668 INFO  HaplotypeCaller - Deflater: JdkDeflater
+05:10:04.668 INFO  HaplotypeCaller - Inflater: JdkInflater
+05:10:04.668 INFO  HaplotypeCaller - GCS max retries/reopens: 20
+05:10:04.668 INFO  HaplotypeCaller - Requester pays: disabled
+05:10:04.668 INFO  HaplotypeCaller - Initializing engine
+05:10:04.706 WARN  IntelInflaterFactory - IntelInflater is not supported, using Java.util.zip.Inflater
+05:10:04.708 WARN  IntelInflaterFactory - IntelInflater is not supported, using Java.util.zip.Inflater
+05:10:04.804 INFO  IntervalArgumentCollection - Processing 10000000 bp from intervals
+05:10:04.808 INFO  HaplotypeCaller - Done initializing engine
+05:10:04.810 INFO  HaplotypeCallerEngine - Tool is in reference confidence mode and the annotation, the following changes will be made to any specified annotations: 'StrandBiasBySample' will be enabled. 'ChromosomeCounts', 'FisherStrand', 'StrandOddsRatio' and 'QualByDepth' annotations have been disabled
+05:10:04.819 INFO  NativeLibraryLoader - Loading libgkl_utils.so from jar:file:/mnt/nvme/gatk-4.7.0.0/gatk-package-4.7.0.0-local.jar!/com/intel/gkl/native/libgkl_utils.so
+05:10:04.819 WARN  NativeLibraryLoader - Unable to load libgkl_utils.so from native/libgkl_utils.so (/tmp/libgkl_utils13176845709997608737.so: /tmp/libgkl_utils13176845709997608737.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+05:10:04.819 WARN  IntelSmithWaterman - Intel GKL Utils not loaded
+05:10:04.820 INFO  SmithWatermanAligner - AVX accelerated SmithWaterman implementation is not supported, falling back to the Java implementation
+05:10:04.822 INFO  HaplotypeCallerEngine - Standard Emitting and Calling confidence set to -0.0 for reference-model confidence output
+05:10:04.822 INFO  HaplotypeCallerEngine - All sites annotated with PLs forced to true for reference-model confidence output
+05:10:04.829 INFO  NativeLibraryLoader - Loading libgkl_utils.so from jar:file:/mnt/nvme/gatk-4.7.0.0/gatk-package-4.7.0.0-local.jar!/com/intel/gkl/native/libgkl_utils.so
+05:10:04.830 WARN  NativeLibraryLoader - Unable to load libgkl_utils.so from native/libgkl_utils.so (/tmp/libgkl_utils11246741671982450293.so: /tmp/libgkl_utils11246741671982450293.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+05:10:04.830 WARN  IntelPairHmm - Intel GKL Utils not loaded
+05:10:04.830 INFO  PairHMM - OpenMP multi-threaded AVX-accelerated native PairHMM implementation is not supported
+05:10:04.830 INFO  NativeLibraryLoader - Loading libgkl_utils.so from jar:file:/mnt/nvme/gatk-4.7.0.0/gatk-package-4.7.0.0-local.jar!/com/intel/gkl/native/libgkl_utils.so
+05:10:04.831 WARN  NativeLibraryLoader - Unable to load libgkl_utils.so from native/libgkl_utils.so (/tmp/libgkl_utils15817280873604356783.so: /tmp/libgkl_utils15817280873604356783.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+05:10:04.831 WARN  IntelPairHmm - Intel GKL Utils not loaded
+05:10:04.831 WARN  PairHMM - ***WARNING: Machine does not have the AVX instruction set support needed for the accelerated AVX PairHmm. Falling back to the MUCH slower LOGLESS_CACHING implementation!
+05:10:04.832 WARN  IntelDeflaterFactory - Intel Deflater not supported, using Java.util.zip.Deflater
+05:10:04.860 INFO  ProgressMeter - Starting traversal
+05:10:04.861 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+05:10:05.447 WARN  InbreedingCoeff - InbreedingCoeff will not be calculated at position chr20:10002077 and possibly subsequent; at least 10 samples must have called genotypes
+05:10:13.301 WARN  DepthPerSampleHC - org.broadinstitute.hellbender.tools.walkers.annotator.DepthPerSampleHC$$Lambda/0x000000d00164c450@7ff5878
+05:10:13.301 WARN  StrandBiasBySample - org.broadinstitute.hellbender.tools.walkers.annotator.StrandBiasBySample$$Lambda/0x000000d00164c678@ef335f9
+05:10:14.873 INFO  ProgressMeter -       chr20:10197877              0.2                  1090           6532.2
+05:10:24.948 INFO  ProgressMeter -       chr20:10510958              0.3                  2720           8124.7
+05:10:34.953 INFO  ProgressMeter -       chr20:10909928              0.5                  4600           9171.9
+05:10:44.982 INFO  ProgressMeter -       chr20:11337645              0.7                  6640           9930.0
+05:10:55.010 INFO  ProgressMeter -       chr20:11773731              0.8                  8710          10420.9
+05:11:05.055 INFO  ProgressMeter -       chr20:12027327              1.0                 10110          10077.4
+05:11:16.036 INFO  ProgressMeter -       chr20:12442801              1.2                 12100          10200.2
+05:11:26.058 INFO  ProgressMeter -       chr20:12600334              1.4                 13040           9635.8
+05:11:36.076 INFO  ProgressMeter -       chr20:12989749              1.5                 14940           9827.3
+05:11:46.114 INFO  ProgressMeter -       chr20:13372953              1.7                 16840           9979.0
+05:11:56.142 INFO  ProgressMeter -       chr20:13876455              1.9                 19100          10298.3
+05:12:06.162 INFO  ProgressMeter -       chr20:14302997              2.0                 21150          10461.6
+05:12:16.174 INFO  ProgressMeter -       chr20:14752598              2.2                 23310          10650.9
+05:12:26.185 INFO  ProgressMeter -       chr20:15161294              2.4                 25250          10720.0
+05:12:36.187 INFO  ProgressMeter -       chr20:15614783              2.5                 27440          10879.8
+05:12:46.208 INFO  ProgressMeter -       chr20:15929388              2.7                 29060          10806.5
+05:12:56.265 INFO  ProgressMeter -       chr20:16226395              2.9                 30670          10736.0
+05:13:06.359 INFO  ProgressMeter -       chr20:16502309              3.0                 32130          10621.6
+05:13:16.631 INFO  ProgressMeter -       chr20:16879483              3.2                 33810          10578.3
+05:13:26.672 INFO  ProgressMeter -       chr20:17166692              3.4                 35410          10527.7
+05:13:36.680 INFO  ProgressMeter -       chr20:17495926              3.5                 37050          10494.8
+05:13:46.787 INFO  ProgressMeter -       chr20:17851647              3.7                 38890          10514.3
+05:13:56.807 INFO  ProgressMeter -       chr20:18113262              3.9                 40390          10448.1
+05:14:06.817 INFO  ProgressMeter -       chr20:18399917              4.0                 42000          10415.1
+05:14:16.991 INFO  ProgressMeter -       chr20:18639127              4.2                 43360          10318.5
+05:14:27.109 INFO  ProgressMeter -       chr20:19004628              4.4                 45250          10352.8
+05:14:37.115 INFO  ProgressMeter -       chr20:19403998              4.5                 47260          10415.3
+05:14:47.131 INFO  ProgressMeter -       chr20:19808828              4.7                 49370          10494.2
+05:14:52.779 INFO  HaplotypeCaller - 18942 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+17817 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+36759 total reads filtered out of 2167987 reads processed
+05:14:52.779 INFO  ProgressMeter -       chr20:19998863              4.8                 50344          10491.3
+05:14:52.779 INFO  ProgressMeter - Traversal complete. Processed 50344 total regions in 4.8 minutes.
+05:14:52.780 WARN  IntelDeflaterFactory - Intel Deflater not supported, using Java.util.zip.Deflater
+05:14:52.782 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 93.01040930900001
+05:14:52.782 INFO  SmithWatermanAligner - Total compute time in java Smith-Waterman : 24.54 sec
+05:14:52.783 INFO  HaplotypeCaller - Shutting down engine
+[December 8, 2026, 5:14:52 AM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 4.81 minutes.
+Runtime.totalMemory()=1090519040

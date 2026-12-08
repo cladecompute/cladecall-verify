@@ -10,6 +10,6 @@
   "uname": "Linux ip-172-31-10-196 7.0.0-1021-aws #22~24.04.1-Ubuntu SMP PREEMPT Wed Dec  2 14:32:18 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux",
   "os_release": "PRETTY_NAME=\"Ubuntu 24.04.5 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"24.04\"\nVERSION=\"24.04.5 LTS (Noble Numbat)\"\nVERSION_CODENAME=noble\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=noble\nLOGO=ubuntu-logo",
   "cpus": 64,
-  "cladecall_image_digest": "668100850015.dkr.ecr.us-east-1.amazonaws.com/cladecall@sha256:5279c8693517bc2e6e762b01eb031540d81d303fa7fac0143a09762275875441",
+  "cladecall_image_digest": "<AWS_ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/cladecall@sha256:5279c8693517bc2e6e762b01eb031540d81d303fa7fac0143a09762275875441",
   "broad_gatk_4_5_0_0_jar_sha256": "7c5505c9ada6a49075635031ff488cf277b1266de57eeffb95a5a30ce0cd39b9"
 }

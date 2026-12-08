@@ -1,3 +1,5 @@
+> **Superseded historical archive (`v1.0.0`, Broad GATK `4.5.0.0`):** For current **`CladeCall v1.1.1`** (Broad GATK `4.7.0.0`, verified `0`-diff across `4.6.0.0–4.7.0.0`, full-genome Stock Broad parity, confirmed Intel GKL AVX-512 equal-thread parity, and no-alt GRCh38 `hap.py v0.3.15` accuracy), see **[`../hg002-v1.1.1/`](../hg002-v1.1.1/README.md)**. This `v1.0.0` directory is retained verbatim for auditability and for the live Parabricks `4× Tesla T4` (`g4dn.12xlarge`) reference logs.
+
 # CladeCall `v1.0.0` — Verbatim AWS Verification Evidence (`GIAB HG002 30× GRCh38`)
 
 This directory contains **unmodified, verbatim primary logs, provenance manifests, input SHA-256 digests, and accuracy CSV/JSON reports** captured directly from live AWS EC2 verification runs (`us-east-1`, Dec 7, 2026) against **unmodified Broad Institute GATK `4.5.0.0`** (`gatk-package-4.5.0.0-local.jar`, SHA-256 `7c5505c9ada6a49075635031ff488cf277b1266de57eeffb95a5a30ce0cd39b9`), **NVIDIA Clara Parabricks `4.8.0-1`**, **official Illumina `hap.py v0.3.15 --engine=vcfeval`**, and **`happy-eval v0.2.4`**.

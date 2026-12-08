@@ -73,8 +73,8 @@ bf8a1ba4e00a: Pull complete
 ca1f404389e8: Pull complete
 e02741c03328: Pull complete
 Digest: sha256:5279c8693517bc2e6e762b01eb031540d81d303fa7fac0143a09762275875441
-Status: Downloaded newer image for 668100850015.dkr.ecr.us-east-1.amazonaws.com/cladecall:v1.0.0
-668100850015.dkr.ecr.us-east-1.amazonaws.com/cladecall:v1.0.0
+Status: Downloaded newer image for <AWS_ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/cladecall:v1.0.0
+<AWS_ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/cladecall:v1.0.0
 === gatk-accel-pro Enterprise Self-Test & Air-Gap Diagnostic ===
 Host Arch      : aarch64 (64 vCPUs)
 Host RAM       : 123.5 GB
@@ -372,5 +372,5 @@ Caused by: java.net.UnknownHostException: f7f02e331c98: Temporary failure in nam
 [December 7, 2026, 8:32:03 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.33 minutes.
 Runtime.totalMemory()=2226651136
 VERIFICATION: PASS (100.000% SHA-256 IDENTICAL) records=1607357 speedup=13.28x sha256=738abca54808effd7572c9bc7dbdb2a26fa68ccfc1a0509211166f4c59a88d36
-Uploaded verification reports to s3://cladecall-bench-668100850015/results/test5-cfn-self-verify-v3/20261207T202532Z
-[2026-12-07T20:32:06Z] Self-verify exited with code 0; uploading log to s3://cladecall-bench-668100850015/results/test5-cfn-self-verify-v3/20261207T202532Z and terminating EC2...
+Uploaded verification reports to s3://cladecall-bench-<AWS_ACCOUNT_ID>/results/test5-cfn-self-verify-v3/20261207T202532Z
+[2026-12-07T20:32:06Z] Self-verify exited with code 0; uploading log to s3://cladecall-bench-<AWS_ACCOUNT_ID>/results/test5-cfn-self-verify-v3/20261207T202532Z and terminating EC2...

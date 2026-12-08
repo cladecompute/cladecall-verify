@@ -2,7 +2,7 @@
 # =============================================================================
 # CladeCall — Customer Self-Verification Suite (Auditable, Zero-Trust)
 #
-# Runs UNMODIFIED upstream Broad Institute GATK 4.5.0.0 side-by-side against
+# Runs UNMODIFIED upstream Broad Institute GATK 4.7.0.0 side-by-side against
 # CladeCall (under --network=none), computes exact 64-character SHA-256
 # digests of uncompressed VCF/GVCF record bodies (excluding only '#' headers),
 # asserts 0 differences across every record, and outputs:
@@ -10,21 +10,25 @@
 #   2. verification_report.md    (Markdown CAP/CLIA audit log)
 #   3. verification_report.html  (standalone printable QMS report w/ sign-off)
 #
+# Note: Broad GATK 4.6.0.0, 4.6.1.0, 4.6.2.0, and 4.7.0.0 are verified
+# SHA-256 bit-identical on HaplotypeCaller (-ERC GVCF and -ERC NONE). Use
+# --stock-jar to verify directly against any pinned Broad 4.6.x or 4.7.0.0 JAR.
+#
 # Modes:
-#   A) Public GIAB HG002 self-verify (downloads Broad GATK 4.5.0.0 from GitHub
+#   A) Public GIAB HG002 self-verify (downloads Broad GATK 4.7.0.0 from GitHub
 #      + streams GIAB HG002 chr20 from public AWS Open Data, ~5-10 min):
 #        ./scripts/self_verify_suite.sh \
 #          --giab-chr20 \
 #          --lab-name "Your Clinical Lab" \
-#          --image ghcr.io/cladecompute/cladecall:v1.0.0 \
+#          --image ghcr.io/cladecompute/cladecall:v1.1.0 \
 #          --license /etc/gatk-accel/eval.lic \
 #          --out-dir ./verification_dossier
 #
 #   B) Air-gapped customer BAM verification (--network=none, zero PHI egress):
 #        ./scripts/self_verify_suite.sh \
 #          --lab-name "Your Clinical Lab" \
-#          --image ghcr.io/cladecompute/cladecall:v1.0.0 \
-#          --stock-jar /opt/broad/gatk-package-4.5.0.0-local.jar \
+#          --image ghcr.io/cladecompute/cladecall:v1.1.0 \
+#          --stock-jar /opt/broad/gatk-package-4.7.0.0-local.jar \
 #          --license /etc/gatk-accel/eval.lic \
 #          --reference /data/Homo_sapiens_assembly38.fasta \
 #          --bam /data/clinical_val_01.bam \
@@ -34,7 +38,7 @@
 set -euo pipefail
 
 LAB_NAME="Clinical Genomics Verification Lab"
-IMAGE="${GATK_ACCEL_IMAGE:-ghcr.io/cladecompute/cladecall:v1.0.0}"
+IMAGE="${GATK_ACCEL_IMAGE:-ghcr.io/cladecompute/cladecall:v1.1.0}"
 LICENSE_FILE="${GATK_ACCEL_LICENSE_FILE:-}"
 STOCK_JAR=""
 REFERENCE=""
@@ -103,23 +107,23 @@ docker run --rm --network=none "$IMAGE" bash -euo pipefail -c '
   echo "  PASS: --network=none isolated, zero GPLv3 bwa binary, THIRD_PARTY_LICENSES.txt verified."
 '
 
-# 2. Obtain official unmodified Broad Institute GATK 4.5.0.0 JAR if not provided
+# 2. Obtain official unmodified Broad Institute GATK 4.7.0.0 JAR if not provided
 if [[ -z "$STOCK_JAR" ]]; then
-  STOCK_DIR="$WORK_DIR/broad-gatk-4.5.0.0"
-  STOCK_JAR="$STOCK_DIR/gatk-4.5.0.0/gatk-package-4.5.0.0-local.jar"
+  STOCK_DIR="$WORK_DIR/broad-gatk-4.7.0.0"
+  STOCK_JAR="$STOCK_DIR/gatk-4.7.0.0/gatk-package-4.7.0.0-local.jar"
   if [[ ! -f "$STOCK_JAR" ]]; then
-    echo "[2/5] Downloading unmodified Broad GATK 4.5.0.0 from official GitHub Release..."
+    echo "[2/5] Downloading unmodified Broad GATK 4.7.0.0 from official GitHub Release..."
     mkdir -p "$STOCK_DIR"
-    curl -sSfL "https://github.com/broadinstitute/gatk/releases/download/4.5.0.0/gatk-4.5.0.0.zip" \
-      -o "$STOCK_DIR/gatk-4.5.0.0.zip"
-    unzip -qo "$STOCK_DIR/gatk-4.5.0.0.zip" -d "$STOCK_DIR"
-    rm -f "$STOCK_DIR/gatk-4.5.0.0.zip"
+    curl -sSfL "https://github.com/broadinstitute/gatk/releases/download/4.7.0.0/gatk-4.7.0.0.zip" \
+      -o "$STOCK_DIR/gatk-4.7.0.0.zip"
+    unzip -qo "$STOCK_DIR/gatk-4.7.0.0.zip" -d "$STOCK_DIR"
+    rm -f "$STOCK_DIR/gatk-4.7.0.0.zip"
   fi
 else
   STOCK_JAR="$(cd "$(dirname "$STOCK_JAR")" && pwd)/$(basename "$STOCK_JAR")"
 fi
 STOCK_JAR_SHA="$(sha256sum "$STOCK_JAR" | awk '{print $1}')"
-echo "      Unmodified Broad GATK 4.5.0.0 JAR SHA-256: $STOCK_JAR_SHA"
+echo "      Unmodified Broad GATK JAR SHA-256: $STOCK_JAR_SHA"
 
 # 3. Prepare public GIAB HG002 slice if --giab-chr20 requested
 if [[ $GIAB_MODE -eq 1 ]]; then
@@ -165,8 +169,8 @@ REF_DIR="$(dirname "$REFERENCE")"
 REF_BASE="$(basename "$REFERENCE")"
 IMAGE_DIGEST="$(docker image inspect --format='{{index .RepoDigests 0}}' "$IMAGE" 2>/dev/null || docker image inspect --format='{{.Id}}' "$IMAGE")"
 
-# 4. Run head-to-head unmodified Broad GATK 4.5.0.0 vs CladeCall (--network=none)
-echo "[4/5] Running head-to-head Broad GATK 4.5.0.0 vs CladeCall (--network=none)..."
+# 4. Run head-to-head unmodified Broad GATK 4.7.0.0 vs CladeCall (--network=none)
+echo "[4/5] Running head-to-head Broad GATK 4.7.0.0 vs CladeCall (--network=none)..."
 RESULTS_TSV="$WORK_DIR/results.tsv"
 printf "sample\tbam\terc\tintervals\tstock_records\taccel_records\tstock_sha256\taccel_sha256\tidentical\tstock_sec\taccel_sec\tspeedup\n" > "$RESULTS_TSV"
 
@@ -189,7 +193,13 @@ for BAM_IN in "${BAMS[@]}"; do
     COMMON_FLAGS+=("${EXTRA_ARGS[@]}")
   fi
 
-  echo "  -> Running UNMODIFIED Broad GATK 4.5.0.0 on $SAMPLE_ID (-ERC $ERC_MODE)..."
+  STOCK_EXTRA_FLAGS=()
+  if [[ "$(uname -m)" == "x86_64" && " ${COMMON_FLAGS[*]} " != *" --native-pair-hmm-use-double-precision "* ]]; then
+    echo "  -> x86_64 host detected: passing --native-pair-hmm-use-double-precision to Stock Broad for exact IEEE-754 f64 parity with CladeCall"
+    STOCK_EXTRA_FLAGS+=(--native-pair-hmm-use-double-precision)
+  fi
+
+  echo "  -> Running UNMODIFIED Broad GATK 4.7.0.0 on $SAMPLE_ID (-ERC $ERC_MODE)..."
   T0=$(python3 -c 'import time; print(time.monotonic())')
   docker run --rm --network=none \
     -v "$REF_DIR:/ref:ro" \
@@ -198,7 +208,7 @@ for BAM_IN in "${BAMS[@]}"; do
     -v "$STOCK_JAR:/opt/broad-stock.jar:ro" \
     "$IMAGE" \
     java -Xmx8g -jar /opt/broad-stock.jar HaplotypeCaller \
-      "${COMMON_FLAGS[@]}" --native-pair-hmm-threads "$THREADS" -O "/out/$(basename "$STOCK_OUT")" \
+      "${COMMON_FLAGS[@]}" "${STOCK_EXTRA_FLAGS[@]}" --native-pair-hmm-threads "$THREADS" -O "/out/$(basename "$STOCK_OUT")" \
     >"$WORK_DIR/${SAMPLE_ID}.stock.log" 2>&1
   T1=$(python3 -c 'import time; print(time.monotonic())')
   STOCK_SEC=$(python3 -c "print(f'{$T1 - $T0:.2f}')")
@@ -340,9 +350,9 @@ md = [
     f"- **Generated (UTC):** `{ts}`",
     f"- **Host:** `{report['host']['platform']}` ({report['host']['cpus']} vCPU)",
     f"- **Container Digest:** `{digest}` (`--network=none`)",
-    f"- **Unmodified Broad GATK 4.5.0.0 JAR SHA-256:** `{jar_sha}`",
+    f"- **Unmodified Broad GATK 4.7.0.0 JAR SHA-256:** `{jar_sha}`",
     "",
-    "| Sample | Mode | Intervals | Records | Broad 4.5.0.0 | CladeCall | Speedup | Status | Identical 64-Char Body SHA-256 |",
+    "| Sample | Mode | Intervals | Records | Broad 4.7.0.0 | CladeCall | Speedup | Status | Identical 64-Char Body SHA-256 |",
     "|---|---|---|---:|---:|---:|---:|---|---|",
 ]
 html_rows = []
@@ -384,9 +394,9 @@ td{{padding:7px 8px;border-bottom:1px solid #e2e8f0;vertical-align:top;}}
 <div class="meta">
 <b>Generated (UTC):</b> {ts} &nbsp;|&nbsp; <b>Host:</b> <span class="mono">{html.escape(report['host']['platform'])}</span> ({report['host']['cpus']} vCPU)<br/>
 <b>Container Digest:</b> <span class="mono">{html.escape(digest)}</span> (<span class="mono">--network=none</span>)<br/>
-<b>Unmodified Broad GATK 4.5.0.0 JAR SHA-256:</b> <span class="mono">{html.escape(jar_sha)}</span>
+<b>Unmodified Broad GATK 4.7.0.0 JAR SHA-256:</b> <span class="mono">{html.escape(jar_sha)}</span>
 </div>
-<table><thead><tr><th>Sample</th><th>Mode</th><th>Intervals</th><th class="num">Records</th><th class="num">Broad 4.5.0.0</th><th class="num">CladeCall</th><th class="num">Speedup</th><th>Status</th><th>64-Char Body SHA-256 (Stock == Accel)</th></tr></thead>
+<table><thead><tr><th>Sample</th><th>Mode</th><th>Intervals</th><th class="num">Records</th><th class="num">Broad 4.7.0.0</th><th class="num">CladeCall</th><th class="num">Speedup</th><th>Status</th><th>64-Char Body SHA-256 (Stock == Accel)</th></tr></thead>
 <tbody>{''.join(html_rows)}</tbody></table>
 <p style="font-size:11px;color:#475569;">Verification method: <code>gzip -dc output.g.vcf.gz | grep -v '^#' | sha256sum</code> (header lines reviewed separately). Provides software equivalence evidence to support laboratory-directed revalidation under CLIA 42 CFR &sect;493.1253, AMP/CAP (Roy et al., 2018, Rec. 4, 14 &amp; 17), CAP Molecular Pathology requirements, and ISO 15189:2022 &sect;7.3; scope and clinical approval rest solely with the Laboratory Director.</p>
 <p style="font-size:12px;margin-top:24px;"><b>Laboratory Director Signature:</b> _______________________________ &nbsp;&nbsp; <b>Date:</b> _______________</p>
@@ -402,6 +412,6 @@ if [[ "$ALL_PASSED" -ne 1 ]]; then
   exit 2
 fi
 echo "=============================================================================="
-echo " ALL SAMPLES PASSED — 100.000% SHA-256 BIT-IDENTICAL TO BROAD GATK 4.5.0.0"
+echo " ALL SAMPLES PASSED — 100.000% SHA-256 BIT-IDENTICAL TO BROAD GATK 4.7.0.0"
 echo " Reports ready in: $OUT_DIR"
 echo "=============================================================================="

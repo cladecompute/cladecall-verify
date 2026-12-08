@@ -1,0 +1,93 @@
+=== [Node B v1.1.0 Part 2] x86_64 Intel Xeon AVX-512 Equal-Thread + Full chr20 + Full 2.92 Gb Cross-Arch Parity ===
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+	libgomp.so.1 (libc6,x86-64) => /lib/x86_64-linux-gnu/libgomp.so.1
+
+WARNING! Your credentials are stored unencrypted in '/root/.docker/config.json'.
+Configure a credential helper to remove this warning. See
+https://docs.docker.com/go/credential-store/
+
+Login Succeeded
+v1.1.0: Pulling from cladecall
+27ffb4f9cc07: Pulling fs layer
+ba6171ec0ae4: Pulling fs layer
+b075b6470972: Pulling fs layer
+245c91b0e5fd: Pulling fs layer
+94bf99fd9259: Pulling fs layer
+bd11aa3c52b2: Pulling fs layer
+42402b5c6a07: Pulling fs layer
+83e9b1ecd5d4: Pulling fs layer
+64b9ace4e878: Pulling fs layer
+3132eb21d988: Pulling fs layer
+c86a1bfe21a9: Pulling fs layer
+2a7fa870f9f9: Pulling fs layer
+2da86c86a533: Pulling fs layer
+eab17fc2823c: Pulling fs layer
+153a09ab615a: Pulling fs layer
+f31df999d976: Pulling fs layer
+42402b5c6a07: Download complete
+c86a1bfe21a9: Download complete
+2a7fa870f9f9: Download complete
+f31df999d976: Download complete
+b075b6470972: Download complete
+2da86c86a533: Download complete
+36a653589a1b: Download complete
+ba6171ec0ae4: Download complete
+153a09ab615a: Download complete
+27ffb4f9cc07: Download complete
+94bf99fd9259: Download complete
+3132eb21d988: Download complete
+83e9b1ecd5d4: Download complete
+245c91b0e5fd: Download complete
+bd11aa3c52b2: Download complete
+64b9ace4e878: Download complete
+245c91b0e5fd: Pull complete
+bd11aa3c52b2: Pull complete
+2a7fa870f9f9: Pull complete
+64b9ace4e878: Pull complete
+153a09ab615a: Pull complete
+3132eb21d988: Pull complete
+c86a1bfe21a9: Pull complete
+ba6171ec0ae4: Pull complete
+b075b6470972: Pull complete
+94bf99fd9259: Pull complete
+eab17fc2823c: Download complete
+eab17fc2823c: Pull complete
+f31df999d976: Pull complete
+42402b5c6a07: Pull complete
+2da86c86a533: Pull complete
+83e9b1ecd5d4: Pull complete
+27ffb4f9cc07: Pull complete
+Digest: sha256:e654a72e5edf4699f0c56f7d0c03a7240efca75f62ea64a3d81e3463be13cee7
+Status: Downloaded newer image for <AWS_ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/cladecall:v1.1.0
+<AWS_ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/cladecall:v1.1.0
+Pulled CladeCall v1.1.0 x86_64 image: <AWS_ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/cladecall@sha256:e654a72e5edf4699f0c56f7d0c03a7240efca75f62ea64a3d81e3463be13cee7
+=== [Step 1] Equal-Thread (4t vs 4t) chr20:10M-20M with CONFIRMED Intel GKL AVX-512 ===
+>>> TIMING [broad47_gkl_f64_4t_chr20_10m]: 131.91s
+CONFIRMED: Stock Broad 4.7.0.0 loaded Intel GKL AVX-512 natively (f64)!
+>>> TIMING [broad47_gkl_f32_4t_chr20_10m]: 129.92s
+CONFIRMED: Stock Broad 4.7.0.0 loaded Intel GKL AVX-512 natively (f32)!
+>>> TIMING [cladecall_v110_default_fgkl_f64_4t_chr20_10m]: 17.66s
+>>> TIMING [cladecall_v110_legacy_intel_f32_4t_chr20_10m]: 17.67s
+[COMPARE broad47_gkl_f64_4t vs cladecall_v110_fgkl_f64_4t] body_identical=True (records=1,701,444/1,701,444, diffs=0) structural_header_identical=True sha=193c01f9fafb30185014edf0403498e017cb1b704ffdc4a76fa6f9f6789d99a6
+[COMPARE broad47_gkl_f32_4t vs cladecall_v110_legacy_intel_f32_4t] body_identical=False (records=1,701,444/1,701,444, diffs=6) structural_header_identical=True sha=7a3928d331f174dd42bf6d5d253ed15b552c25dc21b9438d4894a496549035fb
+=== [Step 2] Full chr20 (64.44 Mb, 64 cores): Stock Broad 4.7.0.0 GKL AVX-512 vs CladeCall v1.1.0 ===
+Generated 16 shards (from 16 base shards, 63,948,766 bp) in /work/chr20_shards
+[Broad 4.5.0.0 Scatter] Starting 16 shards (-ERC GVCF) with 16 workers (-Xmx4g)...
+  [Broad -ERC GVCF] 16/16 shards done (467.0s elapsed)
+[Broad -ERC GVCF] DONE total=470.66s (7.84m) [scatter=467.00s gather+tbi=3.66s] records=11,321,103 sha256=595556a78c821380850d69fcb750217a12d0f14e898b1a8dee0c8e8064255a82
+>>> TIMING [cladecall_v110_full_chr20_64t]: 172.78s
+[COMPARE broad47_gkl_f64_chr20 vs cladecall_v110_x86_chr20] body_identical=False (records=11,321,103/11,321,103, diffs=25) structural_header_identical=True sha=595556a78c821380850d69fcb750217a12d0f14e898b1a8dee0c8e8064255a82
+=== [Step 3] Full 2.92 Gb 30x GRCh38 CladeCall v1.1.0 on x86_64 (E3 straggler fix + cross-arch parity) ===
+>>> TIMING [cladecall_v110_x86_full_30x_gvcf]: 638.10s
+[COMPARE cladecall_v1.1.0_arm64_graviton4_gvcf vs cladecall_v1.1.0_x86_64_sapphire_rapids_gvcf] body_identical=False (records=489,975,011/489,975,006, diffs=438839154) structural_header_identical=True sha=7e79632133c658aba7f81a75c7b961472a717c130bc4a34680de337ddc986175
+=== [Node B v1.1.0 Part 2] ALL STEPS COMPLETE ===
+[2026-12-08T07:19:35Z] Node B Part 2 exiting with rc=0; syncing final logs to s3://cladecall-bench-<AWS_ACCOUNT_ID>/results/v110-node-b-x86-gkl and terminating...

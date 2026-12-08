@@ -1,0 +1,3 @@
+The Genome Analysis Toolkit (GATK) v4.7.0.0 (CladeCall accelerated engine)
+HTSJDK Version: 4.3.0
+Picard Version: 3.4.0

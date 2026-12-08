@@ -9,15 +9,15 @@
 
 # Hospital / Academic HPC Air-Gapped Slurm + Apptainer (.sif) Template
 # Convert OCI image once on a staging node:
-#   apptainer pull cladecall_v1.0.0.sif docker://ghcr.io/cladecompute/cladecall:v1.0.0
+#   apptainer pull cladecall_v1.1.1.sif docker://ghcr.io/cladecompute/cladecall:v1.1.1
 
 set -euo pipefail
 
-SIF="${SIF:-/shared/containers/cladecall_v1.0.0.sif}"
+SIF="${SIF:-/shared/containers/cladecall_v1.1.1.sif}"
 LICENSE_FILE="${LICENSE_FILE:-/etc/gatk-accel/site.lic}"
 DATA_DIR="${DATA_DIR:-/scratch/clinical_wgs}"
-REF="${REF:-/data/Homo_sapiens_assembly38.fasta}"
-INTERVALS="${INTERVALS:-/data/wgs_calling_regions.hg38.interval_list}"
+REF="${REF:-/data/GCA_000001405.15_GRCh38_no_alt_analysis_set.fasta}"
+INTERVALS="${INTERVALS:-/data/wgs_calling_regions.no_alt.interval_list}"
 SAMPLE="${SAMPLE:-HG002}"
 R1="${R1:-/data/${SAMPLE}_R1.fastq.gz}"
 R2="${R2:-/data/${SAMPLE}_R2.fastq.gz}"
@@ -28,7 +28,7 @@ apptainer exec --containall --net --network none \
   -B "${LICENSE_FILE}:/etc/gatk-accel/license.key:ro" \
   "${SIF}" gatk-accel --self-test
 
-# 2. Run turnkey FASTQ -> BWA-MEM-exact BAM -> GATK-4.5.0.0-exact GVCF + .tbi
+# 2. Run turnkey FASTQ -> BWA-MEM-exact BAM -> GATK-4.7.0.0-compatible GVCF + .tbi
 apptainer exec --containall --net --network none \
   -B "${DATA_DIR}:/data" \
   -B "${LICENSE_FILE}:/etc/gatk-accel/license.key:ro" \

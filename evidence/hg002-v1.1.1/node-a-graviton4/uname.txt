@@ -1,0 +1,1 @@
+Linux ip-172-31-9-131 7.0.0-1021-aws #22~24.04.1-Ubuntu SMP PREEMPT Wed Dec  2 14:44:05 UTC 2026 aarch64 aarch64 aarch64 GNU/Linux

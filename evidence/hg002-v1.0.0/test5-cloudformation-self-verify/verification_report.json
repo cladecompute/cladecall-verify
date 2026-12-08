@@ -8,7 +8,7 @@
     "cpus": 64
   },
   "provenance": {
-    "container_image": "668100850015.dkr.ecr.us-east-1.amazonaws.com/cladecall:v1.0.0",
+    "container_image": "<AWS_ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/cladecall:v1.0.0",
     "broad_gatk_4_5_0_0_jar_sha256": "7c5505c9ada6a49075635031ff488cf277b1266de57eeffb95a5a30ce0cd39b9",
     "network_isolation": "--network=none"
   },

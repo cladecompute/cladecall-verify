@@ -1,0 +1,18 @@
+{
+  "node": "v110-node-a-graviton4",
+  "generated_utc": "2026-12-08T11:52:27Z",
+  "ec2": {
+    "instance_type": "c8gd.16xlarge",
+    "az": "us-east-1a",
+    "instance_id": "i-025bf8b9ae22e6d73",
+    "lifecycle": "on-demand"
+  },
+  "cladecall_image_digest": "<AWS_ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/cladecall@sha256:e654a72e5edf4699f0c56f7d0c03a7240efca75f62ea64a3d81e3463be13cee7",
+  "broad_gatk_4_7_0_0_jar_sha256": "882e180707e0e6887885853fc486fa54098620fe9a80bdcdaaa655c7e3861365",
+  "timings_sec": {
+    "bwa_mem3_noalt_index": 85.84,
+    "turnkey_noalt_gvcf": 1384.55,
+    "standalone_noalt_none": 361.69,
+    "standalone_noalt_gvcf": 511.9
+  }
+}

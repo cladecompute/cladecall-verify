@@ -1,7 +1,7 @@
 version 1.0
 
-# Drop-in Broad Terra / Cromwell / MiniWDL task for bit-exact accelerated GATK 4.5.0.0 HaplotypeCaller.
-# Replaces 50-64 scattered WDL JVMs (~200 GB RAM) with ONE 256-shard JVM (~7.1 min, $0.10 Spot on Graviton4).
+# Drop-in Broad Terra / Cromwell / MiniWDL task for accelerated Broad GATK 4.7.0.0 HaplotypeCaller.
+# Replaces 50-64 scattered WDL JVMs (~200 GB RAM) with ONE multi-shard JVM (~8.53 min, $0.45 OD / ~$0.12 Spot on Graviton4).
 
 task HaplotypeCallerAccel {
   input {
@@ -18,7 +18,7 @@ task HaplotypeCallerAccel {
     Int cpu = 64
     Int memory_gb = 64
     Int disk_gb = 200
-    String docker_image = "ghcr.io/cladecompute/cladecall:v1.0.0"
+    String docker_image = "ghcr.io/cladecompute/cladecall:v1.1.1"
   }
 
   command <<<

@@ -6,8 +6,8 @@ bioinformatics and runtime components (zero GPLv3 bioinformatics dependencies).
 Each component remains governed by its respective license below.
 
 -------------------------------------------------------------------------------
-1. Broad Institute GATK 4.5.0.0 (Apache License 2.0)
-   Source: https://github.com/broadinstitute/gatk (commit 8317d8b)
+1. Broad Institute GATK 4.7.0.0 (Apache License 2.0)
+   Source: https://github.com/broadinstitute/gatk (commit 0cde69e)
 -------------------------------------------------------------------------------
 Copyright 2021-2024 Broad Institute, Inc.
 

@@ -75,9 +75,9 @@ bf8a1ba4e00a: Pull complete
 e02741c03328: Pull complete
 190bfb977ae8: Pull complete
 Digest: sha256:5279c8693517bc2e6e762b01eb031540d81d303fa7fac0143a09762275875441
-Status: Downloaded newer image for 668100850015.dkr.ecr.us-east-1.amazonaws.com/cladecall:v1.0.0
-668100850015.dkr.ecr.us-east-1.amazonaws.com/cladecall:v1.0.0
-Pulled CladeCall image: 668100850015.dkr.ecr.us-east-1.amazonaws.com/cladecall@sha256:5279c8693517bc2e6e762b01eb031540d81d303fa7fac0143a09762275875441
+Status: Downloaded newer image for <AWS_ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/cladecall:v1.0.0
+<AWS_ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/cladecall:v1.0.0
+Pulled CladeCall image: <AWS_ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/cladecall@sha256:5279c8693517bc2e6e762b01eb031540d81d303fa7fac0143a09762275875441
 === gatk-accel-pro Enterprise Self-Test & Air-Gap Diagnostic ===
 Host Arch      : aarch64 (64 vCPUs)
 Host RAM       : 123.5 GB
@@ -44874,7 +44874,7 @@ Runtime.totalMemory()=13716946944
 [gatk-accel germline-wgs] Stage 3 (Bit-Exact HaplotypeCaller -ERC GVCF, 256 shards) finished in 480s
 [gatk-accel germline-wgs] COMPLETE: FASTQ -> /mnt/nvme/out/cladecall_arm64_gvcf.g.vcf.gz in 1290s total
 CladeCall Turnkey (-ERC GVCF) wall time: 1297.83s (21.63 min)
-=== Uploading shared 30x BAM to s3://cladecall-bench-668100850015/shared/ for Node B & Node C ===
+=== Uploading shared 30x BAM to s3://cladecall-bench-<AWS_ACCOUNT_ID>/shared/ for Node B & Node C ===
 Shared 30x BAM uploaded (sha256=76de8ed46e2cffb3aeba3543f6cc79fb8b43d0aa80394c8eb672d61c352296e9)
 === [Step 3] CladeCall HaplotypeCaller (-ERC NONE, 64 threads, --parallel-shards 256) ===
 [gatk-accel-marketplace] offline license (file:/etc/gatk-accel/eval.lic [ENT-20261207-7d60 (Clade Systems LLC Internal Verification)]) takes priority; AWS Marketplace metering skipped

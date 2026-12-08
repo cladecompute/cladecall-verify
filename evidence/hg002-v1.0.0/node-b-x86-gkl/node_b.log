@@ -85,8 +85,8 @@ f1150c80abf4: Pull complete
 07e076da19cf: Pull complete
 e135e1c1ed81: Pull complete
 Digest: sha256:5279c8693517bc2e6e762b01eb031540d81d303fa7fac0143a09762275875441
-Status: Downloaded newer image for 668100850015.dkr.ecr.us-east-1.amazonaws.com/cladecall:v1.0.0
-668100850015.dkr.ecr.us-east-1.amazonaws.com/cladecall:v1.0.0
+Status: Downloaded newer image for <AWS_ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/cladecall:v1.0.0
+<AWS_ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/cladecall:v1.0.0
 8a19c6f0d701: Pull complete
 d0d19eb35bad: Pull complete
 717bae19ec57: Pull complete
@@ -97,7 +97,7 @@ e0a3268c4c17: Pull complete
 Digest: sha256:03acabe84bbfba35f5a7234129d524c563f5657e1f21150a2ea2797f8e6d05f2
 Status: Downloaded newer image for genonet/hap-py@sha256:03acabe84bbfba35f5a7234129d524c563f5657e1f21150a2ea2797f8e6d05f2
 docker.io/genonet/hap-py@sha256:03acabe84bbfba35f5a7234129d524c563f5657e1f21150a2ea2797f8e6d05f2
-Pulled CladeCall x86_64 image: 668100850015.dkr.ecr.us-east-1.amazonaws.com/cladecall@sha256:5279c8693517bc2e6e762b01eb031540d81d303fa7fac0143a09762275875441
+Pulled CladeCall x86_64 image: <AWS_ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/cladecall@sha256:5279c8693517bc2e6e762b01eb031540d81d303fa7fac0143a09762275875441
 Pulled official Illumina hap.py v0.3.15: genonet/hap-py@sha256:03acabe84bbfba35f5a7234129d524c563f5657e1f21150a2ea2797f8e6d05f2
 === gatk-accel-pro Enterprise Self-Test & Air-Gap Diagnostic ===
 Host Arch      : x86_64 (64 vCPUs)
@@ -166,7 +166,7 @@ Total residues     : 3217346917
 Minimum length     : 970
 Mean length        : 955836
 Maximum length     : 248956422
-=== Waiting for shared 30x BAM from Node A (s3://cladecall-bench-668100850015/shared/hg002.30x.bam.ready) ===
+=== Waiting for shared 30x BAM from Node A (s3://cladecall-bench-<AWS_ACCOUNT_ID>/shared/hg002.30x.bam.ready) ===
 Shared 30x BAM ready after 0s wait; downloading...
 BAM SHA-256 check: local=76de8ed46e2cffb3aeba3543f6cc79fb8b43d0aa80394c8eb672d61c352296e9 expected=76de8ed46e2cffb3aeba3543f6cc79fb8b43d0aa80394c8eb672d61c352296e9
 685003757 + 0 in total (QC-passed reads + QC-failed reads)
@@ -51826,4 +51826,4 @@ Runtime.totalMemory()=15812001792
 Runtime.totalMemory()=16759914496
 00:03:58.005 INFO  ProgressMeter -       chr1:143216633             72.4                  1340             18.5
 time="2026-12-08T00:14:59Z" level=error msg="Error waiting for container: Canceled: grpc: the client connection is closing: context canceled"
-[2026-12-08T00:14:59Z] Node B exiting with rc=125; syncing final logs to s3://cladecall-bench-668100850015/results/node-b-x86-gkl and terminating...
+[2026-12-08T00:14:59Z] Node B exiting with rc=125; syncing final logs to s3://cladecall-bench-<AWS_ACCOUNT_ID>/results/node-b-x86-gkl and terminating...

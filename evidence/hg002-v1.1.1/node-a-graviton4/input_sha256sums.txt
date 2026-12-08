@@ -1,0 +1,8 @@
+9cce8b926416dd96b152deea85188495b75f7ac8d634cc723a017067be8702b7  /mnt/nvme/ref/GRCh38_no_alt.fasta
+0b6452198da14ed056735fa2f8c7b5192611ef48a588840b5379de60bdd62370  /mnt/nvme/ref/wgs_calling_regions.no_alt.interval_list
+e6ea1b8d986f876b93c1b10bfb9db4e4f438a1958d3b9806bef8e7dc5831d6e2  /mnt/nvme/fastq/HG002_R1.fastq.gz
+00cefb7e778dcbd44b39ffacb21bcb16ec75e3e35464496031fea9280c26a255  /mnt/nvme/fastq/HG002_R2.fastq.gz
+adb4d4a50048aa13353a06b84fcfcbca09a5d17525efaa4cea44f8822e81175c  /mnt/nvme/truth/hg002_v4.2.1.vcf.gz
+fba9a57c36ec88e5d14ea3e259c8866c7935f4998d3ec0fa2d6c3962da5b5575  /mnt/nvme/truth/hg002_v4.2.1.bed
+80f18efa283d953cfc615d30dd01b1ff80debcc46f52042b942da783acd48da2  /mnt/nvme/truth/hg002_cmrg_v1.00.vcf.gz
+dc77803bb474802fd3213d2f3649076dc14675d3b3c0ae3284036be09d2813f7  /mnt/nvme/truth/hg002_cmrg_v1.00.bed

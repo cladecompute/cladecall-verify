@@ -1,0 +1,6 @@
+>>> TIMING [broad47_gkl_f64_4t_chr20_10m]: 131.91s
+>>> TIMING [broad47_gkl_f32_4t_chr20_10m]: 129.92s
+>>> TIMING [cladecall_v110_default_fgkl_f64_4t_chr20_10m]: 17.66s
+>>> TIMING [cladecall_v110_legacy_intel_f32_4t_chr20_10m]: 17.67s
+>>> TIMING [cladecall_v110_full_chr20_64t]: 172.78s
+>>> TIMING [cladecall_v110_x86_full_30x_gvcf]: 638.10s

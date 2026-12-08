@@ -1,0 +1,14 @@
+Using CladeCall v1.1.1 digest: <AWS_ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/cladecall@sha256:08fe8ab7adcd34d0691a1b5012157a61cdeda5c54b7adf2e210e2600fc82ee60
+=== [v1.1.1] Full 2.92 Gb 30x GRCh38 -ERC GVCF (401 shards, cpuset 16-63) ===
+CladeCall v1.1.1 (-ERC GVCF, 48t pinned) wall time: 540.51s
+=== [v1.1.1] Full 2.92 Gb 30x GRCh38 -ERC NONE (401 shards, cpuset 16-63) ===
+CladeCall v1.1.1 (-ERC NONE, 48t pinned) wall time: 405.11s
+=== [v1.1.1] Comparing FULL 489,975,011-record GVCF vs Stock Broad 4.7.0.0 ===
+[COMPARE broad_4.7.0.0_arm64_gvcf vs cladecall_v1.1.1_arm64_gvcf] body_identical=False (records=489,975,011/489,975,011, diffs=32) structural_header_identical=True sha=ef341850ca5a2399ff31affa2f59d4d2875831fd66970469f0ba51990066327f
+=== [v1.1.1] Version-equivalence chr20:10M-20M vs Broad 4.6.0.0 / 4.6.2.0 / 4.7.0.0 ===
+[COMPARE broad_460_chr20_10m vs cladecall_v1.1.1_chr20_10m] body_identical=True (records=1,701,444/1,701,444, diffs=0) structural_header_identical=True sha=193c01f9fafb30185014edf0403498e017cb1b704ffdc4a76fa6f9f6789d99a6
+[COMPARE broad_462_chr20_10m vs cladecall_v1.1.1_chr20_10m] body_identical=True (records=1,701,444/1,701,444, diffs=0) structural_header_identical=True sha=193c01f9fafb30185014edf0403498e017cb1b704ffdc4a76fa6f9f6789d99a6
+[COMPARE broad_470_chr20_10m vs cladecall_v1.1.1_chr20_10m] body_identical=True (records=1,701,444/1,701,444, diffs=0) structural_header_identical=True sha=193c01f9fafb30185014edf0403498e017cb1b704ffdc4a76fa6f9f6789d99a6
+=== [v1.1.1] Waiting for broad_arm64_none.vcf.gz to finish for -ERC NONE parity ===
+[COMPARE broad_4.7.0.0_arm64_none vs cladecall_v1.1.1_arm64_none] body_identical=False (records=4,947,547/4,947,502, diffs=4930218) structural_header_identical=True sha=5a8083bd4252bf89c598c88f4ad7168e1f37bc63059383a7d36032d234100670
+=== [v1.1.1] ALL FULL-GENOME PARITY CHECKS COMPLETE! ===

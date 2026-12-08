@@ -1,0 +1,47 @@
+02:30:35.827 INFO  IntelSmithWaterman - Using CPU-supported AVX-512 instructions
+02:30:35.827 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+02:30:35.843 INFO  IntelPairHmm - Using CPU-supported AVX-512 instructions
+02:30:35.843 INFO  IntelPairHmm - Flush-to-zero (FTZ) is enabled when running PairHMM
+02:30:35.843 INFO  IntelPairHmm - Available threads: 64
+02:30:35.843 INFO  IntelPairHmm - Requested threads: 4
+02:30:35.843 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+02:32:42.292 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.141822576
+02:32:43.953 INFO  IntelSmithWaterman - Using CPU-supported AVX-512 instructions
+02:32:43.953 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+02:32:43.970 INFO  IntelPairHmm - Using CPU-supported AVX-512 instructions
+02:32:43.970 INFO  IntelPairHmm - Flush-to-zero (FTZ) is enabled when running PairHMM
+02:32:43.970 INFO  IntelPairHmm - Available threads: 64
+02:32:43.970 INFO  IntelPairHmm - Requested threads: 4
+02:32:43.970 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+02:34:50.800 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.14156607000000002
+02:34:52.083 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+02:34:52.168 INFO  IntelPairHmm - Using CPU-supported AVX-512 instructions
+02:34:52.168 INFO  IntelPairHmm - Flush-to-zero (FTZ) is enabled when running PairHMM
+02:34:52.169 INFO  IntelPairHmm - Available threads: 64
+02:34:52.169 INFO  IntelPairHmm - Requested threads: 1
+02:34:52.169 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+02:34:52.272 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+02:34:52.272 INFO  IntelPairHmm - Using CPU-supported AVX-512 instructions
+02:35:59.787 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+02:35:59.858 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+02:35:59.959 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+02:35:59.959 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+02:36:00.010 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+02:36:00.010 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+02:36:00.045 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+02:36:00.046 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+02:36:17.830 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+02:36:17.898 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+02:36:18.007 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+02:36:18.007 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+02:36:18.055 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+02:36:18.055 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+02:36:18.091 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+02:36:18.091 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+02:36:35.454 INFO  IntelSmithWaterman - Using CPU-supported AVX-512 instructions
+02:36:35.454 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+02:36:35.470 INFO  IntelPairHmm - Using CPU-supported AVX-512 instructions
+02:36:35.470 INFO  IntelPairHmm - Flush-to-zero (FTZ) is enabled when running PairHMM
+02:36:35.470 INFO  IntelPairHmm - Available threads: 64
+02:36:35.470 INFO  IntelPairHmm - Requested threads: 4
+02:36:35.470 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation

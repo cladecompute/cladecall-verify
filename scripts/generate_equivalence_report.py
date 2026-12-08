@@ -2,7 +2,7 @@
 """
 CladeCall — Automated CAP/AMP & ISO 15189 Bit-Exact Equivalence Verification Runner
 
-Executes unmodified Broad Institute GATK 4.5.0.0 vs CladeCall across one or more
+Executes unmodified Broad Institute GATK 4.7.0.0 vs CladeCall across one or more
 clinical validation BAM/CRAM samples with identical CLI flags, computes uncompressed
 VCF/GVCF record-body SHA-256 digests (excluding only timestamp/command-line header lines),
 asserts 0 diffs across every allele, genotype, QUAL, GQ, PL, AD, DP, and annotation, and
@@ -56,7 +56,7 @@ def main() -> None:
     ap.add_argument("--bam", action="append", required=True, help="Validation BAM/CRAM path (repeatable)")
     ap.add_argument("--intervals", default=None, help="Optional -L interval or interval_list")
     ap.add_argument("--erc", default="GVCF", choices=["GVCF", "NONE", "BP_RESOLUTION"])
-    ap.add_argument("--stock-cmd", default="gatk", help="Broad GATK 4.5.0.0 launcher command")
+    ap.add_argument("--stock-cmd", default="gatk", help="Broad GATK 4.7.0.0 launcher command")
     ap.add_argument("--accel-cmd", default="gatk-accel", help="CladeCall launcher command")
     ap.add_argument("--out-dir", required=True, help="Directory for outputs and verification report")
     ap.add_argument("--extra-arg", action="append", default=[], help="Extra GATK CLI flags passed identically to both")
@@ -144,13 +144,13 @@ def main() -> None:
         "",
         "This report documents risk-based software equivalence verification under CAP Molecular Pathology",
         "change-control requirements, AMP/CAP NGS Bioinformatics Validation Guidelines",
-        "(Roy et al., *J Mol Diagn* 2018), and ISO 15189. Both unmodified Broad Institute GATK `4.5.0.0`",
+        "(Roy et al., *J Mol Diagn* 2018), and ISO 15189. Both unmodified Broad Institute GATK `4.7.0.0`",
         "and `CladeCall` were executed with identical clinical flags on previously validated BAMs.",
         "Uncompressed VCF/GVCF record bodies (`grep -v '^#' | sha256sum`) were compared byte-for-byte.",
         "",
         "## Per-Sample SHA-256 Equivalence Matrix",
         "",
-        "| Sample | Mode | Records | Exact Diffs | Stock Broad `4.5.0.0` | `CladeCall` | Speedup | Verified Body SHA-256 | Status |",
+        "| Sample | Mode | Records | Exact Diffs | Stock Broad `4.7.0.0` | `CladeCall` | Speedup | Verified Body SHA-256 | Status |",
         "|---|---|---:|---:|---:|---:|---:|---|---|",
     ]
     for r in results:

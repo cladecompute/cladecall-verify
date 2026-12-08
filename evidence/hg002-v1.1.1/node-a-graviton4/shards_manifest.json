@@ -1,0 +1,4020 @@
+{
+  "requested_shards": 256,
+  "base_shards": 256,
+  "final_shards": 401,
+  "total_bases": 2923745463,
+  "exec_order": [
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    173,
+    174,
+    175,
+    176,
+    177,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309,
+    310,
+    311,
+    338,
+    339,
+    340,
+    341,
+    342,
+    343,
+    344,
+    345,
+    346,
+    347,
+    348,
+    349,
+    350,
+    300,
+    301,
+    302,
+    303,
+    351,
+    352,
+    377,
+    378,
+    379,
+    380,
+    381,
+    382,
+    383,
+    384,
+    385,
+    386,
+    387,
+    389,
+    390,
+    391,
+    392,
+    393,
+    394,
+    395,
+    396,
+    397,
+    398,
+    399,
+    400,
+    388,
+    376,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    53,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
+    280,
+    281,
+    282,
+    283,
+    284,
+    285,
+    286,
+    287,
+    288,
+    289,
+    290,
+    291,
+    292,
+    293,
+    294,
+    295,
+    296,
+    297,
+    298,
+    313,
+    314,
+    315,
+    316,
+    317,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323,
+    324,
+    325,
+    326,
+    327,
+    328,
+    329,
+    330,
+    331,
+    332,
+    333,
+    334,
+    335,
+    336,
+    354,
+    355,
+    356,
+    357,
+    358,
+    359,
+    360,
+    361,
+    362,
+    363,
+    364,
+    365,
+    366,
+    367,
+    368,
+    369,
+    370,
+    371,
+    372,
+    373,
+    374,
+    52,
+    353,
+    375,
+    172,
+    36,
+    299,
+    312,
+    10,
+    65,
+    337,
+    230,
+    241,
+    220
+  ],
+  "shards": [
+    {
+      "index": 0,
+      "file": "/mnt/nvme/work/shards/shard_0000.list",
+      "intervals": 5,
+      "bases": 11420881,
+      "first": "chr1:10001-207666",
+      "last": "chr1:2746291-11624390",
+      "weight": 11420881
+    },
+    {
+      "index": 1,
+      "file": "/mnt/nvme/work/shards/shard_0001.list",
+      "intervals": 3,
+      "bases": 11420881,
+      "first": "chr1:11624391-12954384",
+      "last": "chr1:16849164-23145271",
+      "weight": 11420881
+    },
+    {
+      "index": 2,
+      "file": "/mnt/nvme/work/shards/shard_0002.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr1:23145272-29552233",
+      "last": "chr1:29553836-34567754",
+      "weight": 11420881
+    },
+    {
+      "index": 3,
+      "file": "/mnt/nvme/work/shards/shard_0003.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr1:34567755-45988635",
+      "last": "chr1:34567755-45988635",
+      "weight": 11420881
+    },
+    {
+      "index": 4,
+      "file": "/mnt/nvme/work/shards/shard_0004.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr1:45988636-57409516",
+      "last": "chr1:45988636-57409516",
+      "weight": 11420881
+    },
+    {
+      "index": 5,
+      "file": "/mnt/nvme/work/shards/shard_0005.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr1:57409517-68830397",
+      "last": "chr1:57409517-68830397",
+      "weight": 11420881
+    },
+    {
+      "index": 6,
+      "file": "/mnt/nvme/work/shards/shard_0006.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr1:68830398-80251278",
+      "last": "chr1:68830398-80251278",
+      "weight": 11420881
+    },
+    {
+      "index": 7,
+      "file": "/mnt/nvme/work/shards/shard_0007.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr1:80251279-91672159",
+      "last": "chr1:80251279-91672159",
+      "weight": 11420881
+    },
+    {
+      "index": 8,
+      "file": "/mnt/nvme/work/shards/shard_0008.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr1:91672160-103093040",
+      "last": "chr1:91672160-103093040",
+      "weight": 11420881
+    },
+    {
+      "index": 9,
+      "file": "/mnt/nvme/work/shards/shard_0009.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr1:103093041-114513921",
+      "last": "chr1:103093041-114513921",
+      "weight": 11420881
+    },
+    {
+      "index": 10,
+      "file": "/mnt/nvme/work/shards/shard_0010.list",
+      "intervals": 1,
+      "bases": 6986078,
+      "first": "chr1:114513922-121499999",
+      "last": "chr1:114513922-121499999",
+      "weight": 6986078
+    },
+    {
+      "index": 11,
+      "file": "/mnt/nvme/work/shards/shard_0011.list",
+      "intervals": 1,
+      "bases": 246378,
+      "first": "chr1:121500000-121746377",
+      "last": "chr1:121500000-121746377",
+      "weight": 2000246378
+    },
+    {
+      "index": 12,
+      "file": "/mnt/nvme/work/shards/shard_0012.list",
+      "intervals": 2,
+      "bases": 246378,
+      "first": "chr1:121746378-121976459",
+      "last": "chr1:122026460-122042755",
+      "weight": 2000246378
+    },
+    {
+      "index": 13,
+      "file": "/mnt/nvme/work/shards/shard_0013.list",
+      "intervals": 1,
+      "bases": 246378,
+      "first": "chr1:122042756-122289133",
+      "last": "chr1:122042756-122289133",
+      "weight": 2000246378
+    },
+    {
+      "index": 14,
+      "file": "/mnt/nvme/work/shards/shard_0014.list",
+      "intervals": 1,
+      "bases": 246378,
+      "first": "chr1:122289134-122535511",
+      "last": "chr1:122289134-122535511",
+      "weight": 2000246378
+    },
+    {
+      "index": 15,
+      "file": "/mnt/nvme/work/shards/shard_0015.list",
+      "intervals": 1,
+      "bases": 246378,
+      "first": "chr1:122535512-122781889",
+      "last": "chr1:122535512-122781889",
+      "weight": 2000246378
+    },
+    {
+      "index": 16,
+      "file": "/mnt/nvme/work/shards/shard_0016.list",
+      "intervals": 1,
+      "bases": 246378,
+      "first": "chr1:122781890-123028267",
+      "last": "chr1:122781890-123028267",
+      "weight": 2000246378
+    },
+    {
+      "index": 17,
+      "file": "/mnt/nvme/work/shards/shard_0017.list",
+      "intervals": 1,
+      "bases": 246378,
+      "first": "chr1:123028268-123274645",
+      "last": "chr1:123028268-123274645",
+      "weight": 2000246378
+    },
+    {
+      "index": 18,
+      "file": "/mnt/nvme/work/shards/shard_0018.list",
+      "intervals": 1,
+      "bases": 246378,
+      "first": "chr1:123274646-123521023",
+      "last": "chr1:123274646-123521023",
+      "weight": 2000246378
+    },
+    {
+      "index": 19,
+      "file": "/mnt/nvme/work/shards/shard_0019.list",
+      "intervals": 1,
+      "bases": 246378,
+      "first": "chr1:123521024-123767401",
+      "last": "chr1:123521024-123767401",
+      "weight": 2000246378
+    },
+    {
+      "index": 20,
+      "file": "/mnt/nvme/work/shards/shard_0020.list",
+      "intervals": 1,
+      "bases": 246378,
+      "first": "chr1:123767402-124013779",
+      "last": "chr1:123767402-124013779",
+      "weight": 2000246378
+    },
+    {
+      "index": 21,
+      "file": "/mnt/nvme/work/shards/shard_0021.list",
+      "intervals": 1,
+      "bases": 246378,
+      "first": "chr1:124013780-124260157",
+      "last": "chr1:124013780-124260157",
+      "weight": 2000246378
+    },
+    {
+      "index": 22,
+      "file": "/mnt/nvme/work/shards/shard_0022.list",
+      "intervals": 1,
+      "bases": 246378,
+      "first": "chr1:124260158-124506535",
+      "last": "chr1:124260158-124506535",
+      "weight": 2000246378
+    },
+    {
+      "index": 23,
+      "file": "/mnt/nvme/work/shards/shard_0023.list",
+      "intervals": 1,
+      "bases": 246378,
+      "first": "chr1:124506536-124752913",
+      "last": "chr1:124506536-124752913",
+      "weight": 2000246378
+    },
+    {
+      "index": 24,
+      "file": "/mnt/nvme/work/shards/shard_0024.list",
+      "intervals": 2,
+      "bases": 246378,
+      "first": "chr1:124752914-124977944",
+      "last": "chr1:124978327-124999673",
+      "weight": 2000246378
+    },
+    {
+      "index": 25,
+      "file": "/mnt/nvme/work/shards/shard_0025.list",
+      "intervals": 4,
+      "bases": 246378,
+      "first": "chr1:124999674-125130246",
+      "last": "chr1:143184588-143249888",
+      "weight": 2000246378
+    },
+    {
+      "index": 26,
+      "file": "/mnt/nvme/work/shards/shard_0026.list",
+      "intervals": 1,
+      "bases": 246378,
+      "first": "chr1:143249889-143496266",
+      "last": "chr1:143249889-143496266",
+      "weight": 2000246378
+    },
+    {
+      "index": 27,
+      "file": "/mnt/nvme/work/shards/shard_0027.list",
+      "intervals": 1,
+      "bases": 246378,
+      "first": "chr1:143496267-143742644",
+      "last": "chr1:143496267-143742644",
+      "weight": 2000246378
+    },
+    {
+      "index": 28,
+      "file": "/mnt/nvme/work/shards/shard_0028.list",
+      "intervals": 1,
+      "bases": 246377,
+      "first": "chr1:143742645-143989021",
+      "last": "chr1:143742645-143989021",
+      "weight": 2000246377
+    },
+    {
+      "index": 29,
+      "file": "/mnt/nvme/work/shards/shard_0029.list",
+      "intervals": 1,
+      "bases": 215855,
+      "first": "chr1:143989022-144204876",
+      "last": "chr1:143989022-144204876",
+      "weight": 2000215855
+    },
+    {
+      "index": 30,
+      "file": "/mnt/nvme/work/shards/shard_0030.list",
+      "intervals": 1,
+      "bases": 215855,
+      "first": "chr1:144204877-144420731",
+      "last": "chr1:144204877-144420731",
+      "weight": 2000215855
+    },
+    {
+      "index": 31,
+      "file": "/mnt/nvme/work/shards/shard_0031.list",
+      "intervals": 1,
+      "bases": 215855,
+      "first": "chr1:144420732-144636586",
+      "last": "chr1:144420732-144636586",
+      "weight": 2000215855
+    },
+    {
+      "index": 32,
+      "file": "/mnt/nvme/work/shards/shard_0032.list",
+      "intervals": 1,
+      "bases": 215855,
+      "first": "chr1:144636587-144852441",
+      "last": "chr1:144636587-144852441",
+      "weight": 2000215855
+    },
+    {
+      "index": 33,
+      "file": "/mnt/nvme/work/shards/shard_0033.list",
+      "intervals": 1,
+      "bases": 215855,
+      "first": "chr1:144852442-145068296",
+      "last": "chr1:144852442-145068296",
+      "weight": 2000215855
+    },
+    {
+      "index": 34,
+      "file": "/mnt/nvme/work/shards/shard_0034.list",
+      "intervals": 1,
+      "bases": 215855,
+      "first": "chr1:145068297-145284151",
+      "last": "chr1:145068297-145284151",
+      "weight": 2000215855
+    },
+    {
+      "index": 35,
+      "file": "/mnt/nvme/work/shards/shard_0035.list",
+      "intervals": 1,
+      "bases": 215849,
+      "first": "chr1:145284152-145500000",
+      "last": "chr1:145284152-145500000",
+      "weight": 2000215849
+    },
+    {
+      "index": 36,
+      "file": "/mnt/nvme/work/shards/shard_0036.list",
+      "intervals": 1,
+      "bases": 9909902,
+      "first": "chr1:145500001-155409902",
+      "last": "chr1:145500001-155409902",
+      "weight": 9909902
+    },
+    {
+      "index": 37,
+      "file": "/mnt/nvme/work/shards/shard_0037.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr1:155409903-166830783",
+      "last": "chr1:155409903-166830783",
+      "weight": 11420881
+    },
+    {
+      "index": 38,
+      "file": "/mnt/nvme/work/shards/shard_0038.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr1:166830784-178251664",
+      "last": "chr1:166830784-178251664",
+      "weight": 11420881
+    },
+    {
+      "index": 39,
+      "file": "/mnt/nvme/work/shards/shard_0039.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr1:178251665-189672545",
+      "last": "chr1:178251665-189672545",
+      "weight": 11420881
+    },
+    {
+      "index": 40,
+      "file": "/mnt/nvme/work/shards/shard_0040.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr1:189672546-201093426",
+      "last": "chr1:189672546-201093426",
+      "weight": 11420881
+    },
+    {
+      "index": 41,
+      "file": "/mnt/nvme/work/shards/shard_0041.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr1:201093427-212514307",
+      "last": "chr1:201093427-212514307",
+      "weight": 11420881
+    },
+    {
+      "index": 42,
+      "file": "/mnt/nvme/work/shards/shard_0042.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr1:212514308-223558935",
+      "last": "chr1:223608936-223985188",
+      "weight": 11420881
+    },
+    {
+      "index": 43,
+      "file": "/mnt/nvme/work/shards/shard_0043.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr1:223985189-228558364",
+      "last": "chr1:228608365-235456069",
+      "weight": 11420881
+    },
+    {
+      "index": 44,
+      "file": "/mnt/nvme/work/shards/shard_0044.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr1:235456070-246876950",
+      "last": "chr1:235456070-246876950",
+      "weight": 11420881
+    },
+    {
+      "index": 45,
+      "file": "/mnt/nvme/work/shards/shard_0045.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr1:246876951-248946422",
+      "last": "chr2:10001-9361409",
+      "weight": 11420881
+    },
+    {
+      "index": 46,
+      "file": "/mnt/nvme/work/shards/shard_0046.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr2:9361410-16145119",
+      "last": "chr2:16146120-20783290",
+      "weight": 11420881
+    },
+    {
+      "index": 47,
+      "file": "/mnt/nvme/work/shards/shard_0047.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr2:20783291-32204171",
+      "last": "chr2:20783291-32204171",
+      "weight": 11420881
+    },
+    {
+      "index": 48,
+      "file": "/mnt/nvme/work/shards/shard_0048.list",
+      "intervals": 3,
+      "bases": 11420881,
+      "first": "chr2:32204172-32867130",
+      "last": "chr2:32917626-43627052",
+      "weight": 11420881
+    },
+    {
+      "index": 49,
+      "file": "/mnt/nvme/work/shards/shard_0049.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr2:43627053-55047933",
+      "last": "chr2:43627053-55047933",
+      "weight": 11420881
+    },
+    {
+      "index": 50,
+      "file": "/mnt/nvme/work/shards/shard_0050.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr2:55047934-66468814",
+      "last": "chr2:55047934-66468814",
+      "weight": 11420881
+    },
+    {
+      "index": 51,
+      "file": "/mnt/nvme/work/shards/shard_0051.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr2:66468815-77889695",
+      "last": "chr2:66468815-77889695",
+      "weight": 11420881
+    },
+    {
+      "index": 52,
+      "file": "/mnt/nvme/work/shards/shard_0052.list",
+      "intervals": 1,
+      "bases": 11110304,
+      "first": "chr2:77889696-88999999",
+      "last": "chr2:77889696-88999999",
+      "weight": 11110304
+    },
+    {
+      "index": 53,
+      "file": "/mnt/nvme/work/shards/shard_0053.list",
+      "intervals": 1,
+      "bases": 310577,
+      "first": "chr2:89000000-89310576",
+      "last": "chr2:89000000-89310576",
+      "weight": 1000310577
+    },
+    {
+      "index": 54,
+      "file": "/mnt/nvme/work/shards/shard_0054.list",
+      "intervals": 3,
+      "bases": 465312,
+      "first": "chr2:89310577-89330679",
+      "last": "chr2:89753993-90043888",
+      "weight": 1000465312
+    },
+    {
+      "index": 55,
+      "file": "/mnt/nvme/work/shards/shard_0055.list",
+      "intervals": 2,
+      "bases": 465312,
+      "first": "chr2:90043889-90402511",
+      "last": "chr2:91402512-91509200",
+      "weight": 1000465312
+    },
+    {
+      "index": 56,
+      "file": "/mnt/nvme/work/shards/shard_0056.list",
+      "intervals": 1,
+      "bases": 465312,
+      "first": "chr2:91509201-91974512",
+      "last": "chr2:91509201-91974512",
+      "weight": 1000465312
+    },
+    {
+      "index": 57,
+      "file": "/mnt/nvme/work/shards/shard_0057.list",
+      "intervals": 2,
+      "bases": 465312,
+      "first": "chr2:91974513-92138145",
+      "last": "chr2:92188146-92489824",
+      "weight": 1000465312
+    },
+    {
+      "index": 58,
+      "file": "/mnt/nvme/work/shards/shard_0058.list",
+      "intervals": 1,
+      "bases": 465312,
+      "first": "chr2:92489825-92955136",
+      "last": "chr2:92489825-92955136",
+      "weight": 1000465312
+    },
+    {
+      "index": 59,
+      "file": "/mnt/nvme/work/shards/shard_0059.list",
+      "intervals": 1,
+      "bases": 465312,
+      "first": "chr2:92955137-93420448",
+      "last": "chr2:92955137-93420448",
+      "weight": 1000465312
+    },
+    {
+      "index": 60,
+      "file": "/mnt/nvme/work/shards/shard_0060.list",
+      "intervals": 1,
+      "bases": 465312,
+      "first": "chr2:93420449-93885760",
+      "last": "chr2:93420449-93885760",
+      "weight": 1000465312
+    },
+    {
+      "index": 61,
+      "file": "/mnt/nvme/work/shards/shard_0061.list",
+      "intervals": 3,
+      "bases": 465312,
+      "first": "chr2:93885761-94090557",
+      "last": "chr2:94496016-94604072",
+      "weight": 1000465312
+    },
+    {
+      "index": 62,
+      "file": "/mnt/nvme/work/shards/shard_0062.list",
+      "intervals": 1,
+      "bases": 465312,
+      "first": "chr2:94604073-95069384",
+      "last": "chr2:94604073-95069384",
+      "weight": 1000465312
+    },
+    {
+      "index": 63,
+      "file": "/mnt/nvme/work/shards/shard_0063.list",
+      "intervals": 1,
+      "bases": 465312,
+      "first": "chr2:95069385-95534696",
+      "last": "chr2:95069385-95534696",
+      "weight": 1000465312
+    },
+    {
+      "index": 64,
+      "file": "/mnt/nvme/work/shards/shard_0064.list",
+      "intervals": 1,
+      "bases": 465304,
+      "first": "chr2:95534697-96000000",
+      "last": "chr2:95534697-96000000",
+      "weight": 1000465304
+    },
+    {
+      "index": 65,
+      "file": "/mnt/nvme/work/shards/shard_0065.list",
+      "intervals": 2,
+      "bases": 6302457,
+      "first": "chr2:96000001-97439618",
+      "last": "chr2:97489619-102352457",
+      "weight": 6302457
+    },
+    {
+      "index": 66,
+      "file": "/mnt/nvme/work/shards/shard_0066.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr2:102352458-113773338",
+      "last": "chr2:102352458-113773338",
+      "weight": 11420881
+    },
+    {
+      "index": 67,
+      "file": "/mnt/nvme/work/shards/shard_0067.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr2:113773339-125194219",
+      "last": "chr2:113773339-125194219",
+      "weight": 11420881
+    },
+    {
+      "index": 68,
+      "file": "/mnt/nvme/work/shards/shard_0068.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr2:125194220-136615100",
+      "last": "chr2:125194220-136615100",
+      "weight": 11420881
+    },
+    {
+      "index": 69,
+      "file": "/mnt/nvme/work/shards/shard_0069.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr2:136615101-148035981",
+      "last": "chr2:136615101-148035981",
+      "weight": 11420881
+    },
+    {
+      "index": 70,
+      "file": "/mnt/nvme/work/shards/shard_0070.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr2:148035982-159456862",
+      "last": "chr2:148035982-159456862",
+      "weight": 11420881
+    },
+    {
+      "index": 71,
+      "file": "/mnt/nvme/work/shards/shard_0071.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr2:159456863-170877743",
+      "last": "chr2:159456863-170877743",
+      "weight": 11420881
+    },
+    {
+      "index": 72,
+      "file": "/mnt/nvme/work/shards/shard_0072.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr2:170877744-182298624",
+      "last": "chr2:170877744-182298624",
+      "weight": 11420881
+    },
+    {
+      "index": 73,
+      "file": "/mnt/nvme/work/shards/shard_0073.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr2:182298625-193719505",
+      "last": "chr2:182298625-193719505",
+      "weight": 11420881
+    },
+    {
+      "index": 74,
+      "file": "/mnt/nvme/work/shards/shard_0074.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr2:193719506-205140386",
+      "last": "chr2:193719506-205140386",
+      "weight": 11420881
+    },
+    {
+      "index": 75,
+      "file": "/mnt/nvme/work/shards/shard_0075.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr2:205140387-216561267",
+      "last": "chr2:205140387-216561267",
+      "weight": 11420881
+    },
+    {
+      "index": 76,
+      "file": "/mnt/nvme/work/shards/shard_0076.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr2:216561268-227982148",
+      "last": "chr2:216561268-227982148",
+      "weight": 11420881
+    },
+    {
+      "index": 77,
+      "file": "/mnt/nvme/work/shards/shard_0077.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr2:227982149-238903659",
+      "last": "chr2:238904048-239403417",
+      "weight": 11420881
+    },
+    {
+      "index": 78,
+      "file": "/mnt/nvme/work/shards/shard_0078.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr2:239403418-242183529",
+      "last": "chr3:10001-8650769",
+      "weight": 11420881
+    },
+    {
+      "index": 79,
+      "file": "/mnt/nvme/work/shards/shard_0079.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr3:8650770-20071650",
+      "last": "chr3:8650770-20071650",
+      "weight": 11420881
+    },
+    {
+      "index": 80,
+      "file": "/mnt/nvme/work/shards/shard_0080.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr3:20071651-31492531",
+      "last": "chr3:20071651-31492531",
+      "weight": 11420881
+    },
+    {
+      "index": 81,
+      "file": "/mnt/nvme/work/shards/shard_0081.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr3:31492532-42913412",
+      "last": "chr3:31492532-42913412",
+      "weight": 11420881
+    },
+    {
+      "index": 82,
+      "file": "/mnt/nvme/work/shards/shard_0082.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr3:42913413-54334293",
+      "last": "chr3:42913413-54334293",
+      "weight": 11420881
+    },
+    {
+      "index": 83,
+      "file": "/mnt/nvme/work/shards/shard_0083.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr3:54334294-65755174",
+      "last": "chr3:54334294-65755174",
+      "weight": 11420881
+    },
+    {
+      "index": 84,
+      "file": "/mnt/nvme/work/shards/shard_0084.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr3:65755175-77176055",
+      "last": "chr3:65755175-77176055",
+      "weight": 11420881
+    },
+    {
+      "index": 85,
+      "file": "/mnt/nvme/work/shards/shard_0085.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr3:77176056-88596936",
+      "last": "chr3:77176056-88596936",
+      "weight": 11420881
+    },
+    {
+      "index": 86,
+      "file": "/mnt/nvme/work/shards/shard_0086.list",
+      "intervals": 8,
+      "bases": 11420881,
+      "first": "chr3:88596937-90565295",
+      "last": "chr3:93705575-100142328",
+      "weight": 11420881
+    },
+    {
+      "index": 87,
+      "file": "/mnt/nvme/work/shards/shard_0087.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr3:100142329-111563209",
+      "last": "chr3:100142329-111563209",
+      "weight": 11420881
+    },
+    {
+      "index": 88,
+      "file": "/mnt/nvme/work/shards/shard_0088.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr3:111563210-122984090",
+      "last": "chr3:111563210-122984090",
+      "weight": 11420881
+    },
+    {
+      "index": 89,
+      "file": "/mnt/nvme/work/shards/shard_0089.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr3:122984091-134404971",
+      "last": "chr3:122984091-134404971",
+      "weight": 11420881
+    },
+    {
+      "index": 90,
+      "file": "/mnt/nvme/work/shards/shard_0090.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr3:134404972-145825852",
+      "last": "chr3:134404972-145825852",
+      "weight": 11420881
+    },
+    {
+      "index": 91,
+      "file": "/mnt/nvme/work/shards/shard_0091.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr3:145825853-157246733",
+      "last": "chr3:145825853-157246733",
+      "weight": 11420881
+    },
+    {
+      "index": 92,
+      "file": "/mnt/nvme/work/shards/shard_0092.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr3:157246734-168667614",
+      "last": "chr3:157246734-168667614",
+      "weight": 11420881
+    },
+    {
+      "index": 93,
+      "file": "/mnt/nvme/work/shards/shard_0093.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr3:168667615-180088495",
+      "last": "chr3:168667615-180088495",
+      "weight": 11420881
+    },
+    {
+      "index": 94,
+      "file": "/mnt/nvme/work/shards/shard_0094.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr3:180088496-191509376",
+      "last": "chr3:180088496-191509376",
+      "weight": 11420881
+    },
+    {
+      "index": 95,
+      "file": "/mnt/nvme/work/shards/shard_0095.list",
+      "intervals": 4,
+      "bases": 11420881,
+      "first": "chr3:191509377-198235559",
+      "last": "chr4:1441553-4715304",
+      "weight": 11420881
+    },
+    {
+      "index": 96,
+      "file": "/mnt/nvme/work/shards/shard_0096.list",
+      "intervals": 3,
+      "bases": 11420881,
+      "first": "chr4:4715305-8797477",
+      "last": "chr4:9322917-16205185",
+      "weight": 11420881
+    },
+    {
+      "index": 97,
+      "file": "/mnt/nvme/work/shards/shard_0097.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr4:16205186-27626066",
+      "last": "chr4:16205186-27626066",
+      "weight": 11420881
+    },
+    {
+      "index": 98,
+      "file": "/mnt/nvme/work/shards/shard_0098.list",
+      "intervals": 3,
+      "bases": 11420881,
+      "first": "chr4:27626067-31819295",
+      "last": "chr4:32839017-39066221",
+      "weight": 11420881
+    },
+    {
+      "index": 99,
+      "file": "/mnt/nvme/work/shards/shard_0099.list",
+      "intervals": 3,
+      "bases": 11420881,
+      "first": "chr4:39066222-49336924",
+      "last": "chr4:49708101-50687102",
+      "weight": 11420881
+    },
+    {
+      "index": 100,
+      "file": "/mnt/nvme/work/shards/shard_0100.list",
+      "intervals": 3,
+      "bases": 11420881,
+      "first": "chr4:50687103-51743951",
+      "last": "chr4:58921382-62200571",
+      "weight": 11420881
+    },
+    {
+      "index": 101,
+      "file": "/mnt/nvme/work/shards/shard_0101.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr4:62200572-73621452",
+      "last": "chr4:62200572-73621452",
+      "weight": 11420881
+    },
+    {
+      "index": 102,
+      "file": "/mnt/nvme/work/shards/shard_0102.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr4:73621453-85042333",
+      "last": "chr4:73621453-85042333",
+      "weight": 11420881
+    },
+    {
+      "index": 103,
+      "file": "/mnt/nvme/work/shards/shard_0103.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr4:85042334-96463214",
+      "last": "chr4:85042334-96463214",
+      "weight": 11420881
+    },
+    {
+      "index": 104,
+      "file": "/mnt/nvme/work/shards/shard_0104.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr4:96463215-107884095",
+      "last": "chr4:96463215-107884095",
+      "weight": 11420881
+    },
+    {
+      "index": 105,
+      "file": "/mnt/nvme/work/shards/shard_0105.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr4:107884096-119304976",
+      "last": "chr4:107884096-119304976",
+      "weight": 11420881
+    },
+    {
+      "index": 106,
+      "file": "/mnt/nvme/work/shards/shard_0106.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr4:119304977-130725857",
+      "last": "chr4:119304977-130725857",
+      "weight": 11420881
+    },
+    {
+      "index": 107,
+      "file": "/mnt/nvme/work/shards/shard_0107.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr4:130725858-142146738",
+      "last": "chr4:130725858-142146738",
+      "weight": 11420881
+    },
+    {
+      "index": 108,
+      "file": "/mnt/nvme/work/shards/shard_0108.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr4:142146739-153567619",
+      "last": "chr4:142146739-153567619",
+      "weight": 11420881
+    },
+    {
+      "index": 109,
+      "file": "/mnt/nvme/work/shards/shard_0109.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr4:153567620-164988500",
+      "last": "chr4:153567620-164988500",
+      "weight": 11420881
+    },
+    {
+      "index": 110,
+      "file": "/mnt/nvme/work/shards/shard_0110.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr4:164988501-176409381",
+      "last": "chr4:164988501-176409381",
+      "weight": 11420881
+    },
+    {
+      "index": 111,
+      "file": "/mnt/nvme/work/shards/shard_0111.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr4:176409382-187830262",
+      "last": "chr4:176409382-187830262",
+      "weight": 11420881
+    },
+    {
+      "index": 112,
+      "file": "/mnt/nvme/work/shards/shard_0112.list",
+      "intervals": 3,
+      "bases": 11420881,
+      "first": "chr4:187830263-190123121",
+      "last": "chr5:10001-9106588",
+      "weight": 11420881
+    },
+    {
+      "index": 113,
+      "file": "/mnt/nvme/work/shards/shard_0113.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr5:9106589-17530548",
+      "last": "chr5:17580549-20577469",
+      "weight": 11420881
+    },
+    {
+      "index": 114,
+      "file": "/mnt/nvme/work/shards/shard_0114.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr5:20577470-31998350",
+      "last": "chr5:20577470-31998350",
+      "weight": 11420881
+    },
+    {
+      "index": 115,
+      "file": "/mnt/nvme/work/shards/shard_0115.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr5:31998351-43419231",
+      "last": "chr5:31998351-43419231",
+      "weight": 11420881
+    },
+    {
+      "index": 116,
+      "file": "/mnt/nvme/work/shards/shard_0116.list",
+      "intervals": 15,
+      "bases": 11420881,
+      "first": "chr5:43419232-46435900",
+      "last": "chr5:50109808-57271461",
+      "weight": 11420881
+    },
+    {
+      "index": 117,
+      "file": "/mnt/nvme/work/shards/shard_0117.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr5:57271462-68692342",
+      "last": "chr5:57271462-68692342",
+      "weight": 11420881
+    },
+    {
+      "index": 118,
+      "file": "/mnt/nvme/work/shards/shard_0118.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr5:68692343-80113223",
+      "last": "chr5:68692343-80113223",
+      "weight": 11420881
+    },
+    {
+      "index": 119,
+      "file": "/mnt/nvme/work/shards/shard_0119.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr5:80113224-91534104",
+      "last": "chr5:80113224-91534104",
+      "weight": 11420881
+    },
+    {
+      "index": 120,
+      "file": "/mnt/nvme/work/shards/shard_0120.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr5:91534105-102954985",
+      "last": "chr5:91534105-102954985",
+      "weight": 11420881
+    },
+    {
+      "index": 121,
+      "file": "/mnt/nvme/work/shards/shard_0121.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr5:102954986-114375866",
+      "last": "chr5:102954986-114375866",
+      "weight": 11420881
+    },
+    {
+      "index": 122,
+      "file": "/mnt/nvme/work/shards/shard_0122.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr5:114375867-125796747",
+      "last": "chr5:114375867-125796747",
+      "weight": 11420881
+    },
+    {
+      "index": 123,
+      "file": "/mnt/nvme/work/shards/shard_0123.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr5:125796748-137217628",
+      "last": "chr5:125796748-137217628",
+      "weight": 11420881
+    },
+    {
+      "index": 124,
+      "file": "/mnt/nvme/work/shards/shard_0124.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr5:137217629-139452659",
+      "last": "chr5:139453660-148639509",
+      "weight": 11420881
+    },
+    {
+      "index": 125,
+      "file": "/mnt/nvme/work/shards/shard_0125.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr5:148639510-155760324",
+      "last": "chr5:155761325-160061390",
+      "weight": 11420881
+    },
+    {
+      "index": 126,
+      "file": "/mnt/nvme/work/shards/shard_0126.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr5:160061391-171482271",
+      "last": "chr5:160061391-171482271",
+      "weight": 11420881
+    },
+    {
+      "index": 127,
+      "file": "/mnt/nvme/work/shards/shard_0127.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr5:171482272-181478259",
+      "last": "chr6:60001-1484893",
+      "weight": 11420881
+    },
+    {
+      "index": 128,
+      "file": "/mnt/nvme/work/shards/shard_0128.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr6:1484894-12905774",
+      "last": "chr6:1484894-12905774",
+      "weight": 11420881
+    },
+    {
+      "index": 129,
+      "file": "/mnt/nvme/work/shards/shard_0129.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr6:12905775-24326655",
+      "last": "chr6:12905775-24326655",
+      "weight": 11420881
+    },
+    {
+      "index": 130,
+      "file": "/mnt/nvme/work/shards/shard_0130.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr6:24326656-35747536",
+      "last": "chr6:24326656-35747536",
+      "weight": 11420881
+    },
+    {
+      "index": 131,
+      "file": "/mnt/nvme/work/shards/shard_0131.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr6:35747537-47168417",
+      "last": "chr6:35747537-47168417",
+      "weight": 11420881
+    },
+    {
+      "index": 132,
+      "file": "/mnt/nvme/work/shards/shard_0132.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr6:47168418-58453888",
+      "last": "chr6:58553889-58689298",
+      "weight": 11420881
+    },
+    {
+      "index": 133,
+      "file": "/mnt/nvme/work/shards/shard_0133.list",
+      "intervals": 4,
+      "bases": 11420881,
+      "first": "chr6:58689299-59829934",
+      "last": "chr6:61371373-70517034",
+      "weight": 11420881
+    },
+    {
+      "index": 134,
+      "file": "/mnt/nvme/work/shards/shard_0134.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr6:70517035-81937915",
+      "last": "chr6:70517035-81937915",
+      "weight": 11420881
+    },
+    {
+      "index": 135,
+      "file": "/mnt/nvme/work/shards/shard_0135.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr6:81937916-93358796",
+      "last": "chr6:81937916-93358796",
+      "weight": 11420881
+    },
+    {
+      "index": 136,
+      "file": "/mnt/nvme/work/shards/shard_0136.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr6:93358797-95020790",
+      "last": "chr6:95070791-104829677",
+      "weight": 11420881
+    },
+    {
+      "index": 137,
+      "file": "/mnt/nvme/work/shards/shard_0137.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr6:104829678-116250558",
+      "last": "chr6:104829678-116250558",
+      "weight": 11420881
+    },
+    {
+      "index": 138,
+      "file": "/mnt/nvme/work/shards/shard_0138.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr6:116250559-127671439",
+      "last": "chr6:116250559-127671439",
+      "weight": 11420881
+    },
+    {
+      "index": 139,
+      "file": "/mnt/nvme/work/shards/shard_0139.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr6:127671440-139092320",
+      "last": "chr6:127671440-139092320",
+      "weight": 11420881
+    },
+    {
+      "index": 140,
+      "file": "/mnt/nvme/work/shards/shard_0140.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr6:139092321-150513201",
+      "last": "chr6:139092321-150513201",
+      "weight": 11420881
+    },
+    {
+      "index": 141,
+      "file": "/mnt/nvme/work/shards/shard_0141.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr6:150513202-161934082",
+      "last": "chr6:150513202-161934082",
+      "weight": 11420881
+    },
+    {
+      "index": 142,
+      "file": "/mnt/nvme/work/shards/shard_0142.list",
+      "intervals": 4,
+      "bases": 11420881,
+      "first": "chr6:161934083-167591393",
+      "last": "chr7:240243-2671380",
+      "weight": 11420881
+    },
+    {
+      "index": 143,
+      "file": "/mnt/nvme/work/shards/shard_0143.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr7:2671381-14092261",
+      "last": "chr7:2671381-14092261",
+      "weight": 11420881
+    },
+    {
+      "index": 144,
+      "file": "/mnt/nvme/work/shards/shard_0144.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr7:14092262-25513142",
+      "last": "chr7:14092262-25513142",
+      "weight": 11420881
+    },
+    {
+      "index": 145,
+      "file": "/mnt/nvme/work/shards/shard_0145.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr7:25513143-36934023",
+      "last": "chr7:25513143-36934023",
+      "weight": 11420881
+    },
+    {
+      "index": 146,
+      "file": "/mnt/nvme/work/shards/shard_0146.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr7:36934024-48354904",
+      "last": "chr7:36934024-48354904",
+      "weight": 11420881
+    },
+    {
+      "index": 147,
+      "file": "/mnt/nvme/work/shards/shard_0147.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr7:48354905-58119653",
+      "last": "chr7:58169654-59825785",
+      "weight": 11420881
+    },
+    {
+      "index": 148,
+      "file": "/mnt/nvme/work/shards/shard_0148.list",
+      "intervals": 7,
+      "bases": 11420881,
+      "first": "chr7:59825786-60828234",
+      "last": "chr7:62506780-71499560",
+      "weight": 11420881
+    },
+    {
+      "index": 149,
+      "file": "/mnt/nvme/work/shards/shard_0149.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr7:71499561-82920441",
+      "last": "chr7:71499561-82920441",
+      "weight": 11420881
+    },
+    {
+      "index": 150,
+      "file": "/mnt/nvme/work/shards/shard_0150.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr7:82920442-94341322",
+      "last": "chr7:82920442-94341322",
+      "weight": 11420881
+    },
+    {
+      "index": 151,
+      "file": "/mnt/nvme/work/shards/shard_0151.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr7:94341323-105762203",
+      "last": "chr7:94341323-105762203",
+      "weight": 11420881
+    },
+    {
+      "index": 152,
+      "file": "/mnt/nvme/work/shards/shard_0152.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr7:105762204-117183084",
+      "last": "chr7:105762204-117183084",
+      "weight": 11420881
+    },
+    {
+      "index": 153,
+      "file": "/mnt/nvme/work/shards/shard_0153.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr7:117183085-128603965",
+      "last": "chr7:117183085-128603965",
+      "weight": 11420881
+    },
+    {
+      "index": 154,
+      "file": "/mnt/nvme/work/shards/shard_0154.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr7:128603966-140024846",
+      "last": "chr7:128603966-140024846",
+      "weight": 11420881
+    },
+    {
+      "index": 155,
+      "file": "/mnt/nvme/work/shards/shard_0155.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr7:140024847-143650804",
+      "last": "chr7:143700805-151495727",
+      "weight": 11420881
+    },
+    {
+      "index": 156,
+      "file": "/mnt/nvme/work/shards/shard_0156.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr7:151495728-159335973",
+      "last": "chr8:60001-3640635",
+      "weight": 11420881
+    },
+    {
+      "index": 157,
+      "file": "/mnt/nvme/work/shards/shard_0157.list",
+      "intervals": 3,
+      "bases": 11420881,
+      "first": "chr8:3640636-7617127",
+      "last": "chr8:12284346-15161516",
+      "weight": 11420881
+    },
+    {
+      "index": 158,
+      "file": "/mnt/nvme/work/shards/shard_0158.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr8:15161517-26582397",
+      "last": "chr8:15161517-26582397",
+      "weight": 11420881
+    },
+    {
+      "index": 159,
+      "file": "/mnt/nvme/work/shards/shard_0159.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr8:26582398-38003278",
+      "last": "chr8:26582398-38003278",
+      "weight": 11420881
+    },
+    {
+      "index": 160,
+      "file": "/mnt/nvme/work/shards/shard_0160.list",
+      "intervals": 3,
+      "bases": 11420881,
+      "first": "chr8:38003279-43983744",
+      "last": "chr8:45927266-49524159",
+      "weight": 11420881
+    },
+    {
+      "index": 161,
+      "file": "/mnt/nvme/work/shards/shard_0161.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr8:49524160-60945040",
+      "last": "chr8:49524160-60945040",
+      "weight": 11420881
+    },
+    {
+      "index": 162,
+      "file": "/mnt/nvme/work/shards/shard_0162.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr8:60945041-72365921",
+      "last": "chr8:60945041-72365921",
+      "weight": 11420881
+    },
+    {
+      "index": 163,
+      "file": "/mnt/nvme/work/shards/shard_0163.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr8:72365922-83786802",
+      "last": "chr8:72365922-83786802",
+      "weight": 11420881
+    },
+    {
+      "index": 164,
+      "file": "/mnt/nvme/work/shards/shard_0164.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr8:83786803-85664222",
+      "last": "chr8:85714223-95257683",
+      "weight": 11420881
+    },
+    {
+      "index": 165,
+      "file": "/mnt/nvme/work/shards/shard_0165.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr8:95257684-106678564",
+      "last": "chr8:95257684-106678564",
+      "weight": 11420881
+    },
+    {
+      "index": 166,
+      "file": "/mnt/nvme/work/shards/shard_0166.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr8:106678565-118099445",
+      "last": "chr8:106678565-118099445",
+      "weight": 11420881
+    },
+    {
+      "index": 167,
+      "file": "/mnt/nvme/work/shards/shard_0167.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr8:118099446-129520326",
+      "last": "chr8:118099446-129520326",
+      "weight": 11420881
+    },
+    {
+      "index": 168,
+      "file": "/mnt/nvme/work/shards/shard_0168.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr8:129520327-140941207",
+      "last": "chr8:129520327-140941207",
+      "weight": 11420881
+    },
+    {
+      "index": 169,
+      "file": "/mnt/nvme/work/shards/shard_0169.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr8:140941208-145078636",
+      "last": "chr9:10001-7293452",
+      "weight": 11420881
+    },
+    {
+      "index": 170,
+      "file": "/mnt/nvme/work/shards/shard_0170.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr9:7293453-18714333",
+      "last": "chr9:7293453-18714333",
+      "weight": 11420881
+    },
+    {
+      "index": 171,
+      "file": "/mnt/nvme/work/shards/shard_0171.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr9:18714334-30135214",
+      "last": "chr9:18714334-30135214",
+      "weight": 11420881
+    },
+    {
+      "index": 172,
+      "file": "/mnt/nvme/work/shards/shard_0172.list",
+      "intervals": 1,
+      "bases": 10364785,
+      "first": "chr9:30135215-40499999",
+      "last": "chr9:30135215-40499999",
+      "weight": 10364785
+    },
+    {
+      "index": 173,
+      "file": "/mnt/nvme/work/shards/shard_0173.list",
+      "intervals": 1,
+      "bases": 211220,
+      "first": "chr9:40500000-40711219",
+      "last": "chr9:40500000-40711219",
+      "weight": 2000211220
+    },
+    {
+      "index": 174,
+      "file": "/mnt/nvme/work/shards/shard_0174.list",
+      "intervals": 1,
+      "bases": 211220,
+      "first": "chr9:40711220-40922439",
+      "last": "chr9:40711220-40922439",
+      "weight": 2000211220
+    },
+    {
+      "index": 175,
+      "file": "/mnt/nvme/work/shards/shard_0175.list",
+      "intervals": 1,
+      "bases": 211220,
+      "first": "chr9:40922440-41133659",
+      "last": "chr9:40922440-41133659",
+      "weight": 2000211220
+    },
+    {
+      "index": 176,
+      "file": "/mnt/nvme/work/shards/shard_0176.list",
+      "intervals": 3,
+      "bases": 211220,
+      "first": "chr9:41133660-41225986",
+      "last": "chr9:41238505-41349023",
+      "weight": 2000211220
+    },
+    {
+      "index": 177,
+      "file": "/mnt/nvme/work/shards/shard_0177.list",
+      "intervals": 1,
+      "bases": 211216,
+      "first": "chr9:41349024-41560239",
+      "last": "chr9:41349024-41560239",
+      "weight": 2000211216
+    },
+    {
+      "index": 178,
+      "file": "/mnt/nvme/work/shards/shard_0178.list",
+      "intervals": 1,
+      "bases": 247919,
+      "first": "chr9:41560240-41808158",
+      "last": "chr9:41560240-41808158",
+      "weight": 2000247919
+    },
+    {
+      "index": 179,
+      "file": "/mnt/nvme/work/shards/shard_0179.list",
+      "intervals": 1,
+      "bases": 247919,
+      "first": "chr9:41808159-42056077",
+      "last": "chr9:41808159-42056077",
+      "weight": 2000247919
+    },
+    {
+      "index": 180,
+      "file": "/mnt/nvme/work/shards/shard_0180.list",
+      "intervals": 1,
+      "bases": 247919,
+      "first": "chr9:42056078-42303996",
+      "last": "chr9:42056078-42303996",
+      "weight": 2000247919
+    },
+    {
+      "index": 181,
+      "file": "/mnt/nvme/work/shards/shard_0181.list",
+      "intervals": 1,
+      "bases": 247919,
+      "first": "chr9:42303997-42551915",
+      "last": "chr9:42303997-42551915",
+      "weight": 2000247919
+    },
+    {
+      "index": 182,
+      "file": "/mnt/nvme/work/shards/shard_0182.list",
+      "intervals": 1,
+      "bases": 247919,
+      "first": "chr9:42551916-42799834",
+      "last": "chr9:42551916-42799834",
+      "weight": 2000247919
+    },
+    {
+      "index": 183,
+      "file": "/mnt/nvme/work/shards/shard_0183.list",
+      "intervals": 1,
+      "bases": 247919,
+      "first": "chr9:42799835-43047753",
+      "last": "chr9:42799835-43047753",
+      "weight": 2000247919
+    },
+    {
+      "index": 184,
+      "file": "/mnt/nvme/work/shards/shard_0184.list",
+      "intervals": 6,
+      "bases": 247919,
+      "first": "chr9:43047754-43222167",
+      "last": "chr9:43282957-43316035",
+      "weight": 2000247919
+    },
+    {
+      "index": 185,
+      "file": "/mnt/nvme/work/shards/shard_0185.list",
+      "intervals": 4,
+      "bases": 247919,
+      "first": "chr9:43316036-43332174",
+      "last": "chr9:43382280-43570795",
+      "weight": 2000247919
+    },
+    {
+      "index": 186,
+      "file": "/mnt/nvme/work/shards/shard_0186.list",
+      "intervals": 1,
+      "bases": 247919,
+      "first": "chr9:43570796-43818714",
+      "last": "chr9:43570796-43818714",
+      "weight": 2000247919
+    },
+    {
+      "index": 187,
+      "file": "/mnt/nvme/work/shards/shard_0187.list",
+      "intervals": 1,
+      "bases": 247919,
+      "first": "chr9:43818715-44066633",
+      "last": "chr9:43818715-44066633",
+      "weight": 2000247919
+    },
+    {
+      "index": 188,
+      "file": "/mnt/nvme/work/shards/shard_0188.list",
+      "intervals": 1,
+      "bases": 247919,
+      "first": "chr9:44066634-44314552",
+      "last": "chr9:44066634-44314552",
+      "weight": 2000247919
+    },
+    {
+      "index": 189,
+      "file": "/mnt/nvme/work/shards/shard_0189.list",
+      "intervals": 1,
+      "bases": 247919,
+      "first": "chr9:44314553-44562471",
+      "last": "chr9:44314553-44562471",
+      "weight": 2000247919
+    },
+    {
+      "index": 190,
+      "file": "/mnt/nvme/work/shards/shard_0190.list",
+      "intervals": 1,
+      "bases": 247919,
+      "first": "chr9:44562472-44810390",
+      "last": "chr9:44562472-44810390",
+      "weight": 2000247919
+    },
+    {
+      "index": 191,
+      "file": "/mnt/nvme/work/shards/shard_0191.list",
+      "intervals": 1,
+      "bases": 247919,
+      "first": "chr9:44810391-45058309",
+      "last": "chr9:44810391-45058309",
+      "weight": 2000247919
+    },
+    {
+      "index": 192,
+      "file": "/mnt/nvme/work/shards/shard_0192.list",
+      "intervals": 1,
+      "bases": 247919,
+      "first": "chr9:45058310-45306228",
+      "last": "chr9:45058310-45306228",
+      "weight": 2000247919
+    },
+    {
+      "index": 193,
+      "file": "/mnt/nvme/work/shards/shard_0193.list",
+      "intervals": 2,
+      "bases": 247919,
+      "first": "chr9:45306229-45518558",
+      "last": "chr9:60518559-60554147",
+      "weight": 2000247919
+    },
+    {
+      "index": 194,
+      "file": "/mnt/nvme/work/shards/shard_0194.list",
+      "intervals": 3,
+      "bases": 247919,
+      "first": "chr9:60554148-60688432",
+      "last": "chr9:60829522-60902066",
+      "weight": 2000247919
+    },
+    {
+      "index": 195,
+      "file": "/mnt/nvme/work/shards/shard_0195.list",
+      "intervals": 2,
+      "bases": 247919,
+      "first": "chr9:60902067-61003887",
+      "last": "chr9:61053888-61199985",
+      "weight": 2000247919
+    },
+    {
+      "index": 196,
+      "file": "/mnt/nvme/work/shards/shard_0196.list",
+      "intervals": 3,
+      "bases": 247919,
+      "first": "chr9:61199986-61231966",
+      "last": "chr9:61518809-61547904",
+      "weight": 2000247919
+    },
+    {
+      "index": 197,
+      "file": "/mnt/nvme/work/shards/shard_0197.list",
+      "intervals": 2,
+      "bases": 247919,
+      "first": "chr9:61547905-61735368",
+      "last": "chr9:61785369-61845823",
+      "weight": 2000247919
+    },
+    {
+      "index": 198,
+      "file": "/mnt/nvme/work/shards/shard_0198.list",
+      "intervals": 1,
+      "bases": 247919,
+      "first": "chr9:61845824-62093742",
+      "last": "chr9:61845824-62093742",
+      "weight": 2000247919
+    },
+    {
+      "index": 199,
+      "file": "/mnt/nvme/work/shards/shard_0199.list",
+      "intervals": 2,
+      "bases": 247919,
+      "first": "chr9:62093743-62149738",
+      "last": "chr9:62249739-62441661",
+      "weight": 2000247919
+    },
+    {
+      "index": 200,
+      "file": "/mnt/nvme/work/shards/shard_0200.list",
+      "intervals": 1,
+      "bases": 247919,
+      "first": "chr9:62441662-62689580",
+      "last": "chr9:62441662-62689580",
+      "weight": 2000247919
+    },
+    {
+      "index": 201,
+      "file": "/mnt/nvme/work/shards/shard_0201.list",
+      "intervals": 3,
+      "bases": 247919,
+      "first": "chr9:62689581-62748832",
+      "last": "chr9:63008372-63037499",
+      "weight": 2000247919
+    },
+    {
+      "index": 202,
+      "file": "/mnt/nvme/work/shards/shard_0202.list",
+      "intervals": 2,
+      "bases": 247919,
+      "first": "chr9:63037500-63202862",
+      "last": "chr9:63252863-63335418",
+      "weight": 2000247919
+    },
+    {
+      "index": 203,
+      "file": "/mnt/nvme/work/shards/shard_0203.list",
+      "intervals": 2,
+      "bases": 247919,
+      "first": "chr9:63335419-63492264",
+      "last": "chr9:63542265-63633337",
+      "weight": 2000247919
+    },
+    {
+      "index": 204,
+      "file": "/mnt/nvme/work/shards/shard_0204.list",
+      "intervals": 1,
+      "bases": 247919,
+      "first": "chr9:63633338-63881256",
+      "last": "chr9:63633338-63881256",
+      "weight": 2000247919
+    },
+    {
+      "index": 205,
+      "file": "/mnt/nvme/work/shards/shard_0205.list",
+      "intervals": 4,
+      "bases": 247919,
+      "first": "chr9:63881257-63918447",
+      "last": "chr9:64315163-64329175",
+      "weight": 2000247919
+    },
+    {
+      "index": 206,
+      "file": "/mnt/nvme/work/shards/shard_0206.list",
+      "intervals": 1,
+      "bases": 247919,
+      "first": "chr9:64329176-64577094",
+      "last": "chr9:64329176-64577094",
+      "weight": 2000247919
+    },
+    {
+      "index": 207,
+      "file": "/mnt/nvme/work/shards/shard_0207.list",
+      "intervals": 1,
+      "bases": 247919,
+      "first": "chr9:64577095-64825013",
+      "last": "chr9:64577095-64825013",
+      "weight": 2000247919
+    },
+    {
+      "index": 208,
+      "file": "/mnt/nvme/work/shards/shard_0208.list",
+      "intervals": 3,
+      "bases": 247919,
+      "first": "chr9:64825014-64998124",
+      "last": "chr9:65130083-65172932",
+      "weight": 2000247919
+    },
+    {
+      "index": 209,
+      "file": "/mnt/nvme/work/shards/shard_0209.list",
+      "intervals": 2,
+      "bases": 247919,
+      "first": "chr9:65172933-65325123",
+      "last": "chr9:65375124-65470851",
+      "weight": 2000247919
+    },
+    {
+      "index": 210,
+      "file": "/mnt/nvme/work/shards/shard_0210.list",
+      "intervals": 2,
+      "bases": 247919,
+      "first": "chr9:65470852-65595191",
+      "last": "chr9:65645192-65768770",
+      "weight": 2000247919
+    },
+    {
+      "index": 211,
+      "file": "/mnt/nvme/work/shards/shard_0211.list",
+      "intervals": 1,
+      "bases": 247919,
+      "first": "chr9:65768771-66016689",
+      "last": "chr9:65768771-66016689",
+      "weight": 2000247919
+    },
+    {
+      "index": 212,
+      "file": "/mnt/nvme/work/shards/shard_0212.list",
+      "intervals": 1,
+      "bases": 247919,
+      "first": "chr9:66016690-66264608",
+      "last": "chr9:66016690-66264608",
+      "weight": 2000247919
+    },
+    {
+      "index": 213,
+      "file": "/mnt/nvme/work/shards/shard_0213.list",
+      "intervals": 2,
+      "bases": 247919,
+      "first": "chr9:66264609-66391387",
+      "last": "chr9:66591388-66712527",
+      "weight": 2000247919
+    },
+    {
+      "index": 214,
+      "file": "/mnt/nvme/work/shards/shard_0214.list",
+      "intervals": 1,
+      "bases": 247919,
+      "first": "chr9:66712528-66960446",
+      "last": "chr9:66712528-66960446",
+      "weight": 2000247919
+    },
+    {
+      "index": 215,
+      "file": "/mnt/nvme/work/shards/shard_0215.list",
+      "intervals": 1,
+      "bases": 247919,
+      "first": "chr9:66960447-67208365",
+      "last": "chr9:66960447-67208365",
+      "weight": 2000247919
+    },
+    {
+      "index": 216,
+      "file": "/mnt/nvme/work/shards/shard_0216.list",
+      "intervals": 1,
+      "bases": 247919,
+      "first": "chr9:67208366-67456284",
+      "last": "chr9:67208366-67456284",
+      "weight": 2000247919
+    },
+    {
+      "index": 217,
+      "file": "/mnt/nvme/work/shards/shard_0217.list",
+      "intervals": 1,
+      "bases": 247919,
+      "first": "chr9:67456285-67704203",
+      "last": "chr9:67456285-67704203",
+      "weight": 2000247919
+    },
+    {
+      "index": 218,
+      "file": "/mnt/nvme/work/shards/shard_0218.list",
+      "intervals": 2,
+      "bases": 247919,
+      "first": "chr9:67704204-67920552",
+      "last": "chr9:68220553-68252122",
+      "weight": 2000247919
+    },
+    {
+      "index": 219,
+      "file": "/mnt/nvme/work/shards/shard_0219.list",
+      "intervals": 1,
+      "bases": 247878,
+      "first": "chr9:68252123-68500000",
+      "last": "chr9:68252123-68500000",
+      "weight": 2000247878
+    },
+    {
+      "index": 220,
+      "file": "/mnt/nvme/work/shards/shard_0220.list",
+      "intervals": 1,
+      "bases": 1008324,
+      "first": "chr9:68500001-69508324",
+      "last": "chr9:68500001-69508324",
+      "weight": 1008324
+    },
+    {
+      "index": 221,
+      "file": "/mnt/nvme/work/shards/shard_0221.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr9:69508325-80929205",
+      "last": "chr9:69508325-80929205",
+      "weight": 11420881
+    },
+    {
+      "index": 222,
+      "file": "/mnt/nvme/work/shards/shard_0222.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr9:80929206-92350086",
+      "last": "chr9:80929206-92350086",
+      "weight": 11420881
+    },
+    {
+      "index": 223,
+      "file": "/mnt/nvme/work/shards/shard_0223.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr9:92350087-103770967",
+      "last": "chr9:92350087-103770967",
+      "weight": 11420881
+    },
+    {
+      "index": 224,
+      "file": "/mnt/nvme/work/shards/shard_0224.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr9:103770968-115191848",
+      "last": "chr9:103770968-115191848",
+      "weight": 11420881
+    },
+    {
+      "index": 225,
+      "file": "/mnt/nvme/work/shards/shard_0225.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr9:115191849-126612729",
+      "last": "chr9:115191849-126612729",
+      "weight": 11420881
+    },
+    {
+      "index": 226,
+      "file": "/mnt/nvme/work/shards/shard_0226.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr9:126612730-134183092",
+      "last": "chr9:134185537-138036054",
+      "weight": 11420881
+    },
+    {
+      "index": 227,
+      "file": "/mnt/nvme/work/shards/shard_0227.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr9:138036055-138334717",
+      "last": "chr10:10001-11132218",
+      "weight": 11420881
+    },
+    {
+      "index": 228,
+      "file": "/mnt/nvme/work/shards/shard_0228.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr10:11132219-22553099",
+      "last": "chr10:11132219-22553099",
+      "weight": 11420881
+    },
+    {
+      "index": 229,
+      "file": "/mnt/nvme/work/shards/shard_0229.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr10:22553100-33973980",
+      "last": "chr10:22553100-33973980",
+      "weight": 11420881
+    },
+    {
+      "index": 230,
+      "file": "/mnt/nvme/work/shards/shard_0230.list",
+      "intervals": 1,
+      "bases": 4026019,
+      "first": "chr10:33973981-37999999",
+      "last": "chr10:33973981-37999999",
+      "weight": 4026019
+    },
+    {
+      "index": 231,
+      "file": "/mnt/nvme/work/shards/shard_0231.list",
+      "intervals": 1,
+      "bases": 462723,
+      "first": "chr10:38000000-38462722",
+      "last": "chr10:38000000-38462722",
+      "weight": 1000462723
+    },
+    {
+      "index": 232,
+      "file": "/mnt/nvme/work/shards/shard_0232.list",
+      "intervals": 4,
+      "bases": 462723,
+      "first": "chr10:38462723-38529907",
+      "last": "chr10:38918270-38979251",
+      "weight": 1000462723
+    },
+    {
+      "index": 233,
+      "file": "/mnt/nvme/work/shards/shard_0233.list",
+      "intervals": 3,
+      "bases": 462723,
+      "first": "chr10:38979252-39229918",
+      "last": "chr10:39410238-39442637",
+      "weight": 1000462723
+    },
+    {
+      "index": 234,
+      "file": "/mnt/nvme/work/shards/shard_0234.list",
+      "intervals": 7,
+      "bases": 462723,
+      "first": "chr10:39442638-39585287",
+      "last": "chr10:39686683-39973670",
+      "weight": 1000462723
+    },
+    {
+      "index": 235,
+      "file": "/mnt/nvme/work/shards/shard_0235.list",
+      "intervals": 1,
+      "bases": 462723,
+      "first": "chr10:39973671-40436393",
+      "last": "chr10:39973671-40436393",
+      "weight": 1000462723
+    },
+    {
+      "index": 236,
+      "file": "/mnt/nvme/work/shards/shard_0236.list",
+      "intervals": 1,
+      "bases": 462723,
+      "first": "chr10:40436394-40899116",
+      "last": "chr10:40436394-40899116",
+      "weight": 1000462723
+    },
+    {
+      "index": 237,
+      "file": "/mnt/nvme/work/shards/shard_0237.list",
+      "intervals": 1,
+      "bases": 462723,
+      "first": "chr10:40899117-41361839",
+      "last": "chr10:40899117-41361839",
+      "weight": 1000462723
+    },
+    {
+      "index": 238,
+      "file": "/mnt/nvme/work/shards/shard_0238.list",
+      "intervals": 3,
+      "bases": 462723,
+      "first": "chr10:41361840-41593521",
+      "last": "chr10:42066266-42074562",
+      "weight": 1000462723
+    },
+    {
+      "index": 239,
+      "file": "/mnt/nvme/work/shards/shard_0239.list",
+      "intervals": 1,
+      "bases": 462723,
+      "first": "chr10:42074563-42537285",
+      "last": "chr10:42074563-42537285",
+      "weight": 1000462723
+    },
+    {
+      "index": 240,
+      "file": "/mnt/nvme/work/shards/shard_0240.list",
+      "intervals": 1,
+      "bases": 462715,
+      "first": "chr10:42537286-43000000",
+      "last": "chr10:42537286-43000000",
+      "weight": 1000462715
+    },
+    {
+      "index": 241,
+      "file": "/mnt/nvme/work/shards/shard_0241.list",
+      "intervals": 1,
+      "bases": 2767640,
+      "first": "chr10:43000001-45767640",
+      "last": "chr10:43000001-45767640",
+      "weight": 2767640
+    },
+    {
+      "index": 242,
+      "file": "/mnt/nvme/work/shards/shard_0242.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr10:45767641-47780368",
+      "last": "chr10:47870369-57278521",
+      "weight": 11420881
+    },
+    {
+      "index": 243,
+      "file": "/mnt/nvme/work/shards/shard_0243.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr10:57278522-68699402",
+      "last": "chr10:57278522-68699402",
+      "weight": 11420881
+    },
+    {
+      "index": 244,
+      "file": "/mnt/nvme/work/shards/shard_0244.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr10:68699403-80120283",
+      "last": "chr10:68699403-80120283",
+      "weight": 11420881
+    },
+    {
+      "index": 245,
+      "file": "/mnt/nvme/work/shards/shard_0245.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr10:80120284-91541164",
+      "last": "chr10:80120284-91541164",
+      "weight": 11420881
+    },
+    {
+      "index": 246,
+      "file": "/mnt/nvme/work/shards/shard_0246.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr10:91541165-102962045",
+      "last": "chr10:91541165-102962045",
+      "weight": 11420881
+    },
+    {
+      "index": 247,
+      "file": "/mnt/nvme/work/shards/shard_0247.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr10:102962046-114382926",
+      "last": "chr10:102962046-114382926",
+      "weight": 11420881
+    },
+    {
+      "index": 248,
+      "file": "/mnt/nvme/work/shards/shard_0248.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr10:114382927-124121200",
+      "last": "chr10:124121503-125804109",
+      "weight": 11420881
+    },
+    {
+      "index": 249,
+      "file": "/mnt/nvme/work/shards/shard_0249.list",
+      "intervals": 3,
+      "bases": 11420881,
+      "first": "chr10:125804110-133690466",
+      "last": "chr11:60001-3547568",
+      "weight": 11420881
+    },
+    {
+      "index": 250,
+      "file": "/mnt/nvme/work/shards/shard_0250.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr11:3547569-14968449",
+      "last": "chr11:3547569-14968449",
+      "weight": 11420881
+    },
+    {
+      "index": 251,
+      "file": "/mnt/nvme/work/shards/shard_0251.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr11:14968450-26389330",
+      "last": "chr11:14968450-26389330",
+      "weight": 11420881
+    },
+    {
+      "index": 252,
+      "file": "/mnt/nvme/work/shards/shard_0252.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr11:26389331-37810211",
+      "last": "chr11:26389331-37810211",
+      "weight": 11420881
+    },
+    {
+      "index": 253,
+      "file": "/mnt/nvme/work/shards/shard_0253.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr11:37810212-49231092",
+      "last": "chr11:37810212-49231092",
+      "weight": 11420881
+    },
+    {
+      "index": 254,
+      "file": "/mnt/nvme/work/shards/shard_0254.list",
+      "intervals": 3,
+      "bases": 11420881,
+      "first": "chr11:49231093-50821348",
+      "last": "chr11:54525075-61008973",
+      "weight": 11420881
+    },
+    {
+      "index": 255,
+      "file": "/mnt/nvme/work/shards/shard_0255.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr11:61008974-70955696",
+      "last": "chr11:71055697-72529854",
+      "weight": 11420881
+    },
+    {
+      "index": 256,
+      "file": "/mnt/nvme/work/shards/shard_0256.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr11:72529855-83950735",
+      "last": "chr11:72529855-83950735",
+      "weight": 11420881
+    },
+    {
+      "index": 257,
+      "file": "/mnt/nvme/work/shards/shard_0257.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr11:83950736-87978202",
+      "last": "chr11:88002897-95396310",
+      "weight": 11420881
+    },
+    {
+      "index": 258,
+      "file": "/mnt/nvme/work/shards/shard_0258.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr11:95396311-106817191",
+      "last": "chr11:95396311-106817191",
+      "weight": 11420881
+    },
+    {
+      "index": 259,
+      "file": "/mnt/nvme/work/shards/shard_0259.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr11:106817192-118238072",
+      "last": "chr11:106817192-118238072",
+      "weight": 11420881
+    },
+    {
+      "index": 260,
+      "file": "/mnt/nvme/work/shards/shard_0260.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr11:118238073-129658953",
+      "last": "chr11:118238073-129658953",
+      "weight": 11420881
+    },
+    {
+      "index": 261,
+      "file": "/mnt/nvme/work/shards/shard_0261.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr11:129658954-135076622",
+      "last": "chr12:10001-6013212",
+      "weight": 11420881
+    },
+    {
+      "index": 262,
+      "file": "/mnt/nvme/work/shards/shard_0262.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr12:6013213-7083650",
+      "last": "chr12:7084651-17435093",
+      "weight": 11420881
+    },
+    {
+      "index": 263,
+      "file": "/mnt/nvme/work/shards/shard_0263.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr12:17435094-28855974",
+      "last": "chr12:17435094-28855974",
+      "weight": 11420881
+    },
+    {
+      "index": 264,
+      "file": "/mnt/nvme/work/shards/shard_0264.list",
+      "intervals": 7,
+      "bases": 11420881,
+      "first": "chr12:28855975-34719407",
+      "last": "chr12:37380461-40390907",
+      "weight": 11420881
+    },
+    {
+      "index": 265,
+      "file": "/mnt/nvme/work/shards/shard_0265.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr12:40390908-51811788",
+      "last": "chr12:40390908-51811788",
+      "weight": 11420881
+    },
+    {
+      "index": 266,
+      "file": "/mnt/nvme/work/shards/shard_0266.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr12:51811789-63232669",
+      "last": "chr12:51811789-63232669",
+      "weight": 11420881
+    },
+    {
+      "index": 267,
+      "file": "/mnt/nvme/work/shards/shard_0267.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr12:63232670-74653550",
+      "last": "chr12:63232670-74653550",
+      "weight": 11420881
+    },
+    {
+      "index": 268,
+      "file": "/mnt/nvme/work/shards/shard_0268.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr12:74653551-86074431",
+      "last": "chr12:74653551-86074431",
+      "weight": 11420881
+    },
+    {
+      "index": 269,
+      "file": "/mnt/nvme/work/shards/shard_0269.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr12:86074432-97495312",
+      "last": "chr12:86074432-97495312",
+      "weight": 11420881
+    },
+    {
+      "index": 270,
+      "file": "/mnt/nvme/work/shards/shard_0270.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr12:97495313-108916193",
+      "last": "chr12:97495313-108916193",
+      "weight": 11420881
+    },
+    {
+      "index": 271,
+      "file": "/mnt/nvme/work/shards/shard_0271.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr12:108916194-120337074",
+      "last": "chr12:108916194-120337074",
+      "weight": 11420881
+    },
+    {
+      "index": 272,
+      "file": "/mnt/nvme/work/shards/shard_0272.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr12:120337075-131757955",
+      "last": "chr12:120337075-131757955",
+      "weight": 11420881
+    },
+    {
+      "index": 273,
+      "file": "/mnt/nvme/work/shards/shard_0273.list",
+      "intervals": 5,
+      "bases": 11420881,
+      "first": "chr12:131757956-132223362",
+      "last": "chr13:18408107-26084527",
+      "weight": 11420881
+    },
+    {
+      "index": 274,
+      "file": "/mnt/nvme/work/shards/shard_0274.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr13:26084528-37505408",
+      "last": "chr13:26084528-37505408",
+      "weight": 11420881
+    },
+    {
+      "index": 275,
+      "file": "/mnt/nvme/work/shards/shard_0275.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr13:37505409-48926289",
+      "last": "chr13:37505409-48926289",
+      "weight": 11420881
+    },
+    {
+      "index": 276,
+      "file": "/mnt/nvme/work/shards/shard_0276.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr13:48926290-60347170",
+      "last": "chr13:48926290-60347170",
+      "weight": 11420881
+    },
+    {
+      "index": 277,
+      "file": "/mnt/nvme/work/shards/shard_0277.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr13:60347171-71768051",
+      "last": "chr13:60347171-71768051",
+      "weight": 11420881
+    },
+    {
+      "index": 278,
+      "file": "/mnt/nvme/work/shards/shard_0278.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr13:71768052-83188932",
+      "last": "chr13:71768052-83188932",
+      "weight": 11420881
+    },
+    {
+      "index": 279,
+      "file": "/mnt/nvme/work/shards/shard_0279.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr13:83188933-86202979",
+      "last": "chr13:86252980-94659813",
+      "weight": 11420881
+    },
+    {
+      "index": 280,
+      "file": "/mnt/nvme/work/shards/shard_0280.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr13:94659814-106080694",
+      "last": "chr13:94659814-106080694",
+      "weight": 11420881
+    },
+    {
+      "index": 281,
+      "file": "/mnt/nvme/work/shards/shard_0281.list",
+      "intervals": 14,
+      "bases": 11420881,
+      "first": "chr13:106080695-111703855",
+      "last": "chr14:19611714-21662764",
+      "weight": 11420881
+    },
+    {
+      "index": 282,
+      "file": "/mnt/nvme/work/shards/shard_0282.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr14:21662765-33083645",
+      "last": "chr14:21662765-33083645",
+      "weight": 11420881
+    },
+    {
+      "index": 283,
+      "file": "/mnt/nvme/work/shards/shard_0283.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr14:33083646-44504526",
+      "last": "chr14:33083646-44504526",
+      "weight": 11420881
+    },
+    {
+      "index": 284,
+      "file": "/mnt/nvme/work/shards/shard_0284.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr14:44504527-55925407",
+      "last": "chr14:44504527-55925407",
+      "weight": 11420881
+    },
+    {
+      "index": 285,
+      "file": "/mnt/nvme/work/shards/shard_0285.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr14:55925408-67346288",
+      "last": "chr14:55925408-67346288",
+      "weight": 11420881
+    },
+    {
+      "index": 286,
+      "file": "/mnt/nvme/work/shards/shard_0286.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr14:67346289-78767169",
+      "last": "chr14:67346289-78767169",
+      "weight": 11420881
+    },
+    {
+      "index": 287,
+      "file": "/mnt/nvme/work/shards/shard_0287.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr14:78767170-90188050",
+      "last": "chr14:78767170-90188050",
+      "weight": 11420881
+    },
+    {
+      "index": 288,
+      "file": "/mnt/nvme/work/shards/shard_0288.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr14:90188051-101608931",
+      "last": "chr14:90188051-101608931",
+      "weight": 11420881
+    },
+    {
+      "index": 289,
+      "file": "/mnt/nvme/work/shards/shard_0289.list",
+      "intervals": 8,
+      "bases": 11420881,
+      "first": "chr14:101608932-106883718",
+      "last": "chr15:23276875-23435136",
+      "weight": 11420881
+    },
+    {
+      "index": 290,
+      "file": "/mnt/nvme/work/shards/shard_0290.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr15:23435137-34856017",
+      "last": "chr15:23435137-34856017",
+      "weight": 11420881
+    },
+    {
+      "index": 291,
+      "file": "/mnt/nvme/work/shards/shard_0291.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr15:34856018-46276898",
+      "last": "chr15:34856018-46276898",
+      "weight": 11420881
+    },
+    {
+      "index": 292,
+      "file": "/mnt/nvme/work/shards/shard_0292.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr15:46276899-57697779",
+      "last": "chr15:46276899-57697779",
+      "weight": 11420881
+    },
+    {
+      "index": 293,
+      "file": "/mnt/nvme/work/shards/shard_0293.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr15:57697780-69118660",
+      "last": "chr15:57697780-69118660",
+      "weight": 11420881
+    },
+    {
+      "index": 294,
+      "file": "/mnt/nvme/work/shards/shard_0294.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr15:69118661-80539541",
+      "last": "chr15:69118661-80539541",
+      "weight": 11420881
+    },
+    {
+      "index": 295,
+      "file": "/mnt/nvme/work/shards/shard_0295.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr15:80539542-84270066",
+      "last": "chr15:84320067-92010422",
+      "weight": 11420881
+    },
+    {
+      "index": 296,
+      "file": "/mnt/nvme/work/shards/shard_0296.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr15:92010423-101981189",
+      "last": "chr16:10001-1460114",
+      "weight": 11420881
+    },
+    {
+      "index": 297,
+      "file": "/mnt/nvme/work/shards/shard_0297.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr16:1460115-12880995",
+      "last": "chr16:1460115-12880995",
+      "weight": 11420881
+    },
+    {
+      "index": 298,
+      "file": "/mnt/nvme/work/shards/shard_0298.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr16:12880996-18436486",
+      "last": "chr16:18486487-24351876",
+      "weight": 11420881
+    },
+    {
+      "index": 299,
+      "file": "/mnt/nvme/work/shards/shard_0299.list",
+      "intervals": 3,
+      "bases": 9548123,
+      "first": "chr16:24351877-33214595",
+      "last": "chr16:33442412-33999999",
+      "weight": 9548123
+    },
+    {
+      "index": 300,
+      "file": "/mnt/nvme/work/shards/shard_0300.list",
+      "intervals": 2,
+      "bases": 468190,
+      "first": "chr16:34000000-34289329",
+      "last": "chr16:34339330-34518189",
+      "weight": 1500468190
+    },
+    {
+      "index": 301,
+      "file": "/mnt/nvme/work/shards/shard_0301.list",
+      "intervals": 4,
+      "bases": 468190,
+      "first": "chr16:34518190-34521510",
+      "last": "chr16:34584623-35041076",
+      "weight": 1500468190
+    },
+    {
+      "index": 302,
+      "file": "/mnt/nvme/work/shards/shard_0302.list",
+      "intervals": 1,
+      "bases": 468190,
+      "first": "chr16:35041077-35509266",
+      "last": "chr16:35041077-35509266",
+      "weight": 1500468190
+    },
+    {
+      "index": 303,
+      "file": "/mnt/nvme/work/shards/shard_0303.list",
+      "intervals": 1,
+      "bases": 468188,
+      "first": "chr16:35509267-35977454",
+      "last": "chr16:35509267-35977454",
+      "weight": 1500468188
+    },
+    {
+      "index": 304,
+      "file": "/mnt/nvme/work/shards/shard_0304.list",
+      "intervals": 3,
+      "bases": 483206,
+      "first": "chr16:35977455-36260386",
+      "last": "chr16:36311159-36510902",
+      "weight": 1500483206
+    },
+    {
+      "index": 305,
+      "file": "/mnt/nvme/work/shards/shard_0305.list",
+      "intervals": 1,
+      "bases": 483206,
+      "first": "chr16:36510903-36994108",
+      "last": "chr16:36510903-36994108",
+      "weight": 1500483206
+    },
+    {
+      "index": 306,
+      "file": "/mnt/nvme/work/shards/shard_0306.list",
+      "intervals": 1,
+      "bases": 483206,
+      "first": "chr16:36994109-37477314",
+      "last": "chr16:36994109-37477314",
+      "weight": 1500483206
+    },
+    {
+      "index": 307,
+      "file": "/mnt/nvme/work/shards/shard_0307.list",
+      "intervals": 1,
+      "bases": 483206,
+      "first": "chr16:37477315-37960520",
+      "last": "chr16:37477315-37960520",
+      "weight": 1500483206
+    },
+    {
+      "index": 308,
+      "file": "/mnt/nvme/work/shards/shard_0308.list",
+      "intervals": 3,
+      "bases": 483206,
+      "first": "chr16:37960521-38269096",
+      "last": "chr16:46380683-46550388",
+      "weight": 1500483206
+    },
+    {
+      "index": 309,
+      "file": "/mnt/nvme/work/shards/shard_0309.list",
+      "intervals": 1,
+      "bases": 483206,
+      "first": "chr16:46550389-47033594",
+      "last": "chr16:46550389-47033594",
+      "weight": 1500483206
+    },
+    {
+      "index": 310,
+      "file": "/mnt/nvme/work/shards/shard_0310.list",
+      "intervals": 1,
+      "bases": 483206,
+      "first": "chr16:47033595-47516800",
+      "last": "chr16:47033595-47516800",
+      "weight": 1500483206
+    },
+    {
+      "index": 311,
+      "file": "/mnt/nvme/work/shards/shard_0311.list",
+      "intervals": 1,
+      "bases": 483200,
+      "first": "chr16:47516801-48000000",
+      "last": "chr16:47516801-48000000",
+      "weight": 1500483200
+    },
+    {
+      "index": 312,
+      "file": "/mnt/nvme/work/shards/shard_0312.list",
+      "intervals": 1,
+      "bases": 7555239,
+      "first": "chr16:48000001-55555239",
+      "last": "chr16:48000001-55555239",
+      "weight": 7555239
+    },
+    {
+      "index": 313,
+      "file": "/mnt/nvme/work/shards/shard_0313.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr16:55555240-66976120",
+      "last": "chr16:55555240-66976120",
+      "weight": 11420881
+    },
+    {
+      "index": 314,
+      "file": "/mnt/nvme/work/shards/shard_0314.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr16:66976121-78397001",
+      "last": "chr16:66976121-78397001",
+      "weight": 11420881
+    },
+    {
+      "index": 315,
+      "file": "/mnt/nvme/work/shards/shard_0315.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr16:78397002-89817882",
+      "last": "chr16:78397002-89817882",
+      "weight": 11420881
+    },
+    {
+      "index": 316,
+      "file": "/mnt/nvme/work/shards/shard_0316.list",
+      "intervals": 4,
+      "bases": 11420881,
+      "first": "chr16:89817883-90228345",
+      "last": "chr17:491112-11111933",
+      "weight": 11420881
+    },
+    {
+      "index": 317,
+      "file": "/mnt/nvme/work/shards/shard_0317.list",
+      "intervals": 5,
+      "bases": 11420881,
+      "first": "chr17:11111934-21795850",
+      "last": "chr17:22089411-22601840",
+      "weight": 11420881
+    },
+    {
+      "index": 318,
+      "file": "/mnt/nvme/work/shards/shard_0318.list",
+      "intervals": 11,
+      "bases": 11420881,
+      "first": "chr17:22601841-22763679",
+      "last": "chr17:26935981-34126298",
+      "weight": 11420881
+    },
+    {
+      "index": 319,
+      "file": "/mnt/nvme/work/shards/shard_0319.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr17:34126299-45547179",
+      "last": "chr17:34126299-45547179",
+      "weight": 11420881
+    },
+    {
+      "index": 320,
+      "file": "/mnt/nvme/work/shards/shard_0320.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr17:45547180-56968060",
+      "last": "chr17:45547180-56968060",
+      "weight": 11420881
+    },
+    {
+      "index": 321,
+      "file": "/mnt/nvme/work/shards/shard_0321.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr17:56968061-68388941",
+      "last": "chr17:56968061-68388941",
+      "weight": 11420881
+    },
+    {
+      "index": 322,
+      "file": "/mnt/nvme/work/shards/shard_0322.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr17:68388942-79809822",
+      "last": "chr17:68388942-79809822",
+      "weight": 11420881
+    },
+    {
+      "index": 323,
+      "file": "/mnt/nvme/work/shards/shard_0323.list",
+      "intervals": 5,
+      "bases": 11420881,
+      "first": "chr17:79809823-81742542",
+      "last": "chr18:10001-8045124",
+      "weight": 11420881
+    },
+    {
+      "index": 324,
+      "file": "/mnt/nvme/work/shards/shard_0324.list",
+      "intervals": 3,
+      "bases": 11420881,
+      "first": "chr18:8045125-15410899",
+      "last": "chr18:15791048-19518672",
+      "weight": 11420881
+    },
+    {
+      "index": 325,
+      "file": "/mnt/nvme/work/shards/shard_0325.list",
+      "intervals": 4,
+      "bases": 11420881,
+      "first": "chr18:19518673-20564714",
+      "last": "chr18:20911207-30996922",
+      "weight": 11420881
+    },
+    {
+      "index": 326,
+      "file": "/mnt/nvme/work/shards/shard_0326.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr18:30996923-42417803",
+      "last": "chr18:30996923-42417803",
+      "weight": 11420881
+    },
+    {
+      "index": 327,
+      "file": "/mnt/nvme/work/shards/shard_0327.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr18:42417804-46969912",
+      "last": "chr18:47019913-53888684",
+      "weight": 11420881
+    },
+    {
+      "index": 328,
+      "file": "/mnt/nvme/work/shards/shard_0328.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr18:53888685-54536574",
+      "last": "chr18:54537529-65310519",
+      "weight": 11420881
+    },
+    {
+      "index": 329,
+      "file": "/mnt/nvme/work/shards/shard_0329.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr18:65310520-76731400",
+      "last": "chr18:65310520-76731400",
+      "weight": 11420881
+    },
+    {
+      "index": 330,
+      "file": "/mnt/nvme/work/shards/shard_0330.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr18:76731401-80263285",
+      "last": "chr19:60001-7948996",
+      "weight": 11420881
+    },
+    {
+      "index": 331,
+      "file": "/mnt/nvme/work/shards/shard_0331.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr19:7948997-19369877",
+      "last": "chr19:7948997-19369877",
+      "weight": 11420881
+    },
+    {
+      "index": 332,
+      "file": "/mnt/nvme/work/shards/shard_0332.list",
+      "intervals": 4,
+      "bases": 11420881,
+      "first": "chr19:19369878-24448980",
+      "last": "chr19:27240875-33571877",
+      "weight": 11420881
+    },
+    {
+      "index": 333,
+      "file": "/mnt/nvme/work/shards/shard_0333.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr19:33571878-44992758",
+      "last": "chr19:33571878-44992758",
+      "weight": 11420881
+    },
+    {
+      "index": 334,
+      "file": "/mnt/nvme/work/shards/shard_0334.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr19:44992759-56413639",
+      "last": "chr19:44992759-56413639",
+      "weight": 11420881
+    },
+    {
+      "index": 335,
+      "file": "/mnt/nvme/work/shards/shard_0335.list",
+      "intervals": 3,
+      "bases": 11420881,
+      "first": "chr19:56413640-58607616",
+      "last": "chr20:63841-9287529",
+      "weight": 11420881
+    },
+    {
+      "index": 336,
+      "file": "/mnt/nvme/work/shards/shard_0336.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr20:9287530-20708410",
+      "last": "chr20:9287530-20708410",
+      "weight": 11420881
+    },
+    {
+      "index": 337,
+      "file": "/mnt/nvme/work/shards/shard_0337.list",
+      "intervals": 1,
+      "bases": 5291589,
+      "first": "chr20:20708411-25999999",
+      "last": "chr20:20708411-25999999",
+      "weight": 5291589
+    },
+    {
+      "index": 338,
+      "file": "/mnt/nvme/work/shards/shard_0338.list",
+      "intervals": 4,
+      "bases": 471484,
+      "first": "chr20:26000000-26364240",
+      "last": "chr20:26436233-26523109",
+      "weight": 1500471484
+    },
+    {
+      "index": 339,
+      "file": "/mnt/nvme/work/shards/shard_0339.list",
+      "intervals": 2,
+      "bases": 471484,
+      "first": "chr20:26523110-26590875",
+      "last": "chr20:26596364-27000081",
+      "weight": 1500471484
+    },
+    {
+      "index": 340,
+      "file": "/mnt/nvme/work/shards/shard_0340.list",
+      "intervals": 1,
+      "bases": 471484,
+      "first": "chr20:27000082-27471565",
+      "last": "chr20:27000082-27471565",
+      "weight": 1500471484
+    },
+    {
+      "index": 341,
+      "file": "/mnt/nvme/work/shards/shard_0341.list",
+      "intervals": 1,
+      "bases": 471484,
+      "first": "chr20:27471566-27943049",
+      "last": "chr20:27471566-27943049",
+      "weight": 1500471484
+    },
+    {
+      "index": 342,
+      "file": "/mnt/nvme/work/shards/shard_0342.list",
+      "intervals": 1,
+      "bases": 471484,
+      "first": "chr20:27943050-28414533",
+      "last": "chr20:27943050-28414533",
+      "weight": 1500471484
+    },
+    {
+      "index": 343,
+      "file": "/mnt/nvme/work/shards/shard_0343.list",
+      "intervals": 6,
+      "bases": 471484,
+      "first": "chr20:28414534-28499358",
+      "last": "chr20:28896363-28916445",
+      "weight": 1500471484
+    },
+    {
+      "index": 344,
+      "file": "/mnt/nvme/work/shards/shard_0344.list",
+      "intervals": 3,
+      "bases": 471484,
+      "first": "chr20:28916446-29271546",
+      "last": "chr20:29315822-29388688",
+      "weight": 1500471484
+    },
+    {
+      "index": 345,
+      "file": "/mnt/nvme/work/shards/shard_0345.list",
+      "intervals": 5,
+      "bases": 471484,
+      "first": "chr20:29388689-29412507",
+      "last": "chr20:29697631-29862844",
+      "weight": 1500471484
+    },
+    {
+      "index": 346,
+      "file": "/mnt/nvme/work/shards/shard_0346.list",
+      "intervals": 2,
+      "bases": 471484,
+      "first": "chr20:29862845-30038348",
+      "last": "chr20:30088349-30384328",
+      "weight": 1500471484
+    },
+    {
+      "index": 347,
+      "file": "/mnt/nvme/work/shards/shard_0347.list",
+      "intervals": 3,
+      "bases": 471484,
+      "first": "chr20:30384329-30425128",
+      "last": "chr20:30811899-30936761",
+      "weight": 1500471484
+    },
+    {
+      "index": 348,
+      "file": "/mnt/nvme/work/shards/shard_0348.list",
+      "intervals": 4,
+      "bases": 471484,
+      "first": "chr20:30936762-31001508",
+      "last": "chr20:31161626-31510751",
+      "weight": 1500471484
+    },
+    {
+      "index": 349,
+      "file": "/mnt/nvme/work/shards/shard_0349.list",
+      "intervals": 1,
+      "bases": 471484,
+      "first": "chr20:31510752-31982235",
+      "last": "chr20:31510752-31982235",
+      "weight": 1500471484
+    },
+    {
+      "index": 350,
+      "file": "/mnt/nvme/work/shards/shard_0350.list",
+      "intervals": 1,
+      "bases": 471484,
+      "first": "chr20:31982236-32453719",
+      "last": "chr20:31982236-32453719",
+      "weight": 1500471484
+    },
+    {
+      "index": 351,
+      "file": "/mnt/nvme/work/shards/shard_0351.list",
+      "intervals": 1,
+      "bases": 273141,
+      "first": "chr20:32453720-32726860",
+      "last": "chr20:32453720-32726860",
+      "weight": 1500273141
+    },
+    {
+      "index": 352,
+      "file": "/mnt/nvme/work/shards/shard_0352.list",
+      "intervals": 1,
+      "bases": 273140,
+      "first": "chr20:32726861-33000000",
+      "last": "chr20:32726861-33000000",
+      "weight": 1500273140
+    },
+    {
+      "index": 353,
+      "file": "/mnt/nvme/work/shards/shard_0353.list",
+      "intervals": 2,
+      "bases": 10874600,
+      "first": "chr20:33000001-36314371",
+      "last": "chr20:36314720-43874948",
+      "weight": 10874600
+    },
+    {
+      "index": 354,
+      "file": "/mnt/nvme/work/shards/shard_0354.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr20:43874949-55295829",
+      "last": "chr20:43874949-55295829",
+      "weight": 11420881
+    },
+    {
+      "index": 355,
+      "file": "/mnt/nvme/work/shards/shard_0355.list",
+      "intervals": 19,
+      "bases": 11420881,
+      "first": "chr20:55295830-64334167",
+      "last": "chr21:8099840-8242543",
+      "weight": 11420881
+    },
+    {
+      "index": 356,
+      "file": "/mnt/nvme/work/shards/shard_0356.list",
+      "intervals": 10,
+      "bases": 11420881,
+      "first": "chr21:8242544-8260971",
+      "last": "chr21:12965809-22414672",
+      "weight": 11420881
+    },
+    {
+      "index": 357,
+      "file": "/mnt/nvme/work/shards/shard_0357.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr21:22414673-33835553",
+      "last": "chr21:22414673-33835553",
+      "weight": 11420881
+    },
+    {
+      "index": 358,
+      "file": "/mnt/nvme/work/shards/shard_0358.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chr21:33835554-43212462",
+      "last": "chr21:43262463-45306434",
+      "weight": 11420881
+    },
+    {
+      "index": 359,
+      "file": "/mnt/nvme/work/shards/shard_0359.list",
+      "intervals": 25,
+      "bases": 11420881,
+      "first": "chr21:45306435-46699983",
+      "last": "chr22:18709565-23762215",
+      "weight": 11420881
+    },
+    {
+      "index": 360,
+      "file": "/mnt/nvme/work/shards/shard_0360.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr22:23762216-35183096",
+      "last": "chr22:23762216-35183096",
+      "weight": 11420881
+    },
+    {
+      "index": 361,
+      "file": "/mnt/nvme/work/shards/shard_0361.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chr22:35183097-46603977",
+      "last": "chr22:35183097-46603977",
+      "weight": 11420881
+    },
+    {
+      "index": 362,
+      "file": "/mnt/nvme/work/shards/shard_0362.list",
+      "intervals": 6,
+      "bases": 11420881,
+      "first": "chr22:46603978-49973865",
+      "last": "chrX:2132995-7550014",
+      "weight": 11420881
+    },
+    {
+      "index": 363,
+      "file": "/mnt/nvme/work/shards/shard_0363.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chrX:7550015-18970895",
+      "last": "chrX:7550015-18970895",
+      "weight": 11420881
+    },
+    {
+      "index": 364,
+      "file": "/mnt/nvme/work/shards/shard_0364.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chrX:18970896-30391776",
+      "last": "chrX:18970896-30391776",
+      "weight": 11420881
+    },
+    {
+      "index": 365,
+      "file": "/mnt/nvme/work/shards/shard_0365.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chrX:30391777-37099262",
+      "last": "chrX:37285838-41999232",
+      "weight": 11420881
+    },
+    {
+      "index": 366,
+      "file": "/mnt/nvme/work/shards/shard_0366.list",
+      "intervals": 3,
+      "bases": 11420881,
+      "first": "chrX:41999233-49348394",
+      "last": "chrX:50278965-53650113",
+      "weight": 11420881
+    },
+    {
+      "index": 367,
+      "file": "/mnt/nvme/work/shards/shard_0367.list",
+      "intervals": 3,
+      "bases": 11420881,
+      "first": "chrX:53650114-58555579",
+      "last": "chrX:62462543-65170994",
+      "weight": 11420881
+    },
+    {
+      "index": 368,
+      "file": "/mnt/nvme/work/shards/shard_0368.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chrX:65170995-76591875",
+      "last": "chrX:65170995-76591875",
+      "weight": 11420881
+    },
+    {
+      "index": 369,
+      "file": "/mnt/nvme/work/shards/shard_0369.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chrX:76591876-88012756",
+      "last": "chrX:76591876-88012756",
+      "weight": 11420881
+    },
+    {
+      "index": 370,
+      "file": "/mnt/nvme/work/shards/shard_0370.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chrX:88012757-99433637",
+      "last": "chrX:88012757-99433637",
+      "weight": 11420881
+    },
+    {
+      "index": 371,
+      "file": "/mnt/nvme/work/shards/shard_0371.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chrX:99433638-110854518",
+      "last": "chrX:99433638-110854518",
+      "weight": 11420881
+    },
+    {
+      "index": 372,
+      "file": "/mnt/nvme/work/shards/shard_0372.list",
+      "intervals": 5,
+      "bases": 11420881,
+      "first": "chrX:110854519-114281198",
+      "last": "chrX:120929382-122513186",
+      "weight": 11420881
+    },
+    {
+      "index": 373,
+      "file": "/mnt/nvme/work/shards/shard_0373.list",
+      "intervals": 1,
+      "bases": 11420881,
+      "first": "chrX:122513187-133934067",
+      "last": "chrX:122513187-133934067",
+      "weight": 11420881
+    },
+    {
+      "index": 374,
+      "file": "/mnt/nvme/work/shards/shard_0374.list",
+      "intervals": 2,
+      "bases": 11420881,
+      "first": "chrX:133934068-144425606",
+      "last": "chrX:144475607-145404948",
+      "weight": 11420881
+    },
+    {
+      "index": 375,
+      "file": "/mnt/nvme/work/shards/shard_0375.list",
+      "intervals": 1,
+      "bases": 10625947,
+      "first": "chrX:145404949-156030895",
+      "last": "chrX:145404949-156030895",
+      "weight": 10625947
+    },
+    {
+      "index": 376,
+      "file": "/mnt/nvme/work/shards/shard_0376.list",
+      "intervals": 1,
+      "bases": 794934,
+      "first": "chrY:2781480-3576413",
+      "last": "chrY:2781480-3576413",
+      "weight": 1000794934
+    },
+    {
+      "index": 377,
+      "file": "/mnt/nvme/work/shards/shard_0377.list",
+      "intervals": 1,
+      "bases": 951741,
+      "first": "chrY:3576414-4528154",
+      "last": "chrY:3576414-4528154",
+      "weight": 1000951741
+    },
+    {
+      "index": 378,
+      "file": "/mnt/nvme/work/shards/shard_0378.list",
+      "intervals": 1,
+      "bases": 951741,
+      "first": "chrY:4528155-5479895",
+      "last": "chrY:4528155-5479895",
+      "weight": 1000951741
+    },
+    {
+      "index": 379,
+      "file": "/mnt/nvme/work/shards/shard_0379.list",
+      "intervals": 1,
+      "bases": 951741,
+      "first": "chrY:5479896-6431636",
+      "last": "chrY:5479896-6431636",
+      "weight": 1000951741
+    },
+    {
+      "index": 380,
+      "file": "/mnt/nvme/work/shards/shard_0380.list",
+      "intervals": 1,
+      "bases": 951741,
+      "first": "chrY:6431637-7383377",
+      "last": "chrY:6431637-7383377",
+      "weight": 1000951741
+    },
+    {
+      "index": 381,
+      "file": "/mnt/nvme/work/shards/shard_0381.list",
+      "intervals": 1,
+      "bases": 951741,
+      "first": "chrY:7383378-8335118",
+      "last": "chrY:7383378-8335118",
+      "weight": 1000951741
+    },
+    {
+      "index": 382,
+      "file": "/mnt/nvme/work/shards/shard_0382.list",
+      "intervals": 5,
+      "bases": 951741,
+      "first": "chrY:8335119-9046914",
+      "last": "chrY:9116372-9348018",
+      "weight": 1000951741
+    },
+    {
+      "index": 383,
+      "file": "/mnt/nvme/work/shards/shard_0383.list",
+      "intervals": 3,
+      "bases": 951741,
+      "first": "chrY:9348019-9403713",
+      "last": "chrY:10316945-10399759",
+      "weight": 1000951741
+    },
+    {
+      "index": 384,
+      "file": "/mnt/nvme/work/shards/shard_0384.list",
+      "intervals": 27,
+      "bases": 951741,
+      "first": "chrY:10399760-10544039",
+      "last": "chrY:11037033-11489031",
+      "weight": 1000951741
+    },
+    {
+      "index": 385,
+      "file": "/mnt/nvme/work/shards/shard_0385.list",
+      "intervals": 5,
+      "bases": 951741,
+      "first": "chrY:11489032-11592902",
+      "last": "chrY:11674124-12493174",
+      "weight": 1000951741
+    },
+    {
+      "index": 386,
+      "file": "/mnt/nvme/work/shards/shard_0386.list",
+      "intervals": 1,
+      "bases": 951741,
+      "first": "chrY:12493175-13444915",
+      "last": "chrY:12493175-13444915",
+      "weight": 1000951741
+    },
+    {
+      "index": 387,
+      "file": "/mnt/nvme/work/shards/shard_0387.list",
+      "intervals": 1,
+      "bases": 951741,
+      "first": "chrY:13444916-14396656",
+      "last": "chrY:13444916-14396656",
+      "weight": 1000951741
+    },
+    {
+      "index": 388,
+      "file": "/mnt/nvme/work/shards/shard_0388.list",
+      "intervals": 1,
+      "bases": 951730,
+      "first": "chrY:14396657-15348386",
+      "last": "chrY:14396657-15348386",
+      "weight": 1000951730
+    },
+    {
+      "index": 389,
+      "file": "/mnt/nvme/work/shards/shard_0389.list",
+      "intervals": 1,
+      "bases": 951734,
+      "first": "chrY:15348387-16300120",
+      "last": "chrY:15348387-16300120",
+      "weight": 1000951734
+    },
+    {
+      "index": 390,
+      "file": "/mnt/nvme/work/shards/shard_0390.list",
+      "intervals": 1,
+      "bases": 951734,
+      "first": "chrY:16300121-17251854",
+      "last": "chrY:16300121-17251854",
+      "weight": 1000951734
+    },
+    {
+      "index": 391,
+      "file": "/mnt/nvme/work/shards/shard_0391.list",
+      "intervals": 1,
+      "bases": 951734,
+      "first": "chrY:17251855-18203588",
+      "last": "chrY:17251855-18203588",
+      "weight": 1000951734
+    },
+    {
+      "index": 392,
+      "file": "/mnt/nvme/work/shards/shard_0392.list",
+      "intervals": 1,
+      "bases": 951734,
+      "first": "chrY:18203589-19155322",
+      "last": "chrY:18203589-19155322",
+      "weight": 1000951734
+    },
+    {
+      "index": 393,
+      "file": "/mnt/nvme/work/shards/shard_0393.list",
+      "intervals": 1,
+      "bases": 951734,
+      "first": "chrY:19155323-20107056",
+      "last": "chrY:19155323-20107056",
+      "weight": 1000951734
+    },
+    {
+      "index": 394,
+      "file": "/mnt/nvme/work/shards/shard_0394.list",
+      "intervals": 2,
+      "bases": 951734,
+      "first": "chrY:20107057-20207793",
+      "last": "chrY:20257794-21108790",
+      "weight": 1000951734
+    },
+    {
+      "index": 395,
+      "file": "/mnt/nvme/work/shards/shard_0395.list",
+      "intervals": 5,
+      "bases": 951734,
+      "first": "chrY:21108791-21739542",
+      "last": "chrY:21805282-22079232",
+      "weight": 1000951734
+    },
+    {
+      "index": 396,
+      "file": "/mnt/nvme/work/shards/shard_0396.list",
+      "intervals": 1,
+      "bases": 951734,
+      "first": "chrY:22079233-23030966",
+      "last": "chrY:22079233-23030966",
+      "weight": 1000951734
+    },
+    {
+      "index": 397,
+      "file": "/mnt/nvme/work/shards/shard_0397.list",
+      "intervals": 1,
+      "bases": 951734,
+      "first": "chrY:23030967-23982700",
+      "last": "chrY:23030967-23982700",
+      "weight": 1000951734
+    },
+    {
+      "index": 398,
+      "file": "/mnt/nvme/work/shards/shard_0398.list",
+      "intervals": 1,
+      "bases": 951734,
+      "first": "chrY:23982701-24934434",
+      "last": "chrY:23982701-24934434",
+      "weight": 1000951734
+    },
+    {
+      "index": 399,
+      "file": "/mnt/nvme/work/shards/shard_0399.list",
+      "intervals": 1,
+      "bases": 951734,
+      "first": "chrY:24934435-25886168",
+      "last": "chrY:24934435-25886168",
+      "weight": 1000951734
+    },
+    {
+      "index": 400,
+      "file": "/mnt/nvme/work/shards/shard_0400.list",
+      "intervals": 3,
+      "bases": 951734,
+      "first": "chrY:25886169-26673214",
+      "last": "chrY:56821510-56887902",
+      "weight": 1000951734
+    }
+  ]
+}

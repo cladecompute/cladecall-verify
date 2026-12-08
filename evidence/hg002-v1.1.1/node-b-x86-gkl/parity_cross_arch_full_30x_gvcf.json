@@ -1,0 +1,132 @@
+{
+  "label_a": "cladecall_v1.1.0_arm64_graviton4_gvcf",
+  "label_b": "cladecall_v1.1.0_x86_64_sapphire_rapids_gvcf",
+  "records_a": 489975011,
+  "records_b": 489975006,
+  "sha256_a": "7e79632133c658aba7f81a75c7b961472a717c130bc4a34680de337ddc986175",
+  "sha256_b": "ad295755af18876084faf4d8f918b443a548b7639cefb32599c5546e62f3f48f",
+  "body_identical": false,
+  "body_diff_lines": 438839154,
+  "body_diff_examples": [
+    {
+      "record_num": 51135858,
+      "a": "chr2\t73912945\t.\tA\t<NON_REF>\t.\t.\tEND=73912946\tGT:DP:GQ:MIN_DP:PL\t0/0:24:69:23:0,69,896",
+      "b": "chr2\t73912945\t.\tA\t<NON_REF>\t.\t.\tEND=73912945\tGT:DP:GQ:MIN_DP:PL\t0/0:26:67:26:0,67,933"
+    },
+    {
+      "record_num": 51135859,
+      "a": "chr2\t73912947\t.\tT\t<NON_REF>\t.\t.\tEND=73912947\tGT:DP:GQ:MIN_DP:PL\t0/0:26:75:26:0,75,1125",
+      "b": "chr2\t73912946\t.\tT\t<NON_REF>\t.\t.\tEND=73912949\tGT:DP:GQ:MIN_DP:PL\t0/0:29:73:27:0,73,1018"
+    },
+    {
+      "record_num": 51135860,
+      "a": "chr2\t73912948\t.\tG\t<NON_REF>\t.\t.\tEND=73912948\tGT:DP:GQ:MIN_DP:PL\t0/0:26:67:26:0,67,954",
+      "b": "chr2\t73912950\t.\tC\t<NON_REF>\t.\t.\tEND=73912952\tGT:DP:GQ:MIN_DP:PL\t0/0:30:87:30:0,87,1305"
+    },
+    {
+      "record_num": 51135861,
+      "a": "chr2\t73912949\t.\tC\t<NON_REF>\t.\t.\tEND=73912966\tGT:DP:GQ:MIN_DP:PL\t0/0:27:72:26:0,72,1008",
+      "b": "chr2\t73912953\t.\tA\t<NON_REF>\t.\t.\tEND=73912953\tGT:DP:GQ:MIN_DP:PL\t0/0:30:79:30:0,79,1137"
+    },
+    {
+      "record_num": 51135862,
+      "a": "chr2\t73912967\t.\tA\t<NON_REF>\t.\t.\tEND=73912980\tGT:DP:GQ:MIN_DP:PL\t0/0:29:81:27:0,81,1063",
+      "b": "chr2\t73912954\t.\tG\t<NON_REF>\t.\t.\tEND=73912956\tGT:DP:GQ:MIN_DP:PL\t0/0:29:81:29:0,81,1115"
+    },
+    {
+      "record_num": 51135863,
+      "a": "chr2\t73912981\t.\tA\t<NON_REF>\t.\t.\tEND=73912981\tGT:DP:GQ:MIN_DP:PL\t0/0:29:78:29:0,78,1170",
+      "b": "chr2\t73912957\t.\tC\t<NON_REF>\t.\t.\tEND=73912957\tGT:DP:GQ:MIN_DP:PL\t0/0:30:77:30:0,77,1066"
+    },
+    {
+      "record_num": 51135864,
+      "a": "chr2\t73912982\t.\tA\t<NON_REF>\t.\t.\tEND=73913002\tGT:DP:GQ:MIN_DP:PL\t0/0:30:81:29:0,81,1124",
+      "b": "chr2\t73912958\t.\tA\t<NON_REF>\t.\t.\tEND=73912966\tGT:DP:GQ:MIN_DP:PL\t0/0:31:81:30:0,81,1043"
+    },
+    {
+      "record_num": 51135865,
+      "a": "chr2\t73913003\t.\tA\t<NON_REF>\t.\t.\tEND=73913008\tGT:DP:GQ:MIN_DP:PL\t0/0:32:90:31:0,90,1350",
+      "b": "chr2\t73912967\t.\tA\t<NON_REF>\t.\t.\tEND=73912969\tGT:DP:GQ:MIN_DP:PL\t0/0:31:90:31:0,90,1350"
+    },
+    {
+      "record_num": 51135866,
+      "a": "chr2\t73913009\t.\tA\t<NON_REF>\t.\t.\tEND=73913020\tGT:DP:GQ:MIN_DP:PL\t0/0:36:99:35:0,99,1485",
+      "b": "chr2\t73912970\t.\tC\t<NON_REF>\t.\t.\tEND=73912970\tGT:DP:GQ:MIN_DP:PL\t0/0:29:87:29:0,87,1127"
+    },
+    {
+      "record_num": 51135867,
+      "a": "chr2\t73913021\t.\tT\t<NON_REF>\t.\t.\tEND=73913021\tGT:DP:GQ:MIN_DP:PL\t0/0:39:96:39:0,96,1440",
+      "b": "chr2\t73912971\t.\tC\t<NON_REF>\t.\t.\tEND=73912979\tGT:DP:GQ:MIN_DP:PL\t0/0:32:90:30:0,90,1154"
+    },
+    {
+      "record_num": 51135868,
+      "a": "chr2\t73913022\t.\tA\tG,<NON_REF>\t595.64\t.\tBaseQRankSum=-0.649;DP=40;ExcessHet=0.0000;MLEAC=1,0;MLEAF=0.500,0.00;MQRankSum=0.000;RAW_MQandDP=144000,40;ReadPosRankSum=-0.871\tGT:AD:DP:GQ:PGT:PID:PL:PS:SB\t0|1:23,16,0:39:99:0|1:73913022_A_G:603,0,896,672,944,1616:73913022:12,11,10,6",
+      "b": "chr2\t73912980\t.\tC\t<NON_REF>\t.\t.\tEND=73912981\tGT:DP:GQ:MIN_DP:PL\t0/0:32:85:32:0,85,1208"
+    },
+    {
+      "record_num": 51135869,
+      "a": "chr2\t73913023\t.\tG\t<NON_REF>\t.\t.\tEND=73913024\tGT:DP:GQ:MIN_DP:PL\t0/0:38:96:38:0,96,1440",
+      "b": "chr2\t73912982\t.\tA\t<NON_REF>\t.\t.\tEND=73912996\tGT:DP:GQ:MIN_DP:PL\t0/0:33:90:31:0,90,1179"
+    },
+    {
+      "record_num": 51135870,
+      "a": "chr2\t73913025\t.\tC\tT,<NON_REF>\t629.64\t.\tBaseQRankSum=0.070;DP=44;ExcessHet=0.0000;MLEAC=1,0;MLEAF=0.500,0.00;MQRankSum=0.000;RAW_MQandDP=158400,44;ReadPosRankSum=-0.958\tGT:AD:DP:GQ:PGT:PID:PL:PS:SB\t0|1:23,17,0:40:99:0|1:73913022_A_G:637,0,905,707,957,1663:73913022:11,12,10,7",
+      "b": "chr2\t73912997\t.\tA\t<NON_REF>\t.\t.\tEND=73912997\tGT:DP:GQ:MIN_DP:PL\t0/0:32:85:32:0,85,1170"
+    },
+    {
+      "record_num": 51135871,
+      "a": "chr2\t73913026\t.\tG\t<NON_REF>\t.\t.\tEND=73913084\tGT:DP:GQ:MIN_DP:PL\t0/0:41:99:38:0,105,1400",
+      "b": "chr2\t73912998\t.\tC\t<NON_REF>\t.\t.\tEND=73913002\tGT:DP:GQ:MIN_DP:PL\t0/0:32:93:32:0,93,1395"
+    },
+    {
+      "record_num": 51135872,
+      "a": "chr2\t73913085\t.\tC\t<NON_REF>\t.\t.\tEND=73913085\tGT:DP:GQ:MIN_DP:PL\t0/0:40:97:40:0,97,1486",
+      "b": "chr2\t73913003\t.\tA\t<NON_REF>\t.\t.\tEND=73913003\tGT:DP:GQ:MIN_DP:PL\t0/0:34:80:34:0,80,1249"
+    },
+    {
+      "record_num": 51135873,
+      "a": "chr2\t73913086\t.\tT\t<NON_REF>\t.\t.\tEND=73913086\tGT:DP:GQ:MIN_DP:PL\t0/0:40:99:40:0,105,1575",
+      "b": "chr2\t73913004\t.\tC\t<NON_REF>\t.\t.\tEND=73913021\tGT:DP:GQ:MIN_DP:PL\t0/0:38:99:34:0,99,1485"
+    },
+    {
+      "record_num": 51135874,
+      "a": "chr2\t73913087\t.\tT\t<NON_REF>\t.\t.\tEND=73913087\tGT:DP:GQ:MIN_DP:PL\t0/0:40:93:40:0,93,1510",
+      "b": "chr2\t73913022\t.\tA\tG,<NON_REF>\t586.64\t.\tBaseQRankSum=-0.392;DP=43;ExcessHet=0.0000;MLEAC=1,0;MLEAF=0.500,0.00;MQRankSum=0.833;RAW_MQandDP=154225,43;ReadPosRankSum=-1.101\tGT:AD:DP:GQ:PGT:PID:PL:PS:SB\t0|1:26,16,0:42:99:0|1:73913022_A_G:594,0,1012,672,1060,1732:73913022:12,14,10,6"
+    },
+    {
+      "record_num": 51135875,
+      "a": "chr2\t73913088\t.\tG\t<NON_REF>\t.\t.\tEND=73913089\tGT:DP:GQ:MIN_DP:PL\t0/0:40:99:40:0,102,1530",
+      "b": "chr2\t73913023\t.\tG\t<NON_REF>\t.\t.\tEND=73913024\tGT:DP:GQ:MIN_DP:PL\t0/0:41:99:40:0,105,1575"
+    },
+    {
+      "record_num": 51135876,
+      "a": "chr2\t73913090\t.\tA\t<NON_REF>\t.\t.\tEND=73913090\tGT:DP:GQ:MIN_DP:PL\t0/0:40:96:40:0,96,1436",
+      "b": "chr2\t73913025\t.\tC\tT,<NON_REF>\t620.64\t.\tBaseQRankSum=0.278;DP=47;ExcessHet=0.0000;MLEAC=1,0;MLEAF=0.500,0.00;MQRankSum=0.856;RAW_MQandDP=168625,47;ReadPosRankSum=-1.168\tGT:AD:DP:GQ:PGT:PID:PL:PS:SB\t0|1:26,17,0:43:99:0|1:73913022_A_G:628,0,1021,707,1072,1778:73913022:11,15,10,7"
+    },
+    {
+      "record_num": 51135877,
+      "a": "chr2\t73913091\t.\tC\t<NON_REF>\t.\t.\tEND=73913091\tGT:DP:GQ:MIN_DP:PL\t0/0:39:87:39:0,87,1424",
+      "b": "chr2\t73913026\t.\tG\t<NON_REF>\t.\t.\tEND=73913083\tGT:DP:GQ:MIN_DP:PL\t0/0:39:99:37:0,99,1400"
+    }
+  ],
+  "header_lines_raw_a": 286,
+  "header_lines_raw_b": 286,
+  "header_lines_structural_a": 284,
+  "header_lines_structural_b": 284,
+  "structural_header_identical": true,
+  "structural_header_diff": [],
+  "raw_header_diff_count": 11,
+  "raw_header_diff_sample": [
+    "--- cladecall_v1.1.0_arm64_graviton4_gvcf",
+    "+++ cladecall_v1.1.0_x86_64_sapphire_rapids_gvcf",
+    "@@ -11,7 +11,7 @@",
+    " ##FORMAT=<ID=PL,Number=G,Type=Integer,Description=\"Normalized, Phred-scaled likelihoods for genotypes as defined in the VCF specification\">",
+    " ##FORMAT=<ID=PS,Number=1,Type=Integer,Description=\"Phasing set (typically the position of the first variant in the set)\">",
+    " ##FORMAT=<ID=SB,Number=4,Type=Integer,Description=\"Per-sample component statistics which comprise the Fisher's Exact Test to detect strand bias.\">",
+    "-##GATKCommandLine=<ID=HaplotypeCaller,CommandLine=\"HaplotypeCaller --native-pair-hmm-threads 1 --emit-ref-confidence GVCF --output /mnt/nvme/out/.gatk-accel-shard-372-0000.vcf.gz --intervals chr1:10001-207666 --intervals chr1:257667-297968 --intervals chr1:347969-535988 --intervals chr1:585989-2702781 --intervals chr1:2746291-11624390 --input /mnt/nvme/work/hg002_noalt.30x.bam --reference /mnt/nvme/ref/GRCh38_no_alt.fasta --create-output-variant-index true --verbosity INFO --use-posteriors-to-calculate-qual false --dont-use-dragstr-priors false --use-new-qual-calculator true --annotate-with-num-discovered-alleles false --heterozygosity 0.001 --indel-heterozygosity 1.25E-4 --heterozygosity-stdev 0.01 --standard-min-confidence-threshold-for-calling 30.0 --max-alternate-alleles 6 --max-genotype-count 1024 --sample-ploidy 2 --num-reference-samples-if-no-call 0 --genotype-assignment-method USE_PLS_TO_ASSIGN --contamination-fraction-to-filter 0.0 --output-mode EMIT_VARIANTS_ONLY --all-site-pls false --flow-likelihood-parallel-threads 0 --flow-likelihood-optimized-comp false --trim-to-haplotype true --exact-matching false --flow-use-t0-tag false --flow-remove-non-single-base-pair-indels false --flow-remove-one-zero-probs false --flow-quantization-bins 121 --flow-fill-empty-bins-value 0.001 --flow-symmetric-indel-probs false --flow-report-insertion-or-deletion false --flow-disallow-probs-larger-than-call false --flow-lump-probs false --flow-retain-max-n-probs-base-format false --flow-probability-scaling-factor 10 --flow-order-cycle-length 4 --keep-boundary-flows false --activeregion-alt-multiplier 1.0 --gvcf-gq-bands 1 --gvcf-gq-bands 2 --gvcf-gq-bands 3 --gvcf-gq-bands 4 --gvcf-gq-bands 5 --gvcf-gq-bands 6 --gvcf-gq-bands 7 --gvcf-gq-bands 8 --gvcf-gq-bands 9 --gvcf-gq-bands 10 --gvcf-gq-bands 11 --gvcf-gq-bands 12 --gvcf-gq-bands 13 --gvcf-gq-bands 14 --gvcf-gq-bands 15 --gvcf-gq-bands 16 --gvcf-gq-bands 17 --gvcf-gq-bands 18 --gvcf-gq-bands 19 --gvcf-gq-bands 20 --gvcf-gq-bands 21 --gvcf-gq-bands 22 --gvcf-gq-bands 23 --gvcf-gq-bands 24 --gvcf-gq-bands 25 --gvcf-gq-bands 26 --gvcf-gq-bands 27 --gvcf-gq-bands 28 --gvcf-gq-bands 29 --gvcf-gq-bands 30 --gvcf-gq-bands 31 --gvcf-gq-bands 32 --gvcf-gq-bands 33 --gvcf-gq-bands 34 --gvcf-gq-bands 35 --gvcf-gq-bands 36 --gvcf-gq-bands 37 --gvcf-gq-bands 38 --gvcf-gq-bands 39 --gvcf-gq-bands 40 --gvcf-gq-bands 41 --gvcf-gq-bands 42 --gvcf-gq-bands 43 --gvcf-gq-bands 44 --gvcf-gq-bands 45 --gvcf-gq-bands 46 --gvcf-gq-bands 47 --gvcf-gq-bands 48 --gvcf-gq-bands 49 --gvcf-gq-bands 50 --gvcf-gq-bands 51 --gvcf-gq-bands 52 --gvcf-gq-bands 53 --gvcf-gq-bands 54 --gvcf-gq-bands 55 --gvcf-gq-bands 56 --gvcf-gq-bands 57 --gvcf-gq-bands 58 --gvcf-gq-bands 59 --gvcf-gq-bands 60 --gvcf-gq-bands 70 --gvcf-gq-bands 80 --gvcf-gq-bands 90 --gvcf-gq-bands 99 --floor-blocks false --indel-size-to-eliminate-in-ref-model 10 --disable-optimizations false --dragen-mode false --dragen-378-concordance-mode false --flow-mode NONE --apply-bqd false --apply-frd false --disable-spanning-event-genotyping false --transform-dragen-mapping-quality false --mapping-quality-threshold-for-genotyping 20 --max-effective-depth-adjustment-for-frd 0 --just-determine-active-regions false --dont-genotype false --do-not-run-physical-phasing false --do-not-correct-overlapping-quality false --use-filtered-reads-for-annotations false --use-flow-aligner-for-stepwise-hc-filtering false --adaptive-pruning false --do-not-recover-dangling-branches false --recover-dangling-heads false --kmer-size 10 --kmer-size 25 --dont-increase-kmer-sizes-for-cycles false --allow-non-unique-kmers-in-ref false --num-pruning-samples 1 --min-dangling-branch-length 4 --recover-all-dangling-branches false --max-num-haplotypes-in-population 128 --min-pruning 2 --adaptive-pruning-initial-error-rate 0.001 --pruning-lod-threshold 2.302585092994046 --pruning-seeding-lod-threshold 9.210340371976184 --max-unpruned-variants 100 --linked-de-bruijn-graph false --disable-artificial-haplotype-recovery false --enable-legacy-graph-cycle-detection false --debug-assembly false --debug-graph-transformations false --capture-assembly-failure-bam false --num-matching-bases-in-dangling-end-to-recover -1 --error-correction-log-odds -Infinity --error-correct-reads false --kmer-length-for-read-error-correction 25 --min-observations-for-kmer-to-be-solid 20 --likelihood-calculation-engine PairHMM --base-quality-score-threshold 18 --dragstr-het-hom-ratio 2 --dont-use-dragstr-pair-hmm-scores false --pair-hmm-gap-continuation-penalty 10 --expected-mismatch-rate-for-read-disqualification 0.02 --pair-hmm-implementation FASTEST_AVAILABLE --dragen-pd-pair-hmm-implementation FASTEST_AVAILABLE --pcr-indel-model CONSERVATIVE --phred-scaled-global-read-mismapping-rate 45 --disable-symmetric-hmm-normalizing false --disable-cap-base-qualities-to-map-quality false --enable-dynamic-read-disqualification-for-genotyping false --dynamic-read-disqualification-threshold 1.0 --native-pair-hmm-use-double-precision false --native-dragen-pd-pair-hmm-threads 8 --native-dragen-pd-pair-avx-level FASTEST_AVAILABLE --native-dragen-pd-pair-memory-limit 1024 --native-dragen-pd-pair-open-mp-settings FASTEST_AVAILABLE --flow-hmm-engine-min-indel-adjust 6 --flow-hmm-engine-flat-insertion-penatly 45 --flow-hmm-engine-flat-deletion-penatly 45 --pileup-detection false --use-pdhmm false --use-pdhmm-overlap-optimization false --make-determined-haps-from-pd-code false --print-pileupcalling-status false --fallback-gga-if-pdhmm-fails true --pileup-detection-enable-indel-pileup-calling false --pileup-detection-active-region-phred-threshold 0.0 --num-artificial-haplotypes-to-add-per-allele 5 --artifical-haplotype-filtering-kmer-size 10 --pileup-detection-snp-alt-threshold 0.1 --pileup-detection-indel-alt-threshold 0.1 --pileup-detection-absolute-alt-depth 0.0 --pileup-detection-snp-adjacent-to-assembled-indel-range 5 --pileup-detection-snp-basequality-filter 12 --pileup-detection-bad-read-tolerance 0.0 --pileup-detection-proper-pair-read-badness true --pileup-detection-edit-distance-read-badness-threshold 0.08 --pileup-detection-chimeric-read-badness true --pileup-detection-template-mean-badness-threshold 0.0 --pileup-detection-template-std-badness-threshold 0.0 --pileup-detection-filter-assembly-alt-bad-read-tolerance 0.0 --pileup-detection-edit-distance-read-badness-for-assembly-filtering-threshold 0.12 --bam-writer-type CALLED_HAPLOTYPES --dont-use-soft-clipped-bases false --override-fragment-softclip-check false --min-base-quality-score 10 --smith-waterman FASTEST_AVAILABLE --max-mnp-distance 0 --force-call-filtered-alleles false --reference-model-deletion-quality 30 --soft-clip-low-quality-ends false --allele-informative-reads-overlap-margin 2 --smith-waterman-dangling-end-match-value 25 --smith-waterman-dangling-end-mismatch-penalty -50 --smith-waterman-dangling-end-gap-open-penalty -110 --smith-waterman-dangling-end-gap-extend-penalty -6 --smith-waterman-haplotype-to-reference-match-value 200 --smith-waterman-haplotype-to-reference-mismatch-penalty -150 --smith-waterman-haplotype-to-reference-gap-open-penalty -260 --smith-waterman-haplotype-to-reference-gap-extend-penalty -11 --smith-waterman-read-to-haplotype-match-value 10 --smith-waterman-read-to-haplotype-mismatch-penalty -15 --smith-waterman-read-to-haplotype-gap-open-penalty -30 --smith-waterman-read-to-haplotype-gap-extend-penalty -5 --flow-assembly-collapse-hmer-size 0 --flow-assembly-collapse-partial-mode false --flow-filter-alleles false --flow-filter-alleles-qual-threshold 30.0 --flow-filter-alleles-sor-threshold 3.0 --flow-filter-lone-alleles false --flow-filter-alleles-debug-graphs false --min-assembly-region-size 50 --max-assembly-region-size 300 --active-probability-threshold 0.002 --max-prob-propagation-distance 50 --force-active false --assembly-region-padding 100 --padding-around-indels 75 --padding-around-snps 20 --padding-around-strs 75 --max-extension-into-assembly-region-padding-legacy 25 --max-reads-per-alignment-start 50 --enable-legacy-assembly-region-trimming false --interval-set-rule UNION --interval-padding 0 --interval-exclusion-padding 0 --interval-merging-rule ALL --read-validation-stringency SILENT --seconds-between-progress-updates 10.0 --disable-sequence-dictionary-validation false --create-output-bam-index true --create-output-bam-md5 false --output-cram-version 3.1 --create-output-variant-md5 false --max-variants-per-shard 0 --lenient false --add-output-sam-program-record true --add-output-vcf-command-line true --cloud-prefetch-buffer 40 --cloud-index-prefetch-buffer -1 --disable-bam-index-caching false --sites-only-vcf-output false --help false --version false --showHidden false --QUIET false --use-jdk-deflater false --use-jdk-inflater false --gcs-max-retries 20 --gcs-project-for-requester-pays  --disable-tool-default-read-filters false --disable-tool-default-annotations false --enable-all-annotations false --minimum-mapping-quality 20 --allow-old-rms-mapping-quality-annotation-data false\",Version=\"0cde69e-SNAPSHOT\",Date=\"December 8, 2026, 4:42:52?AM UTC\">",
+    "+##GATKCommandLine=<ID=HaplotypeCaller,CommandLine=\"HaplotypeCaller --native-pair-hmm-threads 1 --emit-ref-confidence GVCF --output /work/out/.gatk-accel-shard-10-0000.vcf.gz --intervals chr1:10001-207666 --intervals chr1:257667-297968 --intervals chr1:347969-535988 --intervals chr1:585989-2702781 --intervals chr1:2746291-11624390 --input /work/hg002_noalt.30x.bam --reference /work/ref/GRCh38_no_alt.fasta --create-output-variant-index true --verbosity INFO --use-posteriors-to-calculate-qual false --dont-use-dragstr-priors false --use-new-qual-calculator true --annotate-with-num-discovered-alleles false --heterozygosity 0.001 --indel-heterozygosity 1.25E-4 --heterozygosity-stdev 0.01 --standard-min-confidence-threshold-for-calling 30.0 --max-alternate-alleles 6 --max-genotype-count 1024 --sample-ploidy 2 --num-reference-samples-if-no-call 0 --genotype-assignment-method USE_PLS_TO_ASSIGN --contamination-fraction-to-filter 0.0 --output-mode EMIT_VARIANTS_ONLY --all-site-pls false --flow-likelihood-parallel-threads 0 --flow-likelihood-optimized-comp false --trim-to-haplotype true --exact-matching false --flow-use-t0-tag false --flow-remove-non-single-base-pair-indels false --flow-remove-one-zero-probs false --flow-quantization-bins 121 --flow-fill-empty-bins-value 0.001 --flow-symmetric-indel-probs false --flow-report-insertion-or-deletion false --flow-disallow-probs-larger-than-call false --flow-lump-probs false --flow-retain-max-n-probs-base-format false --flow-probability-scaling-factor 10 --flow-order-cycle-length 4 --keep-boundary-flows false --activeregion-alt-multiplier 1.0 --gvcf-gq-bands 1 --gvcf-gq-bands 2 --gvcf-gq-bands 3 --gvcf-gq-bands 4 --gvcf-gq-bands 5 --gvcf-gq-bands 6 --gvcf-gq-bands 7 --gvcf-gq-bands 8 --gvcf-gq-bands 9 --gvcf-gq-bands 10 --gvcf-gq-bands 11 --gvcf-gq-bands 12 --gvcf-gq-bands 13 --gvcf-gq-bands 14 --gvcf-gq-bands 15 --gvcf-gq-bands 16 --gvcf-gq-bands 17 --gvcf-gq-bands 18 --gvcf-gq-bands 19 --gvcf-gq-bands 20 --gvcf-gq-bands 21 --gvcf-gq-bands 22 --gvcf-gq-bands 23 --gvcf-gq-bands 24 --gvcf-gq-bands 25 --gvcf-gq-bands 26 --gvcf-gq-bands 27 --gvcf-gq-bands 28 --gvcf-gq-bands 29 --gvcf-gq-bands 30 --gvcf-gq-bands 31 --gvcf-gq-bands 32 --gvcf-gq-bands 33 --gvcf-gq-bands 34 --gvcf-gq-bands 35 --gvcf-gq-bands 36 --gvcf-gq-bands 37 --gvcf-gq-bands 38 --gvcf-gq-bands 39 --gvcf-gq-bands 40 --gvcf-gq-bands 41 --gvcf-gq-bands 42 --gvcf-gq-bands 43 --gvcf-gq-bands 44 --gvcf-gq-bands 45 --gvcf-gq-bands 46 --gvcf-gq-bands 47 --gvcf-gq-bands 48 --gvcf-gq-bands 49 --gvcf-gq-bands 50 --gvcf-gq-bands 51 --gvcf-gq-bands 52 --gvcf-gq-bands 53 --gvcf-gq-bands 54 --gvcf-gq-bands 55 --gvcf-gq-bands 56 --gvcf-gq-bands 57 --gvcf-gq-bands 58 --gvcf-gq-bands 59 --gvcf-gq-bands 60 --gvcf-gq-bands 70 --gvcf-gq-bands 80 --gvcf-gq-bands 90 --gvcf-gq-bands 99 --floor-blocks false --indel-size-to-eliminate-in-ref-model 10 --disable-optimizations false --dragen-mode false --dragen-378-concordance-mode false --flow-mode NONE --apply-bqd false --apply-frd false --disable-spanning-event-genotyping false --transform-dragen-mapping-quality false --mapping-quality-threshold-for-genotyping 20 --max-effective-depth-adjustment-for-frd 0 --just-determine-active-regions false --dont-genotype false --do-not-run-physical-phasing false --do-not-correct-overlapping-quality false --use-filtered-reads-for-annotations false --use-flow-aligner-for-stepwise-hc-filtering false --adaptive-pruning false --do-not-recover-dangling-branches false --recover-dangling-heads false --kmer-size 10 --kmer-size 25 --dont-increase-kmer-sizes-for-cycles false --allow-non-unique-kmers-in-ref false --num-pruning-samples 1 --min-dangling-branch-length 4 --recover-all-dangling-branches false --max-num-haplotypes-in-population 128 --min-pruning 2 --adaptive-pruning-initial-error-rate 0.001 --pruning-lod-threshold 2.302585092994046 --pruning-seeding-lod-threshold 9.210340371976184 --max-unpruned-variants 100 --linked-de-bruijn-graph false --disable-artificial-haplotype-recovery false --enable-legacy-graph-cycle-detection false --debug-assembly false --debug-graph-transformations false --capture-assembly-failure-bam false --num-matching-bases-in-dangling-end-to-recover -1 --error-correction-log-odds -Infinity --error-correct-reads false --kmer-length-for-read-error-correction 25 --min-observations-for-kmer-to-be-solid 20 --likelihood-calculation-engine PairHMM --base-quality-score-threshold 18 --dragstr-het-hom-ratio 2 --dont-use-dragstr-pair-hmm-scores false --pair-hmm-gap-continuation-penalty 10 --expected-mismatch-rate-for-read-disqualification 0.02 --pair-hmm-implementation FASTEST_AVAILABLE --dragen-pd-pair-hmm-implementation FASTEST_AVAILABLE --pcr-indel-model CONSERVATIVE --phred-scaled-global-read-mismapping-rate 45 --disable-symmetric-hmm-normalizing false --disable-cap-base-qualities-to-map-quality false --enable-dynamic-read-disqualification-for-genotyping false --dynamic-read-disqualification-threshold 1.0 --native-pair-hmm-use-double-precision false --native-dragen-pd-pair-hmm-threads 8 --native-dragen-pd-pair-avx-level FASTEST_AVAILABLE --native-dragen-pd-pair-memory-limit 1024 --native-dragen-pd-pair-open-mp-settings FASTEST_AVAILABLE --flow-hmm-engine-min-indel-adjust 6 --flow-hmm-engine-flat-insertion-penatly 45 --flow-hmm-engine-flat-deletion-penatly 45 --pileup-detection false --use-pdhmm false --use-pdhmm-overlap-optimization false --make-determined-haps-from-pd-code false --print-pileupcalling-status false --fallback-gga-if-pdhmm-fails true --pileup-detection-enable-indel-pileup-calling false --pileup-detection-active-region-phred-threshold 0.0 --num-artificial-haplotypes-to-add-per-allele 5 --artifical-haplotype-filtering-kmer-size 10 --pileup-detection-snp-alt-threshold 0.1 --pileup-detection-indel-alt-threshold 0.1 --pileup-detection-absolute-alt-depth 0.0 --pileup-detection-snp-adjacent-to-assembled-indel-range 5 --pileup-detection-snp-basequality-filter 12 --pileup-detection-bad-read-tolerance 0.0 --pileup-detection-proper-pair-read-badness true --pileup-detection-edit-distance-read-badness-threshold 0.08 --pileup-detection-chimeric-read-badness true --pileup-detection-template-mean-badness-threshold 0.0 --pileup-detection-template-std-badness-threshold 0.0 --pileup-detection-filter-assembly-alt-bad-read-tolerance 0.0 --pileup-detection-edit-distance-read-badness-for-assembly-filtering-threshold 0.12 --bam-writer-type CALLED_HAPLOTYPES --dont-use-soft-clipped-bases false --override-fragment-softclip-check false --min-base-quality-score 10 --smith-waterman FASTEST_AVAILABLE --max-mnp-distance 0 --force-call-filtered-alleles false --reference-model-deletion-quality 30 --soft-clip-low-quality-ends false --allele-informative-reads-overlap-margin 2 --smith-waterman-dangling-end-match-value 25 --smith-waterman-dangling-end-mismatch-penalty -50 --smith-waterman-dangling-end-gap-open-penalty -110 --smith-waterman-dangling-end-gap-extend-penalty -6 --smith-waterman-haplotype-to-reference-match-value 200 --smith-waterman-haplotype-to-reference-mismatch-penalty -150 --smith-waterman-haplotype-to-reference-gap-open-penalty -260 --smith-waterman-haplotype-to-reference-gap-extend-penalty -11 --smith-waterman-read-to-haplotype-match-value 10 --smith-waterman-read-to-haplotype-mismatch-penalty -15 --smith-waterman-read-to-haplotype-gap-open-penalty -30 --smith-waterman-read-to-haplotype-gap-extend-penalty -5 --flow-assembly-collapse-hmer-size 0 --flow-assembly-collapse-partial-mode false --flow-filter-alleles false --flow-filter-alleles-qual-threshold 30.0 --flow-filter-alleles-sor-threshold 3.0 --flow-filter-lone-alleles false --flow-filter-alleles-debug-graphs false --min-assembly-region-size 50 --max-assembly-region-size 300 --active-probability-threshold 0.002 --max-prob-propagation-distance 50 --force-active false --assembly-region-padding 100 --padding-around-indels 75 --padding-around-snps 20 --padding-around-strs 75 --max-extension-into-assembly-region-padding-legacy 25 --max-reads-per-alignment-start 50 --enable-legacy-assembly-region-trimming false --interval-set-rule UNION --interval-padding 0 --interval-exclusion-padding 0 --interval-merging-rule ALL --read-validation-stringency SILENT --seconds-between-progress-updates 10.0 --disable-sequence-dictionary-validation false --create-output-bam-index true --create-output-bam-md5 false --output-cram-version 3.1 --create-output-variant-md5 false --max-variants-per-shard 0 --lenient false --add-output-sam-program-record true --add-output-vcf-command-line true --cloud-prefetch-buffer 40 --cloud-index-prefetch-buffer -1 --disable-bam-index-caching false --sites-only-vcf-output false --help false --version false --showHidden false --QUIET false --use-jdk-deflater false --use-jdk-inflater false --gcs-max-retries 20 --gcs-project-for-requester-pays  --disable-tool-default-read-filters false --disable-tool-default-annotations false --enable-all-annotations false --minimum-mapping-quality 20 --allow-old-rms-mapping-quality-annotation-data false\",Version=\"0cde69e-SNAPSHOT\",Date=\"December 8, 2026, 6:48:16?AM UTC\">",
+    " ##GVCFBlock0-1=minGQ=0(inclusive),maxGQ=1(exclusive)",
+    " ##GVCFBlock1-2=minGQ=1(inclusive),maxGQ=2(exclusive)",
+    " ##GVCFBlock10-11=minGQ=10(inclusive),maxGQ=11(exclusive)"
+  ]
+}
