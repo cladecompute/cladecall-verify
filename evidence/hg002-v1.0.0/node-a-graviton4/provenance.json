@@ -1,0 +1,26 @@
+{
+  "node": "node-a-graviton4",
+  "generated_utc": "2026-12-07T21:04:07Z",
+  "ec2": {
+    "instance_type": "c8gd.16xlarge",
+    "az": "us-east-1c",
+    "instance_id": "i-0a76c1727f22924bd",
+    "lifecycle": "on-demand"
+  },
+  "uname": "Linux ip-172-31-24-32 7.0.0-1021-aws #22~24.04.1-Ubuntu SMP PREEMPT Wed Dec  2 14:44:05 UTC 2026 aarch64 aarch64 aarch64 GNU/Linux",
+  "os_release": "PRETTY_NAME=\"Ubuntu 24.04.5 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"24.04\"\nVERSION=\"24.04.5 LTS (Noble Numbat)\"\nVERSION_CODENAME=noble\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=noble\nLOGO=ubuntu-logo",
+  "cpus": 64,
+  "cladecall_image_digest": "668100850015.dkr.ecr.us-east-1.amazonaws.com/cladecall@sha256:5279c8693517bc2e6e762b01eb031540d81d303fa7fac0143a09762275875441",
+  "broad_gatk_4_5_0_0_jar_sha256": "7c5505c9ada6a49075635031ff488cf277b1266de57eeffb95a5a30ce0cd39b9",
+  "happy_eval_version": "happy-eval 0.2.4",
+  "input_sha256": {
+    "Homo_sapiens_assembly38.fasta": "93157a161863464c9435062fd67c173fdaf99cb8b32f1455018361387ffa5564",
+    "wgs_calling_regions.hg38.interval_list": "6b240928c5b367a0fcfceb4fe04a0ca8847026e6cdfbea44ae9342bed24bc7cc",
+    "HG002_R1.fastq.gz": "e6ea1b8d986f876b93c1b10bfb9db4e4f438a1958d3b9806bef8e7dc5831d6e2",
+    "HG002_R2.fastq.gz": "00cefb7e778dcbd44b39ffacb21bcb16ec75e3e35464496031fea9280c26a255",
+    "hg002_v4.2.1.vcf.gz": "adb4d4a50048aa13353a06b84fcfcbca09a5d17525efaa4cea44f8822e81175c",
+    "hg002_v4.2.1.bed": "fba9a57c36ec88e5d14ea3e259c8866c7935f4998d3ec0fa2d6c3962da5b5575",
+    "hg002_cmrg_v1.00.vcf.gz": "80f18efa283d953cfc615d30dd01b1ff80debcc46f52042b942da783acd48da2",
+    "hg002_cmrg_v1.00.bed": "dc77803bb474802fd3213d2f3649076dc14675d3b3c0ae3284036be09d2813f7"
+  }
+}

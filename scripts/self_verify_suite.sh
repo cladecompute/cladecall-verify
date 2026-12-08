@@ -92,8 +92,16 @@ if [[ -n "$LICENSE_FILE" ]]; then
   DOCKER_LIC_ARGS=(-v "$LIC_ABS:/etc/gatk-accel/eval.lic:ro" -e "GATK_ACCEL_LICENSE_FILE=/etc/gatk-accel/eval.lic")
 fi
 
-echo "[1/5] Running air-gapped container self-test (--network=none)..."
+echo "[1/5] Running air-gapped container self-test & license hygiene check (--network=none)..."
 docker run --rm --network=none "${DOCKER_LIC_ARGS[@]}" "$IMAGE" gatk-accel --self-test
+docker run --rm --network=none "$IMAGE" bash -euo pipefail -c '
+  if command -v bwa >/dev/null 2>&1; then
+    echo "FAIL: GPLv3 bwa binary unexpectedly present in PATH" >&2
+    exit 1
+  fi
+  test -s /opt/gatk-accel/THIRD_PARTY_LICENSES.txt
+  echo "  PASS: --network=none isolated, zero GPLv3 bwa binary, THIRD_PARTY_LICENSES.txt verified."
+'
 
 # 2. Obtain official unmodified Broad Institute GATK 4.5.0.0 JAR if not provided
 if [[ -z "$STOCK_JAR" ]]; then
@@ -139,7 +147,8 @@ if [[ $GIAB_MODE -eq 1 ]]; then
     GIAB_BAM_URL="https://giab.s3.amazonaws.com/data/AshkenazimTrio/HG002_NA24385_son/NIST_HiSeq_HG002_Homogeneity-10953946/NHGRI_Illumina300X_AJtrio_novoalign_bams/HG002.GRCh38.60x.1.bam"
     docker run --rm -v "$DATA_DIR:/data" "$IMAGE" \
       bash -euo pipefail -c "
-        samtools view -@ $THREADS -s 42.5 -b '$GIAB_BAM_URL' '$GIAB_REGION' -o '/data/$(basename "$BAM30")'
+        samtools view -@ $THREADS -s 42.5 -u '$GIAB_BAM_URL' '$GIAB_REGION' \
+          | samtools addreplacerg -@ $THREADS -r \$'@RG\tID:HG002\tSM:HG002\tPL:ILLUMINA' -o '/data/$(basename "$BAM30")' -
         samtools index -@ $THREADS '/data/$(basename "$BAM30")'
       "
   fi
@@ -172,7 +181,7 @@ for BAM_IN in "${BAMS[@]}"; do
   STOCK_OUT="$OUT_DIR/${SAMPLE_ID}.stock.${EXT}"
   ACCEL_OUT="$OUT_DIR/${SAMPLE_ID}.accel.${EXT}"
 
-  COMMON_FLAGS=(-R "/ref/$REF_BASE" -I "/bam/$BAM_BASE" -ERC "$ERC_MODE" --native-pair-hmm-threads "$THREADS")
+  COMMON_FLAGS=(-R "/ref/$REF_BASE" -I "/bam/$BAM_BASE" -ERC "$ERC_MODE")
   if [[ -n "$INTERVALS" ]]; then
     COMMON_FLAGS+=(-L "$INTERVALS")
   fi
@@ -189,7 +198,7 @@ for BAM_IN in "${BAMS[@]}"; do
     -v "$STOCK_JAR:/opt/broad-stock.jar:ro" \
     "$IMAGE" \
     java -Xmx8g -jar /opt/broad-stock.jar HaplotypeCaller \
-      "${COMMON_FLAGS[@]}" -O "/out/$(basename "$STOCK_OUT")" \
+      "${COMMON_FLAGS[@]}" --native-pair-hmm-threads "$THREADS" -O "/out/$(basename "$STOCK_OUT")" \
     >"$WORK_DIR/${SAMPLE_ID}.stock.log" 2>&1
   T1=$(python3 -c 'import time; print(time.monotonic())')
   STOCK_SEC=$(python3 -c "print(f'{$T1 - $T0:.2f}')")
@@ -202,6 +211,7 @@ for BAM_IN in "${BAMS[@]}"; do
     -v "$BAM_DIR:/bam:ro" \
     -v "$OUT_DIR:/out" \
     -e "GATK_ACCEL_HEAP=8g" \
+    -e "GATK_ACCEL_THREADS=$THREADS" \
     "$IMAGE" \
     gatk-accel HaplotypeCaller \
       "${COMMON_FLAGS[@]}" -O "/out/$(basename "$ACCEL_OUT")" \
@@ -232,15 +242,31 @@ with gzip.open(sys.argv[1], "rt", encoding="utf-8") as f:
 print(h.hexdigest(), n)
 PY
 )
+  # Verify structural VCF '#' header parity (excluding volatile CLI/date/path metadata lines)
+  HEADER_OK=$(python3 - "$STOCK_OUT" "$ACCEL_OUT" <<'PY'
+import gzip, re, sys
+vol = re.compile(r"^##(GATKCommandLine|fileDate|source|reference=)")
+def hdrs(p):
+    out = []
+    with gzip.open(p, "rt", encoding="utf-8") as f:
+        for line in f:
+            if not line.startswith("#"): break
+            s = line.rstrip("\r\n")
+            if not vol.match(s):
+                out.append(s)
+    return out
+print("true" if hdrs(sys.argv[1]) == hdrs(sys.argv[2]) else "false")
+PY
+)
   SPEEDUP=$(python3 -c "print(f'{float($STOCK_SEC)/max(float($ACCEL_SEC),0.01):.2f}')")
   IDENTICAL="false"
-  if [[ "$S_SHA" == "$A_SHA" && "$S_RECS" == "$A_RECS" ]]; then
+  if [[ "$S_SHA" == "$A_SHA" && "$S_RECS" == "$A_RECS" && "$HEADER_OK" == "true" ]]; then
     IDENTICAL="true"
-    echo "  PASS: 100.000% SHA-256 IDENTICAL | records=$A_RECS | stock=${STOCK_SEC}s | accel=${ACCEL_SEC}s (${SPEEDUP}x)"
+    echo "  PASS: 100.000% SHA-256 IDENTICAL (records=$A_RECS, structural headers identical) | stock=${STOCK_SEC}s | accel=${ACCEL_SEC}s (${SPEEDUP}x)"
     echo "        SHA-256: $A_SHA"
   else
     ALL_PASSED=0
-    echo "  FAIL: SHA-256 MISMATCH on $SAMPLE_ID!" >&2
+    echo "  FAIL: Parity mismatch on $SAMPLE_ID (header_ok=$HEADER_OK)!" >&2
     echo "        stock ($S_RECS): $S_SHA" >&2
     echo "        accel ($A_RECS): $A_SHA" >&2
   fi

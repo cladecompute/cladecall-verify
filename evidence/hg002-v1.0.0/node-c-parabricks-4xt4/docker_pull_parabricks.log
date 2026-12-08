@@ -1,0 +1,46 @@
+4.8.0-1: Pulling from nvidia/clara/clara-parabricks
+d6834b4a794c: Pulling fs layer
+c1c84df0f326: Pulling fs layer
+7dae2b5d0f41: Pulling fs layer
+b46ae2c8e36c: Pulling fs layer
+dd4c2bb40852: Pulling fs layer
+f0f7492d0210: Pulling fs layer
+827d9e77f095: Pulling fs layer
+ed5b0c7bf088: Pulling fs layer
+dac67130570e: Pulling fs layer
+acfe907ea6c2: Pulling fs layer
+0019859428d6: Pulling fs layer
+84591e6cd9ca: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+567c7fbff46c: Pulling fs layer
+b46ae2c8e36c: Download complete
+dd4c2bb40852: Download complete
+f0f7492d0210: Download complete
+d6834b4a794c: Download complete
+7dae2b5d0f41: Download complete
+ed5b0c7bf088: Download complete
+c1c84df0f326: Download complete
+dac67130570e: Download complete
+acfe907ea6c2: Download complete
+827d9e77f095: Download complete
+d6834b4a794c: Pull complete
+dd4c2bb40852: Pull complete
+4f4fb700ef54: Download complete
+dac67130570e: Pull complete
+0019859428d6: Download complete
+84591e6cd9ca: Download complete
+0019859428d6: Pull complete
+b46ae2c8e36c: Pull complete
+7dae2b5d0f41: Pull complete
+ed5b0c7bf088: Pull complete
+4f4fb700ef54: Pull complete
+f0f7492d0210: Pull complete
+c1c84df0f326: Pull complete
+84591e6cd9ca: Pull complete
+567c7fbff46c: Download complete
+567c7fbff46c: Pull complete
+acfe907ea6c2: Pull complete
+827d9e77f095: Pull complete
+Digest: sha256:44206e2b522e87370c1107c774f52c5859af9b8f3408aa7232de4bbe3c24953c
+Status: Downloaded newer image for nvcr.io/nvidia/clara/clara-parabricks:4.8.0-1
+nvcr.io/nvidia/clara/clara-parabricks:4.8.0-1

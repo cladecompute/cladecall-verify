@@ -1,0 +1,41 @@
+=== gatk-accel-pro Enterprise Self-Test & Air-Gap Diagnostic ===
+Host Arch      : x86_64 (64 vCPUs)
+Host RAM       : 123.8 GB
+Java Runtime   : openjdk version "21.0.13.1" 2026-11-17 LTS
+Native Engine  : /opt/gatk-accel/libgatk_native_assembly.so (1.6M)
+GATK JAR       : /opt/gatk-accel/gatk-accel.jar (423M)
+Tool bwa-mem3  : OK (0.18.0)
+Tool dupblaster: OK (dupblaster 0.3.1)
+Tool mako      : OK (mako 0.1.9 (rev cd06480))
+Tool samtools  : OK (samtools 1.19.2)
+Tool bcftools  : OK (bcftools 1.19)
+Tool minimap2  : OK (2.26-r1175)
+Tool pigz      : OK (pigz 2.8)
+License Notices: OK (/opt/gatk-accel/THIRD_PARTY_LICENSES.txt)
+=== AWS Marketplace Entitlement ===
+=== Verifying Offline Ed25519 License & Native JNI Load ===
+ERROR StatusConsoleListener Could not determine local host name
+ java.net.UnknownHostException: 9f578f3a8ab0: 9f578f3a8ab0: Temporary failure in name resolution
+	at java.base/java.net.InetAddress.getLocalHost(Unknown Source)
+	at org.apache.logging.log4j.core.util.NetUtils.getLocalHostname(NetUtils.java:56)
+	at org.apache.logging.log4j.core.LoggerContext.lambda$setConfiguration$0(LoggerContext.java:615)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(Unknown Source)
+	at org.apache.logging.log4j.core.LoggerContext.setConfiguration(LoggerContext.java:615)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:694)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:711)
+	at org.apache.logging.log4j.core.LoggerContext.start(LoggerContext.java:253)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:155)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:47)
+	at org.apache.logging.log4j.LogManager.getContext(LogManager.java:196)
+	at org.apache.logging.log4j.LogManager.getLogger(LogManager.java:599)
+	at org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCallerScatterMain.<clinit>(HaplotypeCallerScatterMain.java:62)
+	at org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCallerFastMain.main(HaplotypeCallerFastMain.java:20)
+Caused by: java.net.UnknownHostException: 9f578f3a8ab0: Temporary failure in name resolution
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Unknown Source)
+	at java.base/java.net.InetAddress$PlatformResolver.lookupByName(Unknown Source)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(Unknown Source)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(Unknown Source)
+	at java.base/java.net.InetAddress.getAllByName0(Unknown Source)
+	... 14 more
+gatk-accel-pro license: VALID | id=ENT-20261207-7d60 | org=Clade Systems LLC Internal Verification | tier=enterprise | expires=2027-01-06 (30d remaining) | max_cores=512 | source=file:/etc/gatk-accel/eval.lic

@@ -1,0 +1,82 @@
+Please visit https://docs.nvidia.com/clara/#parabricks for detailed documentation
+
+[Parabricks Options Mesg]: haplotypecaller auto-configuration: 1 stream(s)/GPU (auto-enabled --htvc-low-memory (device
+below 18000 MiB default requirement); min device memory 15360 MiB, num_gpus=4, partition=False; caps mem=1 perf=1)
+[PB Info 2026-Dec-07 22:02:07] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 22:02:07] ||                 Parabricks accelerated Genomics Pipeline                 ||
+[PB Info 2026-Dec-07 22:02:07] ||                              Version 4.8.0-1                             ||
+[PB Info 2026-Dec-07 22:02:07] ||                         GPU-GATK4 HaplotypeCaller                        ||
+[PB Info 2026-Dec-07 22:02:07] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 22:02:21] 0 /mnt/nvme/out/parabricks.bam/mnt/nvme/out/parabricks_turnkey.vcf.gz
+[PB Info 2026-Dec-07 22:02:21] Multi-stream: 4 GPU(s) x 1 stream(s)/GPU = 4 pipeline(s)
+[PB Info 2026-Dec-07 22:02:21] ProgressMeter -	Current-Locus	Elapsed-Minutes	Regions-Processed	Regions/Minute
+[PB Info 2026-Dec-07 22:02:31] chr1:40329601	0.2	236313	1417878
+[PB Info 2026-Dec-07 22:02:41] chr1:85056001	0.3	488515	1465545
+[PB Info 2026-Dec-07 22:02:51] chr1:122520001	0.5	718596	1437192
+[PB Info 2026-Dec-07 22:03:01] chr1:124238401	0.7	794232	1191348
+[PB Info 2026-Dec-07 22:03:11] chr1:125179201	0.8	805319	966382
+[PB Info 2026-Dec-07 22:03:21] chr1:150979201	1.0	898753	898752
+[PB Info 2026-Dec-07 22:03:31] chr1:218116801	1.2	1143073	979776
+[PB Info 2026-Dec-07 22:03:41] chr2:12859201	1.3	1392905	1044678
+[PB Info 2026-Dec-07 22:03:51] chr2:53328001	1.5	1623126	1082084
+[PB Info 2026-Dec-07 22:04:01] chr2:91881601	1.7	1846559	1107935
+[PB Info 2026-Dec-07 22:04:11] chr2:136296001	1.8	2075561	1132124
+[PB Info 2026-Dec-07 22:04:21] chr2:174009601	2.0	2286537	1143267
+[PB Info 2026-Dec-07 22:04:31] chr2:210000001	2.2	2491948	1150129
+[PB Info 2026-Dec-07 22:04:41] chr3:6638401	2.3	2718567	1165100
+[PB Info 2026-Dec-07 22:04:51] chr3:44889601	2.5	2936743	1174697
+[PB Info 2026-Dec-07 22:05:01] chr3:83049601	2.7	3157422	1184033
+[PB Info 2026-Dec-07 22:05:11] chr3:120672001	2.8	3372870	1190424
+[PB Info 2026-Dec-07 22:05:21] chr3:160353601	3.0	3595338	1198445
+[PB Info 2026-Dec-07 22:05:31] chr4:2188801	3.2	3817476	1205517
+[PB Info 2026-Dec-07 22:05:41] chr4:42292801	3.3	4052817	1215845
+[PB Info 2026-Dec-07 22:05:51] chr4:49651201	3.5	4164122	1189749
+[PB Info 2026-Dec-07 22:06:01] chr4:117696001	3.7	4545569	1239699
+[PB Info 2026-Dec-07 22:06:11] chr4:184963201	3.8	4910845	1281090
+[PB Info 2026-Dec-07 22:06:21] chr5:32140801	4.0	5212180	1303045
+[PB Info 2026-Dec-07 22:06:31] chr5:102988801	4.2	5535213	1328450
+[PB Info 2026-Dec-07 22:06:41] chr5:170529601	4.3	5914350	1364850
+[PB Info 2026-Dec-07 22:06:51] chr6:56568001	4.5	6287152	1397144
+[PB Info 2026-Dec-07 22:07:01] chr6:121113601	4.7	6651026	1425219
+[PB Info 2026-Dec-07 22:07:11] chr7:21038401	4.8	6993309	1446891
+[PB Info 2026-Dec-07 22:07:21] chr7:72254401	5.0	7344816	1468963
+[PB Info 2026-Dec-07 22:07:31] chr7:140097601	5.2	7724895	1495140
+[PB Info 2026-Dec-07 22:07:41] chr8:43080001	5.3	8091300	1517118
+[PB Info 2026-Dec-07 22:07:51] chr8:110884801	5.5	8455696	1537399
+[PB Info 2026-Dec-07 22:08:01] chr9:33585601	5.7	8820932	1556635
+[PB Info 2026-Dec-07 22:08:11] chr9:103747201	5.8	9156424	1569672
+[PB Info 2026-Dec-07 22:08:21] chr10:28161601	6.0	9518285	1586380
+[PB Info 2026-Dec-07 22:08:31] chr10:42067201	6.2	9672309	1568482
+[PB Info 2026-Dec-07 22:08:41] chr10:118416001	6.3	10038271	1584990
+[PB Info 2026-Dec-07 22:08:51] chr11:41472001	6.5	10382588	1597320
+[PB Info 2026-Dec-07 22:09:01] chr11:106454401	6.7	10762192	1614328
+[PB Info 2026-Dec-07 22:09:11] chr12:37238401	6.8	11124209	1627933
+[PB Info 2026-Dec-07 22:09:21] chr12:98371201	7.0	11485500	1640785
+[PB Info 2026-Dec-07 22:09:31] chr13:22872001	7.2	11751748	1639778
+[PB Info 2026-Dec-07 22:09:41] chr13:84888001	7.3	12098883	1649847
+[PB Info 2026-Dec-07 22:09:51] chr14:46708801	7.5	12432982	1657730
+[PB Info 2026-Dec-07 22:10:01] chr15:24835201	7.7	12803254	1669989
+[PB Info 2026-Dec-07 22:10:11] chr15:90633601	7.8	13163013	1680384
+[PB Info 2026-Dec-07 22:10:21] chr16:27110401	8.0	13400198	1675024
+[PB Info 2026-Dec-07 22:10:31] chr16:34588801	8.2	13438089	1645480
+[PB Info 2026-Dec-07 22:10:41] chr16:46387201	8.3	13551725	1626207
+[PB Info 2026-Dec-07 22:10:51] chr17:26601601	8.5	13845681	1628903
+[PB Info 2026-Dec-07 22:11:01] chr18:105601	8.7	14151028	1632810
+[PB Info 2026-Dec-07 22:11:11] chr18:59726401	8.8	14484677	1639774
+[PB Info 2026-Dec-07 22:11:21] chr19:45705601	9.0	14848225	1649802
+[PB Info 2026-Dec-07 22:11:31] chr20:29107201	9.2	15091307	1646324
+[PB Info 2026-Dec-07 22:11:41] chr20:36849601	9.3	15239099	1632760
+[PB Info 2026-Dec-07 22:11:51] chr21:10454401	9.5	15365061	1617374
+[PB Info 2026-Dec-07 22:12:01] chr22:21604801	9.7	15590402	1612800
+[PB Info 2026-Dec-07 22:12:11] chrX:61142401	9.8	15976938	1624773
+[PB Info 2026-Dec-07 22:12:21] chrX:146889601	10.0	16377750	1637775
+[PB Info 2026-Dec-07 22:12:31] Total time taken: 610.715747
+[PB Info 2026-Dec-07 22:12:31] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 22:12:31] ||        Program:                         GPU-GATK4 HaplotypeCaller        ||
+[PB Info 2026-Dec-07 22:12:31] ||        Version:                                           4.8.0-1        ||
+[PB Info 2026-Dec-07 22:12:31] ||        Start Time:                       Mon Dec  7 22:02:07 2026        ||
+[PB Info 2026-Dec-07 22:12:31] ||        End Time:                         Mon Dec  7 22:12:31 2026        ||
+[PB Info 2026-Dec-07 22:12:31] ||        Total Time:                          10 minutes 24 seconds        ||
+[PB Info 2026-Dec-07 22:12:31] ------------------------------------------------------------------------------
+/usr/local/parabricks/binaries/bin/htvc /mnt/nvme/ref/Homo_sapiens_assembly38.fasta /mnt/nvme/out/parabricks.bam 4 -o /mnt/nvme/out/parabricks_turnkey.vcf.gz -nt 5 --runStreamsPerGPU 1 -L /mnt/nvme/ref/wgs_calling_regions.hg38.interval_list --low-memory
+Variant caller done, total time: 10.4 min

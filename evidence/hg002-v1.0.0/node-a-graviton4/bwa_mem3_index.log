@@ -1,0 +1,11 @@
+[bwa_index] --max-memory = 117.3 GiB (auto: 123.5 GiB detected less a reserve, cgroup-aware)
+[bwa_index] -t = 64 (auto: detected cores, cgroup-aware)
+[bwa_index] Pack FASTA... 9.58 sec
+* Entering FMI_search
+[libsais_build] N=6434693834 threads=64 (user-requested=64)
+[libsais_build] estimate ~71.9 GiB (budget 117.3 GiB)
+[libsais_build] phase 0 (doubled-pac + count) 0.85s
+[libsais_build] phase 1 (unpack 6434693835 bases) 0.12s
+[libsais_build] phase 2 (libsais_gsa) 68.30s
+[libsais_build] phase 3 (streaming FM-index write) 7.66s, sentinel_index=2736215060; total 76.93s
+Total time taken: 86.7907

@@ -1,0 +1,325 @@
+Please visit https://docs.nvidia.com/clara/#parabricks for detailed documentation
+
+[Parabricks Options Mesg]: Checking argument compatibility
+[Parabricks Options Mesg]: Auto mode: Setting --bwa-nstreams and device memory parameters automatically based on
+available GPU memory. These settings are optimized for the GRCh38 reference genome and may need manual adjustment for
+other references or optimal performance. For manual configuration guidance, see the fq2bam documentation.
+[Parabricks Options Mesg]: Set --bwa-options="-K #" to produce compatible pair-ended results with previous versions of
+fq2bam or BWA MEM.
+[Parabricks Options Mesg]: Read group created for /mnt/nvme/fastq/HG002_R1.fastq.gz and
+/mnt/nvme/fastq/HG002_R2.fastq.gz
+[Parabricks Options Mesg]: @RG\tID:HG002.1\tLB:HG002\tPL:ILLUMINA\tSM:HG002\tPU:HG002.1
+[Parabricks Options Mesg]: Using --low-memory sets the number of streams in bwa mem to 1.
+[PB Info 2026-Dec-07 20:55:50] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 20:55:50] ||                 Parabricks accelerated Genomics Pipeline                 ||
+[PB Info 2026-Dec-07 20:55:50] ||                              Version 4.8.0-1                             ||
+[PB Info 2026-Dec-07 20:55:50] ||                      GPU-PBBWA mem, Sorting Phase-I                      ||
+[PB Info 2026-Dec-07 20:55:50] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 20:55:50] Mode = pair-ended-gpu
+[PB Info 2026-Dec-07 20:55:50] Processing reads filtered between: 1 <= L <= 480 base pairs
+[PB Info 2026-Dec-07 20:55:50] Running with 4 GPU(s), using 1 stream(s) per device with 64 group(s) of 1 CPU worker thread(s)
+[PB Info 2026-Dec-07 20:56:00] # 40  0  0  0  0   0 pool:  0 0 bases/GPU/minute: 0.0 
+[PB Info 2026-Dec-07 20:56:10] # 40  0  3  0  0   0 pool:  3 252604697 bases/GPU/minute: 378907045.5 
+[PB Info 2026-Dec-07 20:56:20] # 40  0  2  0  0   0 pool:  1 650961920 bases/GPU/minute: 597535834.5 
+[PB Info 2026-Dec-07 20:56:30] # 40  0  2  0  0   0 pool:  2 1078462315 bases/GPU/minute: 641250592.5 
+[PB Info 2026-Dec-07 20:56:40] # 40  0  3  0  0   0 pool:  3 1515684251 bases/GPU/minute: 655832904.0 
+[PB Info 2026-Dec-07 20:56:50] # 40  0  2  0  0   0 pool:  3 1962619671 bases/GPU/minute: 670403130.0 
+[PB Info 2026-Dec-07 20:57:00] # 40  0  1  0  0   0 pool:  3 2390119461 bases/GPU/minute: 641249685.0 
+[PB Info 2026-Dec-07 20:57:10] # 40  0  2  0  0   0 pool:  2 2817613091 bases/GPU/minute: 641240445.0 
+[PB Info 2026-Dec-07 20:57:20] # 40  0  3  0  0   0 pool:  2 3245117808 bases/GPU/minute: 641257075.5 
+[PB Info 2026-Dec-07 20:57:30] # 40  0  2  0  0   0 pool:  3 3692062569 bases/GPU/minute: 670417141.5 
+[PB Info 2026-Dec-07 20:57:40] # 40  0  3  0  0   0 pool:  2 4138976822 bases/GPU/minute: 670371379.5 
+[PB Info 2026-Dec-07 20:57:50] # 40  0  2  0  0   0 pool:  3 4576198486 bases/GPU/minute: 655832496.0 
+[PB Info 2026-Dec-07 20:58:00] # 40  0  3  0  0   0 pool:  4 5003690408 bases/GPU/minute: 641237883.0 
+[PB Info 2026-Dec-07 20:58:10] # 40  0  2  0  0   0 pool:  5 5431194233 bases/GPU/minute: 641255737.5 
+[PB Info 2026-Dec-07 20:58:20] # 40  0  3  0  0   0 pool:  4 5858716079 bases/GPU/minute: 641282769.0 
+[PB Info 2026-Dec-07 20:58:30] # 40  0  1  0  0   0 pool:  3 6286233655 bases/GPU/minute: 641276364.0 
+[PB Info 2026-Dec-07 20:58:40] # 40  0  3  0  0   0 pool:  4 6723456383 bases/GPU/minute: 655834092.0 
+[PB Info 2026-Dec-07 20:58:50] # 40  0  3  0  0   0 pool:  4 7170407553 bases/GPU/minute: 670426755.0 
+[PB Info 2026-Dec-07 20:59:00] # 40  0  3  0  0   0 pool:  4 7588217359 bases/GPU/minute: 626714709.0 
+[PB Info 2026-Dec-07 20:59:10] # 40  0  3  0  0   0 pool:  4 8025462620 bases/GPU/minute: 655867891.5 
+[PB Info 2026-Dec-07 20:59:20] # 40  0  2  0  0   0 pool:  2 8452983931 bases/GPU/minute: 641281966.5 
+[PB Info 2026-Dec-07 20:59:30] # 40  0  3  0  0   0 pool:  4 8880502842 bases/GPU/minute: 641278366.5 
+[PB Info 2026-Dec-07 20:59:40] # 40  0  2  0  0   0 pool:  4 9327459591 bases/GPU/minute: 670435123.5 
+[PB Info 2026-Dec-07 20:59:50] # 40  0  3  0  0   0 pool:  3 9745265312 bases/GPU/minute: 626708581.5 
+[PB Info 2026-Dec-07 21:00:00] # 40  0  3  0  0   0 pool:  3 10192204544 bases/GPU/minute: 670408848.0 
+[PB Info 2026-Dec-07 21:00:10] # 40  0  4  0  0   0 pool:  3 10610005156 bases/GPU/minute: 626700918.0 
+[PB Info 2026-Dec-07 21:00:20] # 40  0  3  0  0   0 pool:  2 11037528287 bases/GPU/minute: 641284696.5 
+[PB Info 2026-Dec-07 21:00:30] # 40  0  3  0  0   0 pool:  2 11445638415 bases/GPU/minute: 612165192.0 
+[PB Info 2026-Dec-07 21:00:40] # 40  0  4  0  0   0 pool:  3 11882878061 bases/GPU/minute: 655859469.0 
+[PB Info 2026-Dec-07 21:00:50] # 40  0  4  0  0   0 pool:  2 12310403211 bases/GPU/minute: 641287725.0 
+[PB Info 2026-Dec-07 21:01:00] # 40  0  3  0  0   0 pool:  3 12737922311 bases/GPU/minute: 641278650.0 
+[PB Info 2026-Dec-07 21:01:10] # 40  0  4  0  0   0 pool:  3 13165443180 bases/GPU/minute: 641281303.5 
+[PB Info 2026-Dec-07 21:01:20] # 40  0  4  0  0   0 pool:  3 13592985168 bases/GPU/minute: 641312982.0 
+[PB Info 2026-Dec-07 21:01:30] # 40  0  4  0  0   0 pool:  2 14020507441 bases/GPU/minute: 641283409.5 
+[PB Info 2026-Dec-07 21:01:40] # 40  0  4  0  0   0 pool:  3 14457696421 bases/GPU/minute: 655783470.0 
+[PB Info 2026-Dec-07 21:01:50] # 40  0  4  0  0   0 pool:  2 14904614139 bases/GPU/minute: 670376577.0 
+[PB Info 2026-Dec-07 21:02:00] # 40  0  4  0  0   0 pool:  3 15351533652 bases/GPU/minute: 670379269.5 
+[PB Info 2026-Dec-07 21:02:10] # 40  0  2  0  0   0 pool:  4 15769308255 bases/GPU/minute: 626661904.5 
+[PB Info 2026-Dec-07 21:02:20] # 40  0  4  0  0   0 pool:  3 16216214955 bases/GPU/minute: 670360050.0 
+[PB Info 2026-Dec-07 21:02:30] # 40  0  4  0  0   0 pool:  4 16653439125 bases/GPU/minute: 655836255.0 
+[PB Info 2026-Dec-07 21:02:40] # 40  0  3  0  0   0 pool:  4 17080975735 bases/GPU/minute: 641304915.0 
+[PB Info 2026-Dec-07 21:02:50] # 40  0  4  0  0   0 pool:  4 17518219751 bases/GPU/minute: 655866024.0 
+[PB Info 2026-Dec-07 21:03:00] # 40  0  3  0  0   0 pool:  4 17936014396 bases/GPU/minute: 626691967.5 
+[PB Info 2026-Dec-07 21:03:10] # 40  0  3  0  0   0 pool:  4 18383002415 bases/GPU/minute: 670482028.5 
+[PB Info 2026-Dec-07 21:03:20] # 40  0  4  0  0   0 pool:  4 18810533118 bases/GPU/minute: 641296054.5 
+[PB Info 2026-Dec-07 21:03:30] # 40  0  4  0  0   0 pool:  4 19238045324 bases/GPU/minute: 641268309.0 
+[PB Info 2026-Dec-07 21:03:40] # 40  0  2  0  0   0 pool:  3 19655845836 bases/GPU/minute: 626700768.0 
+[PB Info 2026-Dec-07 21:03:50] # 40  0  4  0  0   0 pool:  2 20073628520 bases/GPU/minute: 626674026.0 
+[PB Info 2026-Dec-07 21:04:00] # 40  0  4  0  0   0 pool:  2 20491408084 bases/GPU/minute: 626669346.0 
+[PB Info 2026-Dec-07 21:04:10] # 40  0  4  0  0   0 pool:  4 20928644763 bases/GPU/minute: 655855018.5 
+[PB Info 2026-Dec-07 21:04:20] # 40  0  2  0  0   0 pool:  3 21346430422 bases/GPU/minute: 626678488.5 
+[PB Info 2026-Dec-07 21:04:30] # 40  0  4  0  0   0 pool:  2 21754505794 bases/GPU/minute: 612113058.0 
+[PB Info 2026-Dec-07 21:04:40] # 40  0  3  0  0   0 pool:  4 22220893659 bases/GPU/minute: 699581797.5 
+[PB Info 2026-Dec-07 21:04:50] # 40  0  4  0  0   0 pool:  4 22648422654 bases/GPU/minute: 641293492.5 
+[PB Info 2026-Dec-07 21:05:00] # 40  0  4  0  0   0 pool:  3 23085652841 bases/GPU/minute: 655845280.5 
+[PB Info 2026-Dec-07 21:05:10] # 40  0  4  0  0   0 pool:  3 23522896559 bases/GPU/minute: 655865577.0 
+[PB Info 2026-Dec-07 21:05:20] # 40  0  3  0  0   0 pool:  4 23960143889 bases/GPU/minute: 655870995.0 
+[PB Info 2026-Dec-07 21:05:30] # 40  0  2  0  0   0 pool:  4 24387642208 bases/GPU/minute: 641247478.5 
+[PB Info 2026-Dec-07 21:05:40] # 40  0  4  0  0   0 pool:  4 24824828807 bases/GPU/minute: 655779898.5 
+[PB Info 2026-Dec-07 21:05:50] # 40  0  4  0  0   0 pool:  4 25291150652 bases/GPU/minute: 699482767.5 
+[PB Info 2026-Dec-07 21:06:00] # 40  0  4  0  0   0 pool:  4 25728329465 bases/GPU/minute: 655768219.5 
+[PB Info 2026-Dec-07 21:06:10] # 40  0  1  0  0   0 pool:  4 26155807729 bases/GPU/minute: 641217396.0 
+[PB Info 2026-Dec-07 21:06:20] # 40  0  3  0  0   0 pool:  4 26583262508 bases/GPU/minute: 641182168.5 
+[PB Info 2026-Dec-07 21:06:30] # 40  0  3  0  0   0 pool:  3 27030152076 bases/GPU/minute: 670334352.0 
+[PB Info 2026-Dec-07 21:06:40] # 40  0  4  0  0   0 pool:  3 27467317589 bases/GPU/minute: 655748269.5 
+[PB Info 2026-Dec-07 21:06:50] # 40  0  3  0  0   0 pool:  3 27894812201 bases/GPU/minute: 641241918.0 
+[PB Info 2026-Dec-07 21:07:00] # 40  0  4  0  0   0 pool:  4 28331980548 bases/GPU/minute: 655752520.5 
+[PB Info 2026-Dec-07 21:07:10] # 40  0  4  0  0   0 pool:  4 28778860265 bases/GPU/minute: 670319575.5 
+[PB Info 2026-Dec-07 21:07:20] # 40  0  4  0  0   0 pool:  3 29216028561 bases/GPU/minute: 655752444.0 
+[PB Info 2026-Dec-07 21:07:30] # 40  0  3  0  0   0 pool:  3 29643493076 bases/GPU/minute: 641196772.5 
+[PB Info 2026-Dec-07 21:07:40] # 40  0  4  0  0   0 pool:  3 30080655923 bases/GPU/minute: 655744270.5 
+[PB Info 2026-Dec-07 21:07:50] # 40  0  4  0  0   0 pool:  3 30508095245 bases/GPU/minute: 641158983.0 
+[PB Info 2026-Dec-07 21:08:00] # 40  0  4  0  0   0 pool:  3 30925834233 bases/GPU/minute: 626608482.0 
+[PB Info 2026-Dec-07 21:08:10] # 40  0  3  0  0   0 pool:  2 31363012636 bases/GPU/minute: 655767604.5 
+[PB Info 2026-Dec-07 21:08:20] # 40  0  3  0  0   0 pool:  3 31809916000 bases/GPU/minute: 670355046.0 
+[PB Info 2026-Dec-07 21:08:30] # 40  0  4  0  0   0 pool:  4 32237383136 bases/GPU/minute: 641200704.0 
+[PB Info 2026-Dec-07 21:08:40] # 40  0  2  0  0   0 pool:  4 32674567830 bases/GPU/minute: 655777041.0 
+[PB Info 2026-Dec-07 21:08:50] # 40  0  3  0  0   0 pool:  4 33102053444 bases/GPU/minute: 641228421.0 
+[PB Info 2026-Dec-07 21:09:00] # 40  0  3  0  0   0 pool:  4 33548945315 bases/GPU/minute: 670337806.5 
+[PB Info 2026-Dec-07 21:09:10] # 40  0  3  0  0   0 pool:  4 33976411706 bases/GPU/minute: 641199586.5 
+[PB Info 2026-Dec-07 21:09:20] # 40  0  3  0  0   0 pool:  4 34413593313 bases/GPU/minute: 655772410.5 
+[PB Info 2026-Dec-07 21:09:30] # 40  0  3  0  0   0 pool:  4 34841066271 bases/GPU/minute: 641209437.0 
+[PB Info 2026-Dec-07 21:09:40] # 40  0  2  0  0   0 pool:  4 35278241025 bases/GPU/minute: 655762131.0 
+[PB Info 2026-Dec-07 21:09:50] # 40  0  4  0  0   0 pool:  4 35715410678 bases/GPU/minute: 655754479.5 
+[PB Info 2026-Dec-07 21:10:00] # 40  0  3  0  0   0 pool:  4 36142858279 bases/GPU/minute: 641171401.5 
+[PB Info 2026-Dec-07 21:10:10] # 39  0  4  0  0   0 pool:  3 36570318835 bases/GPU/minute: 641190834.0 
+[PB Info 2026-Dec-07 21:10:20] # 40  0  4  0  0   0 pool:  1 36997762482 bases/GPU/minute: 641165470.5 
+[PB Info 2026-Dec-07 21:10:30] # 40  0  4  0  0   0 pool:  2 37434943904 bases/GPU/minute: 655772133.0 
+[PB Info 2026-Dec-07 21:10:40] # 40  0  3  0  0   0 pool:  4 37872132089 bases/GPU/minute: 655782277.5 
+[PB Info 2026-Dec-07 21:10:50] # 40  0  2  0  0   0 pool:  4 38289871877 bases/GPU/minute: 626609682.0 
+[PB Info 2026-Dec-07 21:11:00] # 40  0  4  0  0   0 pool:  4 38727044757 bases/GPU/minute: 655759320.0 
+[PB Info 2026-Dec-07 21:11:10] # 40  0  4  0  0   0 pool:  2 39164242288 bases/GPU/minute: 655796296.5 
+[PB Info 2026-Dec-07 21:11:20] # 40  0  3  0  0   0 pool:  3 39611149762 bases/GPU/minute: 670361211.0 
+[PB Info 2026-Dec-07 21:11:30] # 40  0  4  0  0   0 pool:  4 40058061361 bases/GPU/minute: 670367398.5 
+[PB Info 2026-Dec-07 21:11:40] # 40  0  4  0  0   0 pool:  2 40485535312 bases/GPU/minute: 641210926.5 
+[PB Info 2026-Dec-07 21:11:50] # 40  0  3  0  0   0 pool:  3 40932427504 bases/GPU/minute: 670338288.0 
+[PB Info 2026-Dec-07 21:12:00] # 40  0  4  0  0   0 pool:  4 41379322562 bases/GPU/minute: 670342587.0 
+[PB Info 2026-Dec-07 21:12:10] # 40  0  3  0  0   0 pool:  3 41816521167 bases/GPU/minute: 655797907.5 
+[PB Info 2026-Dec-07 21:12:20] # 40  0  3  0  0   0 pool:  4 42263417980 bases/GPU/minute: 670345219.5 
+[PB Info 2026-Dec-07 21:12:30] # 40  0  4  0  0   0 pool:  4 42700595732 bases/GPU/minute: 655766628.0 
+[PB Info 2026-Dec-07 21:12:40] # 40  0  4  0  0   0 pool:  2 43137757553 bases/GPU/minute: 655742731.5 
+[PB Info 2026-Dec-07 21:12:50] # 40  0  3  0  0   0 pool:  4 43584645795 bases/GPU/minute: 670332363.0 
+[PB Info 2026-Dec-07 21:13:00] # 40  0  4  0  0   0 pool:  4 44031531570 bases/GPU/minute: 670328662.5 
+[PB Info 2026-Dec-07 21:13:10] # 40  0  3  0  0   0 pool:  4 44468692700 bases/GPU/minute: 655741695.0 
+[PB Info 2026-Dec-07 21:13:20] # 40  0  4  0  0   0 pool:  2 44886445099 bases/GPU/minute: 626628598.5 
+[PB Info 2026-Dec-07 21:13:30] # 40  0  3  0  0   0 pool:  4 45333347269 bases/GPU/minute: 670353255.0 
+[PB Info 2026-Dec-07 21:13:40] # 40  0  4  0  0   0 pool:  3 45770529400 bases/GPU/minute: 655773196.5 
+[PB Info 2026-Dec-07 21:13:50] # 40  0  3  0  0   0 pool:  2 46198007418 bases/GPU/minute: 641217027.0 
+[PB Info 2026-Dec-07 21:14:00] # 40  0  4  0  0   0 pool:  3 46635205338 bases/GPU/minute: 655796880.0 
+[PB Info 2026-Dec-07 21:14:10] # 40  0  3  0  0   0 pool:  4 47091832604 bases/GPU/minute: 684940899.0 
+[PB Info 2026-Dec-07 21:14:20] # 40  0  4  0  0   0 pool:  3 47519311592 bases/GPU/minute: 641218482.0 
+[PB Info 2026-Dec-07 21:14:30] # 40  0  2  0  0   0 pool:  4 47966221807 bases/GPU/minute: 670365322.5 
+[PB Info 2026-Dec-07 21:14:40] # 40  0  2  0  0   0 pool:  4 48393703667 bases/GPU/minute: 641222790.0 
+[PB Info 2026-Dec-07 21:14:50] # 40  0  4  0  0   0 pool:  4 48830887850 bases/GPU/minute: 655776274.5 
+[PB Info 2026-Dec-07 21:15:00] # 40  0  4  0  0   0 pool:  1 49268067112 bases/GPU/minute: 655768893.0 
+[PB Info 2026-Dec-07 21:15:10] # 40  0  3  0  0   0 pool:  4 49724666957 bases/GPU/minute: 684899767.5 
+[PB Info 2026-Dec-07 21:15:20] # 40  0  4  0  0   0 pool:  4 50152138515 bases/GPU/minute: 641207337.0 
+[PB Info 2026-Dec-07 21:15:30] # 40  0  3  0  0   0 pool:  4 50579602280 bases/GPU/minute: 641195647.5 
+[PB Info 2026-Dec-07 21:15:40] # 40  0  3  0  0   0 pool:  4 51016786600 bases/GPU/minute: 655776480.0 
+[PB Info 2026-Dec-07 21:15:50] # 40  0  2  0  0   0 pool:  3 51434540844 bases/GPU/minute: 626631366.0 
+[PB Info 2026-Dec-07 21:16:00] # 40  0  4  0  0   0 pool:  3 51881453424 bases/GPU/minute: 670368870.0 
+[PB Info 2026-Dec-07 21:16:10] # 40  0  4  0  0   0 pool:  3 52328348933 bases/GPU/minute: 670343263.5 
+[PB Info 2026-Dec-07 21:16:20] # 40  0  3  0  0   0 pool:  4 52765529333 bases/GPU/minute: 655770600.0 
+[PB Info 2026-Dec-07 21:16:30] # 40  0  4  0  0   0 pool:  3 53193003074 bases/GPU/minute: 641210611.5 
+[PB Info 2026-Dec-07 21:16:40] # 40  0  4  0  0   0 pool:  2 53639896784 bases/GPU/minute: 670340565.0 
+[PB Info 2026-Dec-07 21:16:50] # 40  0  3  0  0   0 pool:  2 54077063802 bases/GPU/minute: 655750527.0 
+[PB Info 2026-Dec-07 21:17:00] # 40  0  3  0  0   0 pool:  3 54523956658 bases/GPU/minute: 670339284.0 
+[PB Info 2026-Dec-07 21:17:10] # 40  0  2  0  0   0 pool:  3 54941714265 bases/GPU/minute: 626636410.5 
+[PB Info 2026-Dec-07 21:17:20] # 40  0  3  0  0   0 pool:  4 55388591286 bases/GPU/minute: 670315531.5 
+[PB Info 2026-Dec-07 21:17:30] # 40  0  4  0  0   0 pool:  3 55835476138 bases/GPU/minute: 670327278.0 
+[PB Info 2026-Dec-07 21:17:40] # 40  0  4  0  0   0 pool:  3 56282365013 bases/GPU/minute: 670333312.5 
+[PB Info 2026-Dec-07 21:17:50] # 40  0  3  0  0   0 pool:  4 56719552386 bases/GPU/minute: 655781059.5 
+[PB Info 2026-Dec-07 21:18:00] # 40  0  4  0  0   0 pool:  4 57156732619 bases/GPU/minute: 655770349.5 
+[PB Info 2026-Dec-07 21:18:10] # 40  0  4  0  0   0 pool:  3 57584180203 bases/GPU/minute: 641171376.0 
+[PB Info 2026-Dec-07 21:18:20] # 40  0  4  0  0   0 pool:  4 58021352223 bases/GPU/minute: 655758030.0 
+[PB Info 2026-Dec-07 21:18:30] # 40  0  4  0  0   0 pool:  4 58439094896 bases/GPU/minute: 626614009.5 
+[PB Info 2026-Dec-07 21:18:40] # 40  0  3  0  0   0 pool:  4 58885997563 bases/GPU/minute: 670354000.5 
+[PB Info 2026-Dec-07 21:18:50] # 40  0  4  0  0   0 pool:  3 59313463919 bases/GPU/minute: 641199534.0 
+[PB Info 2026-Dec-07 21:19:00] # 40  0  3  0  0   0 pool:  3 59760360684 bases/GPU/minute: 670345147.5 
+[PB Info 2026-Dec-07 21:19:10] # 40  0  2  0  0   0 pool:  4 60197554187 bases/GPU/minute: 655790254.5 
+[PB Info 2026-Dec-07 21:19:20] # 40  0  4  0  0   0 pool:  2 60625040864 bases/GPU/minute: 641230015.5 
+[PB Info 2026-Dec-07 21:19:30] # 40  0  4  0  0   0 pool:  2 61062213074 bases/GPU/minute: 655758315.0 
+[PB Info 2026-Dec-07 21:19:40] # 40  0  4  0  0   0 pool:  3 61499383264 bases/GPU/minute: 655755285.0 
+[PB Info 2026-Dec-07 21:19:50] # 40  0  4  0  0   0 pool:  3 61946296203 bases/GPU/minute: 670369408.5 
+[PB Info 2026-Dec-07 21:20:00] # 40  0  2  0  0   0 pool:  4 62354345987 bases/GPU/minute: 612074676.0 
+[PB Info 2026-Dec-07 21:20:10] # 40  0  4  0  0   0 pool:  4 62810962536 bases/GPU/minute: 684924823.5 
+[PB Info 2026-Dec-07 21:20:20] # 40  0  4  0  0   0 pool:  2 63238416882 bases/GPU/minute: 641181519.0 
+[PB Info 2026-Dec-07 21:20:30] # 40  0  4  0  0   0 pool:  4 63695021394 bases/GPU/minute: 684906768.0 
+[PB Info 2026-Dec-07 21:20:40] # 40  0  3  0  0   0 pool:  4 64122492331 bases/GPU/minute: 641206405.5 
+[PB Info 2026-Dec-07 21:20:50] # 40  0  4  0  0   0 pool:  4 64559654241 bases/GPU/minute: 655742865.0 
+[PB Info 2026-Dec-07 21:21:00] # 40  0  4  0  0   0 pool:  3 64977406799 bases/GPU/minute: 626628837.0 
+[PB Info 2026-Dec-07 21:21:10] # 40  0  4  0  0   0 pool:  2 65404856948 bases/GPU/minute: 641175223.5 
+[PB Info 2026-Dec-07 21:21:20] # 40  0  4  0  0   0 pool:  2 65842053890 bases/GPU/minute: 655795413.0 
+[PB Info 2026-Dec-07 21:21:30] # 40  0  4  0  0   0 pool:  3 66298686620 bases/GPU/minute: 684949095.0 
+[PB Info 2026-Dec-07 21:21:40] # 40  0  3  0  0   0 pool:  4 66755326039 bases/GPU/minute: 684959128.5 
+[PB Info 2026-Dec-07 21:21:50] # 40  0  4  0  0   0 pool:  4 67192530968 bases/GPU/minute: 655807393.5 
+[PB Info 2026-Dec-07 21:22:00] # 40  0  4  0  0   0 pool:  4 67629735423 bases/GPU/minute: 655806682.5 
+[PB Info 2026-Dec-07 21:22:10] # 40  0  4  0  0   0 pool:  4 68076649477 bases/GPU/minute: 670371081.0 
+[PB Info 2026-Dec-07 21:22:20] # 40  0  4  0  0   0 pool:  3 68513840255 bases/GPU/minute: 655786167.0 
+[PB Info 2026-Dec-07 21:22:30] # 40  0  3  0  0   0 pool:  4 68970484142 bases/GPU/minute: 684965830.5 
+[PB Info 2026-Dec-07 21:22:40] # 40  0  4  0  0   0 pool:  4 69407687825 bases/GPU/minute: 655805524.5 
+[PB Info 2026-Dec-07 21:22:50] # 40  0  4  0  0   0 pool:  4 69854591665 bases/GPU/minute: 670355760.0 
+[PB Info 2026-Dec-07 21:23:00] # 40  0  3  0  0   0 pool:  3 70291772944 bases/GPU/minute: 655771918.5 
+[PB Info 2026-Dec-07 21:23:10] # 40  0  4  0  0   0 pool:  3 70738662743 bases/GPU/minute: 670334698.5 
+[PB Info 2026-Dec-07 21:23:20] # 40  0  3  0  0   0 pool:  3 71185564543 bases/GPU/minute: 670352700.0 
+[PB Info 2026-Dec-07 21:23:30] # 40  0  3  0  0   0 pool:  1 71613033521 bases/GPU/minute: 641203467.0 
+[PB Info 2026-Dec-07 21:23:40] # 40  0  4  0  0   0 pool:  2 72040498024 bases/GPU/minute: 641196754.5 
+[PB Info 2026-Dec-07 21:23:50] # 40  0  4  0  0   0 pool:  2 72477678649 bases/GPU/minute: 655770937.5 
+[PB Info 2026-Dec-07 21:24:00] # 40  0  4  0  0   0 pool:  4 72924597042 bases/GPU/minute: 670377589.5 
+[PB Info 2026-Dec-07 21:24:10] # 40  0  3  0  0   0 pool:  3 73381219426 bases/GPU/minute: 684933576.0 
+[PB Info 2026-Dec-07 21:24:20] # 40  0  2  0  0   0 pool:  3 73818417025 bases/GPU/minute: 655796398.5 
+[PB Info 2026-Dec-07 21:24:30] # 40  0  4  0  0   0 pool:  3 74255637523 bases/GPU/minute: 655830747.0 
+[PB Info 2026-Dec-07 21:24:40] # 40  0  4  0  0   0 pool:  2 74702561821 bases/GPU/minute: 670386447.0 
+[PB Info 2026-Dec-07 21:24:50] # 40  0  2  0  0   0 pool:  3 75139759415 bases/GPU/minute: 655796391.0 
+[PB Info 2026-Dec-07 21:25:00] # 40  0  4  0  0   0 pool:  2 75576946207 bases/GPU/minute: 655780188.0 
+[PB Info 2026-Dec-07 21:25:10] # 40  0  3  0  0   0 pool:  4 76033580604 bases/GPU/minute: 684951595.5 
+[PB Info 2026-Dec-07 21:25:20] # 40  0  4  0  0   0 pool:  3 76461070396 bases/GPU/minute: 641234688.0 
+[PB Info 2026-Dec-07 21:25:30] # 40  0  4  0  0   0 pool:  4 76917686436 bases/GPU/minute: 684924060.0 
+[PB Info 2026-Dec-07 21:25:40] # 40  0  3  0  0   0 pool:  4 77364600159 bases/GPU/minute: 670370584.5 
+[PB Info 2026-Dec-07 21:25:50] # 40  0  3  0  0   0 pool:  3 77792081093 bases/GPU/minute: 641221401.0 
+[PB Info 2026-Dec-07 21:26:00] # 40  0  4  0  0   0 pool:  2 78239001560 bases/GPU/minute: 670380700.5 
+[PB Info 2026-Dec-07 21:26:10] # 40  0  4  0  0   0 pool:  4 78676187014 bases/GPU/minute: 655778181.0 
+[PB Info 2026-Dec-07 21:26:20] # 40  0  4  0  0   0 pool:  4 79103649208 bases/GPU/minute: 641193291.0 
+[PB Info 2026-Dec-07 21:26:30] # 40  0  4  0  0   0 pool:  3 79540833490 bases/GPU/minute: 655776423.0 
+[PB Info 2026-Dec-07 21:26:40] # 40  0  3  0  0   0 pool:  4 80016889461 bases/GPU/minute: 714083956.5 
+[PB Info 2026-Dec-07 21:26:50] # 40  0  4  0  0   0 pool:  3 80492976190 bases/GPU/minute: 714130093.5 
+[PB Info 2026-Dec-07 21:27:00] # 40  0  4  0  0   0 pool:  4 80988480528 bases/GPU/minute: 743256507.0 
+[PB Info 2026-Dec-07 21:27:10] # 40  0  4  0  0   0 pool:  3 81454868857 bases/GPU/minute: 699582493.5 
+[PB Info 2026-Dec-07 21:27:20] # 40  0  3  0  0   0 pool:  4 81930951750 bases/GPU/minute: 714124339.5 
+[PB Info 2026-Dec-07 21:27:30] # 40  0  3  0  0   0 pool:  4 82426450673 bases/GPU/minute: 743248384.5 
+[PB Info 2026-Dec-07 21:27:40] # 40  0  3  0  0   0 pool:  4 82931671051 bases/GPU/minute: 757830567.0 
+[PB Info 2026-Dec-07 21:27:50] # 40  0  4  0  0   0 pool:  4 83407789954 bases/GPU/minute: 714178354.5 
+[PB Info 2026-Dec-07 21:28:00] # 40  0  3  0  0   0 pool:  4 83903287617 bases/GPU/minute: 743246494.5 
+[PB Info 2026-Dec-07 21:28:10] # 40  0  3  0  0   0 pool:  4 84389122892 bases/GPU/minute: 728752912.5 
+[PB Info 2026-Dec-07 21:28:20] # 40  0  4  0  0   0 pool:  4 84855534270 bases/GPU/minute: 699617067.0 
+[PB Info 2026-Dec-07 21:28:30] # 40  0  4  0  0   0 pool:  2 85321947768 bases/GPU/minute: 699620247.0 
+[PB Info 2026-Dec-07 21:28:40] # 40  0  4  0  0   0 pool:  2 85798051675 bases/GPU/minute: 714155860.5 
+[PB Info 2026-Dec-07 21:28:50] # 40  0  3  0  0   0 pool:  3 86283883778 bases/GPU/minute: 728748154.5 
+[PB Info 2026-Dec-07 21:29:00] # 40  0  4  0  0   0 pool:  2 86769703963 bases/GPU/minute: 728730277.5 
+[PB Info 2026-Dec-07 21:29:10] # 40  0  4  0  0   0 pool:  2 87245862297 bases/GPU/minute: 714237501.0 
+[PB Info 2026-Dec-07 21:29:20] # 40  0  3  0  0   0 pool:  4 87712268619 bases/GPU/minute: 699609483.0 
+[PB Info 2026-Dec-07 21:29:30] # 40  0  4  0  0   0 pool:  2 88198108350 bases/GPU/minute: 728759596.5 
+[PB Info 2026-Dec-07 21:29:40] # 40  0  2  0  0   0 pool:  4 88674258026 bases/GPU/minute: 714224514.0 
+[PB Info 2026-Dec-07 21:29:50] # 40  0  4  0  0   0 pool:  2 89160037728 bases/GPU/minute: 728669553.0 
+[PB Info 2026-Dec-07 21:30:00] # 40  0  3  0  0   0 pool:  2 89645813584 bases/GPU/minute: 728663784.0 
+[PB Info 2026-Dec-07 21:30:10] # 40  0  3  0  0   0 pool:  4 90150998031 bases/GPU/minute: 757776670.5 
+[PB Info 2026-Dec-07 21:30:20] # 40  0  3  0  0   0 pool:  3 90627071166 bases/GPU/minute: 714109702.5 
+[PB Info 2026-Dec-07 21:30:30] # 40  0  3  0  0   0 pool:  3 91093514983 bases/GPU/minute: 699665725.5 
+[PB Info 2026-Dec-07 21:30:40] # 40  0  4  0  0   0 pool:  4 91579385703 bases/GPU/minute: 728806080.0 
+[PB Info 2026-Dec-07 21:30:50] # 40  0  4  0  0   0 pool:  4 92065238877 bases/GPU/minute: 728779761.0 
+[PB Info 2026-Dec-07 21:31:00] # 40  0  3  0  0   0 pool:  4 92551037336 bases/GPU/minute: 728697688.5 
+[PB Info 2026-Dec-07 21:31:10] # 40  0  4  0  0   0 pool:  3 93017415688 bases/GPU/minute: 699567528.0 
+[PB Info 2026-Dec-07 21:31:20] # 40  0  4  0  0   0 pool:  3 93512935662 bases/GPU/minute: 743279961.0 
+[PB Info 2026-Dec-07 21:31:30] # 40  0  3  0  0   0 pool:  4 93989021923 bases/GPU/minute: 714129391.5 
+[PB Info 2026-Dec-07 21:31:40] # 40  0  4  0  0   0 pool:  4 94465158991 bases/GPU/minute: 714205602.0 
+[PB Info 2026-Dec-07 21:31:50] # 40  0  4  0  0   0 pool:  3 94941295898 bases/GPU/minute: 714205360.5 
+[PB Info 2026-Dec-07 21:32:00] # 40  0  2  0  0   0 pool:  4 95427130051 bases/GPU/minute: 728751229.5 
+[PB Info 2026-Dec-07 21:32:10] # 40  0  4  0  0   0 pool:  4 95903176262 bases/GPU/minute: 714069316.5 
+[PB Info 2026-Dec-07 21:32:20] # 40  0  3  0  0   0 pool:  4 96408398430 bases/GPU/minute: 757833252.0 
+[PB Info 2026-Dec-07 21:32:30] # 40  0  4  0  0   0 pool:  3 96903855614 bases/GPU/minute: 743185776.0 
+[PB Info 2026-Dec-07 21:32:40] # 40  0  4  0  0   0 pool:  4 97389618598 bases/GPU/minute: 728644476.0 
+[PB Info 2026-Dec-07 21:32:50] # 40  0  3  0  0   0 pool:  2 97875371524 bases/GPU/minute: 728629389.0 
+[PB Info 2026-Dec-07 21:33:00] # 40  0  3  0  0   0 pool:  3 98390292110 bases/GPU/minute: 772380879.0 
+[PB Info 2026-Dec-07 21:33:10] # 40  0  4  0  0   0 pool:  4 98866318615 bases/GPU/minute: 714039757.5 
+[PB Info 2026-Dec-07 21:33:20] # 40  0  4  0  0   0 pool:  3 99332615101 bases/GPU/minute: 699444729.0 
+[PB Info 2026-Dec-07 21:33:30] # 40  0  4  0  0   0 pool:  4 99798955981 bases/GPU/minute: 699511320.0 
+[PB Info 2026-Dec-07 21:33:40] # 40  0  4  0  0   0 pool:  3 100304118113 bases/GPU/minute: 757743198.0 
+[PB Info 2026-Dec-07 21:33:46] Time spent reading: 121.833396 seconds
+[PB Info 2026-Dec-07 21:33:50] # 14  0  4  0  0   0 pool: 29 100789864756 bases/GPU/minute: 728619964.5 
+[PB Info 2026-Dec-07 21:34:00] Rate stats (based on sampling every 10 seconds):
+	min rate: 0.0 bases/GPU/minute
+	max rate: 772380879.0 bases/GPU/minute
+	avg rate: 663091215.5 bases/GPU/minute
+[PB Info 2026-Dec-07 21:34:00] Time spent monitoring (multiple of 10): 2290.029
+[PB Info 2026-Dec-07 21:34:01] bwalib run finished in 2287.642 seconds
+[PB Info 2026-Dec-07 21:34:01] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 21:34:01] ||        Program:                    GPU-PBBWA mem, Sorting Phase-I        ||
+[PB Info 2026-Dec-07 21:34:01] ||        Version:                                           4.8.0-1        ||
+[PB Info 2026-Dec-07 21:34:01] ||        Start Time:                       Mon Dec  7 20:55:50 2026        ||
+[PB Info 2026-Dec-07 21:34:01] ||        End Time:                         Mon Dec  7 21:34:01 2026        ||
+[PB Info 2026-Dec-07 21:34:01] ||        Total Time:                          38 minutes 11 seconds        ||
+[PB Info 2026-Dec-07 21:34:01] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 21:34:05] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 21:34:05] ||                 Parabricks accelerated Genomics Pipeline                 ||
+[PB Info 2026-Dec-07 21:34:05] ||                              Version 4.8.0-1                             ||
+[PB Info 2026-Dec-07 21:34:05] ||                             Sorting Phase-II                             ||
+[PB Info 2026-Dec-07 21:34:05] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 21:34:05] progressMeter - Percentage
+[PB Info 2026-Dec-07 21:34:05] 0.0
+[PB Info 2026-Dec-07 21:34:10] 7.1
+[PB Info 2026-Dec-07 21:34:15] 14.6
+[PB Info 2026-Dec-07 21:34:20] 22.3
+[PB Info 2026-Dec-07 21:34:25] 30.4
+[PB Info 2026-Dec-07 21:34:30] 38.6
+[PB Info 2026-Dec-07 21:34:35] 47.0
+[PB Info 2026-Dec-07 21:34:40] 55.9
+[PB Info 2026-Dec-07 21:34:45] 64.5
+[PB Info 2026-Dec-07 21:34:50] 74.3
+[PB Info 2026-Dec-07 21:34:55] 82.9
+[PB Info 2026-Dec-07 21:35:00] 95.4
+[PB Info 2026-Dec-07 21:35:05] 99.9
+[PB Info 2026-Dec-07 21:35:10] Sorting and Marking: 65.002 seconds
+[PB Info 2026-Dec-07 21:35:10] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 21:35:10] ||        Program:                                  Sorting Phase-II        ||
+[PB Info 2026-Dec-07 21:35:10] ||        Version:                                           4.8.0-1        ||
+[PB Info 2026-Dec-07 21:35:10] ||        Start Time:                       Mon Dec  7 21:34:05 2026        ||
+[PB Info 2026-Dec-07 21:35:10] ||        End Time:                         Mon Dec  7 21:35:10 2026        ||
+[PB Info 2026-Dec-07 21:35:10] ||        Total Time:                             1 minute 5 seconds        ||
+[PB Info 2026-Dec-07 21:35:10] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 21:35:13] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 21:35:13] ||                 Parabricks accelerated Genomics Pipeline                 ||
+[PB Info 2026-Dec-07 21:35:13] ||                              Version 4.8.0-1                             ||
+[PB Info 2026-Dec-07 21:35:13] ||                         Marking Duplicates, BQSR                         ||
+[PB Info 2026-Dec-07 21:35:13] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 21:35:13] Using PBBinBamFile for BAM writing
+[PB Info 2026-Dec-07 21:35:13] progressMeter -	Percentage
+[PB Info 2026-Dec-07 21:35:23] 3.5
+[PB Info 2026-Dec-07 21:35:33] 7.0
+[PB Info 2026-Dec-07 21:35:43] 10.7
+[PB Info 2026-Dec-07 21:35:53] 14.6
+[PB Info 2026-Dec-07 21:36:03] 18.2
+[PB Info 2026-Dec-07 21:36:13] 22.1
+[PB Info 2026-Dec-07 21:36:23] 25.8
+[PB Info 2026-Dec-07 21:36:33] 29.8
+[PB Info 2026-Dec-07 21:36:43] 34.0
+[PB Info 2026-Dec-07 21:36:53] 37.9
+[PB Info 2026-Dec-07 21:37:03] 41.8
+[PB Info 2026-Dec-07 21:37:13] 46.0
+[PB Info 2026-Dec-07 21:37:23] 50.1
+[PB Info 2026-Dec-07 21:37:33] 53.8
+[PB Info 2026-Dec-07 21:37:43] 58.8
+[PB Info 2026-Dec-07 21:37:53] 64.2
+[PB Info 2026-Dec-07 21:38:03] 69.8
+[PB Info 2026-Dec-07 21:38:13] 75.6
+[PB Info 2026-Dec-07 21:38:23] 80.7
+[PB Info 2026-Dec-07 21:38:33] 85.8
+[PB Info 2026-Dec-07 21:38:43] 94.3
+[PB Info 2026-Dec-07 21:38:51] BQSR and writing final BAM:  218.217 seconds
+[PB Info 2026-Dec-07 21:38:51] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 21:38:51] ||        Program:                          Marking Duplicates, BQSR        ||
+[PB Info 2026-Dec-07 21:38:51] ||        Version:                                           4.8.0-1        ||
+[PB Info 2026-Dec-07 21:38:51] ||        Start Time:                       Mon Dec  7 21:35:13 2026        ||
+[PB Info 2026-Dec-07 21:38:51] ||        End Time:                         Mon Dec  7 21:38:51 2026        ||
+[PB Info 2026-Dec-07 21:38:51] ||        Total Time:                           3 minutes 38 seconds        ||
+[PB Info 2026-Dec-07 21:38:51] ------------------------------------------------------------------------------

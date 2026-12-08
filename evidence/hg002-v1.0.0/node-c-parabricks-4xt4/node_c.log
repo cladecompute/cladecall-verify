@@ -1,0 +1,846 @@
+=== [Node C] NVIDIA Clara Parabricks 4.8.0-1 on 4x L4 GPU (g6.12xlarge) Head-to-Head (Test 4) ===
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+Reusing pre-mounted Deep Learning AMI NVMe at /opt/dlami/nvme
+Filesystem                      Size  Used Avail Use% Mounted on
+/dev/mapper/vg.01-lv_ephemeral  824G   32K  783G   1% /opt/dlami/nvme
+Available NVMe space: 783 GB
+Stopping 'docker.service', but its triggering units are still active:
+docker.socket
+Updated /etc/docker/daemon.json: {"runtimes": {"nvidia": {"args": [], "path": "nvidia-container-runtime"}}, "data-root": "/mnt/nvme/docker"}
+Mon Dec  7 20:53:28 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 620.70.10              KMD Version: 620.70.10     CUDA UMD Version: 13.5     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla T4                       On  |   00000000:00:1B.0 Off |                    0 |
+| N/A   31C    P0             32W /   70W |       0MiB /  15360MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   1  Tesla T4                       On  |   00000000:00:1C.0 Off |                    0 |
+| N/A   31C    P0             31W /   70W |       0MiB /  15360MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   2  Tesla T4                       On  |   00000000:00:1D.0 Off |                    0 |
+| N/A   31C    P0             32W /   70W |       0MiB /  15360MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   3  Tesla T4                       On  |   00000000:00:1E.0 Off |                    0 |
+| N/A   30C    P0             30W /   70W |       0MiB /  15360MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+happy-eval 0.2.4
+=== Pulling Parabricks 4.8.0-1 + official Illumina hap.py v0.3.15 + downloading GRCh38, FASTQs, and GIAB truth in parallel ===
+Parabricks pull + all downloads finished in 112.8s
+Please visit https://docs.nvidia.com/clara/#parabricks for detailed documentation
+
+pbrun: 4.8.0-1
+=== [Step 1] NVIDIA Parabricks pbrun fq2bam (4x L4 GPUs, MarkDuplicates ON, BQSR-free) ===
+Please visit https://docs.nvidia.com/clara/#parabricks for detailed documentation
+
+[Parabricks Options Mesg]: Checking argument compatibility
+[Parabricks Options Mesg]: Auto mode: Setting --bwa-nstreams and device memory parameters automatically based on
+available GPU memory. These settings are optimized for the GRCh38 reference genome and may need manual adjustment for
+other references or optimal performance. For manual configuration guidance, see the fq2bam documentation.
+[Parabricks Options Mesg]: Set --bwa-options="-K #" to produce compatible pair-ended results with previous versions of
+fq2bam or BWA MEM.
+[Parabricks Options Mesg]: Read group created for /mnt/nvme/fastq/HG002_R1.fastq.gz and
+/mnt/nvme/fastq/HG002_R2.fastq.gz
+[Parabricks Options Mesg]: @RG\tID:HG002.1\tLB:HG002\tPL:ILLUMINA\tSM:HG002\tPU:HG002.1
+[Parabricks Options Mesg]: Using --low-memory sets the number of streams in bwa mem to 1.
+[PB Info 2026-Dec-07 20:55:30] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 20:55:30] ||                 Parabricks accelerated Genomics Pipeline                 ||
+[PB Info 2026-Dec-07 20:55:30] ||                              Version 4.8.0-1                             ||
+[PB Info 2026-Dec-07 20:55:30] ||                      GPU-PBBWA mem, Sorting Phase-I                      ||
+[PB Info 2026-Dec-07 20:55:30] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 20:55:30] Mode = pair-ended-gpu
+[PB Info 2026-Dec-07 20:55:30] Processing reads filtered between: 1 <= L <= 480 base pairs
+[PB Info 2026-Dec-07 20:55:30] Running with 4 GPU(s), using 1 stream(s) per device with 64 group(s) of 1 CPU worker thread(s)
+[PB [31mError[0m 2026-Dec-07 20:55:31][src/internal/bwa_reference.cpp:131] SA-BWT inconsistency: seq_len is not the same., expected primary == bwt->seq_len, exiting.
+Process exited with failure. Please check the logs.
+For technical support visit https://docs.nvidia.com/clara/index.html#parabricks
+Exiting...
+
+Could not run fq2bam
+Exiting pbrun ...
+Standard .bwt failed; downloading Broad .64.* BWA index and retrying fq2bam...
+Please visit https://docs.nvidia.com/clara/#parabricks for detailed documentation
+
+[Parabricks Options Mesg]: Checking argument compatibility
+[Parabricks Options Mesg]: Auto mode: Setting --bwa-nstreams and device memory parameters automatically based on
+available GPU memory. These settings are optimized for the GRCh38 reference genome and may need manual adjustment for
+other references or optimal performance. For manual configuration guidance, see the fq2bam documentation.
+[Parabricks Options Mesg]: Set --bwa-options="-K #" to produce compatible pair-ended results with previous versions of
+fq2bam or BWA MEM.
+[Parabricks Options Mesg]: Read group created for /mnt/nvme/fastq/HG002_R1.fastq.gz and
+/mnt/nvme/fastq/HG002_R2.fastq.gz
+[Parabricks Options Mesg]: @RG\tID:HG002.1\tLB:HG002\tPL:ILLUMINA\tSM:HG002\tPU:HG002.1
+[Parabricks Options Mesg]: Using --low-memory sets the number of streams in bwa mem to 1.
+[PB Info 2026-Dec-07 20:55:50] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 20:55:50] ||                 Parabricks accelerated Genomics Pipeline                 ||
+[PB Info 2026-Dec-07 20:55:50] ||                              Version 4.8.0-1                             ||
+[PB Info 2026-Dec-07 20:55:50] ||                      GPU-PBBWA mem, Sorting Phase-I                      ||
+[PB Info 2026-Dec-07 20:55:50] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 20:55:50] Mode = pair-ended-gpu
+[PB Info 2026-Dec-07 20:55:50] Processing reads filtered between: 1 <= L <= 480 base pairs
+[PB Info 2026-Dec-07 20:55:50] Running with 4 GPU(s), using 1 stream(s) per device with 64 group(s) of 1 CPU worker thread(s)
+[PB Info 2026-Dec-07 20:56:00] # 40  0  0  0  0   0 pool:  0 0 bases/GPU/minute: 0.0 
+[PB Info 2026-Dec-07 20:56:10] # 40  0  3  0  0   0 pool:  3 252604697 bases/GPU/minute: 378907045.5 
+[PB Info 2026-Dec-07 20:56:20] # 40  0  2  0  0   0 pool:  1 650961920 bases/GPU/minute: 597535834.5 
+[PB Info 2026-Dec-07 20:56:30] # 40  0  2  0  0   0 pool:  2 1078462315 bases/GPU/minute: 641250592.5 
+[PB Info 2026-Dec-07 20:56:40] # 40  0  3  0  0   0 pool:  3 1515684251 bases/GPU/minute: 655832904.0 
+[PB Info 2026-Dec-07 20:56:50] # 40  0  2  0  0   0 pool:  3 1962619671 bases/GPU/minute: 670403130.0 
+[PB Info 2026-Dec-07 20:57:00] # 40  0  1  0  0   0 pool:  3 2390119461 bases/GPU/minute: 641249685.0 
+[PB Info 2026-Dec-07 20:57:10] # 40  0  2  0  0   0 pool:  2 2817613091 bases/GPU/minute: 641240445.0 
+[PB Info 2026-Dec-07 20:57:20] # 40  0  3  0  0   0 pool:  2 3245117808 bases/GPU/minute: 641257075.5 
+[PB Info 2026-Dec-07 20:57:30] # 40  0  2  0  0   0 pool:  3 3692062569 bases/GPU/minute: 670417141.5 
+[PB Info 2026-Dec-07 20:57:40] # 40  0  3  0  0   0 pool:  2 4138976822 bases/GPU/minute: 670371379.5 
+[PB Info 2026-Dec-07 20:57:50] # 40  0  2  0  0   0 pool:  3 4576198486 bases/GPU/minute: 655832496.0 
+[PB Info 2026-Dec-07 20:58:00] # 40  0  3  0  0   0 pool:  4 5003690408 bases/GPU/minute: 641237883.0 
+[PB Info 2026-Dec-07 20:58:10] # 40  0  2  0  0   0 pool:  5 5431194233 bases/GPU/minute: 641255737.5 
+[PB Info 2026-Dec-07 20:58:20] # 40  0  3  0  0   0 pool:  4 5858716079 bases/GPU/minute: 641282769.0 
+[PB Info 2026-Dec-07 20:58:30] # 40  0  1  0  0   0 pool:  3 6286233655 bases/GPU/minute: 641276364.0 
+[PB Info 2026-Dec-07 20:58:40] # 40  0  3  0  0   0 pool:  4 6723456383 bases/GPU/minute: 655834092.0 
+[PB Info 2026-Dec-07 20:58:50] # 40  0  3  0  0   0 pool:  4 7170407553 bases/GPU/minute: 670426755.0 
+[PB Info 2026-Dec-07 20:59:00] # 40  0  3  0  0   0 pool:  4 7588217359 bases/GPU/minute: 626714709.0 
+[PB Info 2026-Dec-07 20:59:10] # 40  0  3  0  0   0 pool:  4 8025462620 bases/GPU/minute: 655867891.5 
+[PB Info 2026-Dec-07 20:59:20] # 40  0  2  0  0   0 pool:  2 8452983931 bases/GPU/minute: 641281966.5 
+[PB Info 2026-Dec-07 20:59:30] # 40  0  3  0  0   0 pool:  4 8880502842 bases/GPU/minute: 641278366.5 
+[PB Info 2026-Dec-07 20:59:40] # 40  0  2  0  0   0 pool:  4 9327459591 bases/GPU/minute: 670435123.5 
+[PB Info 2026-Dec-07 20:59:50] # 40  0  3  0  0   0 pool:  3 9745265312 bases/GPU/minute: 626708581.5 
+[PB Info 2026-Dec-07 21:00:00] # 40  0  3  0  0   0 pool:  3 10192204544 bases/GPU/minute: 670408848.0 
+[PB Info 2026-Dec-07 21:00:10] # 40  0  4  0  0   0 pool:  3 10610005156 bases/GPU/minute: 626700918.0 
+[PB Info 2026-Dec-07 21:00:20] # 40  0  3  0  0   0 pool:  2 11037528287 bases/GPU/minute: 641284696.5 
+[PB Info 2026-Dec-07 21:00:30] # 40  0  3  0  0   0 pool:  2 11445638415 bases/GPU/minute: 612165192.0 
+[PB Info 2026-Dec-07 21:00:40] # 40  0  4  0  0   0 pool:  3 11882878061 bases/GPU/minute: 655859469.0 
+[PB Info 2026-Dec-07 21:00:50] # 40  0  4  0  0   0 pool:  2 12310403211 bases/GPU/minute: 641287725.0 
+[PB Info 2026-Dec-07 21:01:00] # 40  0  3  0  0   0 pool:  3 12737922311 bases/GPU/minute: 641278650.0 
+[PB Info 2026-Dec-07 21:01:10] # 40  0  4  0  0   0 pool:  3 13165443180 bases/GPU/minute: 641281303.5 
+[PB Info 2026-Dec-07 21:01:20] # 40  0  4  0  0   0 pool:  3 13592985168 bases/GPU/minute: 641312982.0 
+[PB Info 2026-Dec-07 21:01:30] # 40  0  4  0  0   0 pool:  2 14020507441 bases/GPU/minute: 641283409.5 
+[PB Info 2026-Dec-07 21:01:40] # 40  0  4  0  0   0 pool:  3 14457696421 bases/GPU/minute: 655783470.0 
+[PB Info 2026-Dec-07 21:01:50] # 40  0  4  0  0   0 pool:  2 14904614139 bases/GPU/minute: 670376577.0 
+[PB Info 2026-Dec-07 21:02:00] # 40  0  4  0  0   0 pool:  3 15351533652 bases/GPU/minute: 670379269.5 
+[PB Info 2026-Dec-07 21:02:10] # 40  0  2  0  0   0 pool:  4 15769308255 bases/GPU/minute: 626661904.5 
+[PB Info 2026-Dec-07 21:02:20] # 40  0  4  0  0   0 pool:  3 16216214955 bases/GPU/minute: 670360050.0 
+[PB Info 2026-Dec-07 21:02:30] # 40  0  4  0  0   0 pool:  4 16653439125 bases/GPU/minute: 655836255.0 
+[PB Info 2026-Dec-07 21:02:40] # 40  0  3  0  0   0 pool:  4 17080975735 bases/GPU/minute: 641304915.0 
+[PB Info 2026-Dec-07 21:02:50] # 40  0  4  0  0   0 pool:  4 17518219751 bases/GPU/minute: 655866024.0 
+[PB Info 2026-Dec-07 21:03:00] # 40  0  3  0  0   0 pool:  4 17936014396 bases/GPU/minute: 626691967.5 
+[PB Info 2026-Dec-07 21:03:10] # 40  0  3  0  0   0 pool:  4 18383002415 bases/GPU/minute: 670482028.5 
+[PB Info 2026-Dec-07 21:03:20] # 40  0  4  0  0   0 pool:  4 18810533118 bases/GPU/minute: 641296054.5 
+[PB Info 2026-Dec-07 21:03:30] # 40  0  4  0  0   0 pool:  4 19238045324 bases/GPU/minute: 641268309.0 
+[PB Info 2026-Dec-07 21:03:40] # 40  0  2  0  0   0 pool:  3 19655845836 bases/GPU/minute: 626700768.0 
+[PB Info 2026-Dec-07 21:03:50] # 40  0  4  0  0   0 pool:  2 20073628520 bases/GPU/minute: 626674026.0 
+[PB Info 2026-Dec-07 21:04:00] # 40  0  4  0  0   0 pool:  2 20491408084 bases/GPU/minute: 626669346.0 
+[PB Info 2026-Dec-07 21:04:10] # 40  0  4  0  0   0 pool:  4 20928644763 bases/GPU/minute: 655855018.5 
+[PB Info 2026-Dec-07 21:04:20] # 40  0  2  0  0   0 pool:  3 21346430422 bases/GPU/minute: 626678488.5 
+[PB Info 2026-Dec-07 21:04:30] # 40  0  4  0  0   0 pool:  2 21754505794 bases/GPU/minute: 612113058.0 
+[PB Info 2026-Dec-07 21:04:40] # 40  0  3  0  0   0 pool:  4 22220893659 bases/GPU/minute: 699581797.5 
+[PB Info 2026-Dec-07 21:04:50] # 40  0  4  0  0   0 pool:  4 22648422654 bases/GPU/minute: 641293492.5 
+[PB Info 2026-Dec-07 21:05:00] # 40  0  4  0  0   0 pool:  3 23085652841 bases/GPU/minute: 655845280.5 
+[PB Info 2026-Dec-07 21:05:10] # 40  0  4  0  0   0 pool:  3 23522896559 bases/GPU/minute: 655865577.0 
+[PB Info 2026-Dec-07 21:05:20] # 40  0  3  0  0   0 pool:  4 23960143889 bases/GPU/minute: 655870995.0 
+[PB Info 2026-Dec-07 21:05:30] # 40  0  2  0  0   0 pool:  4 24387642208 bases/GPU/minute: 641247478.5 
+[PB Info 2026-Dec-07 21:05:40] # 40  0  4  0  0   0 pool:  4 24824828807 bases/GPU/minute: 655779898.5 
+[PB Info 2026-Dec-07 21:05:50] # 40  0  4  0  0   0 pool:  4 25291150652 bases/GPU/minute: 699482767.5 
+[PB Info 2026-Dec-07 21:06:00] # 40  0  4  0  0   0 pool:  4 25728329465 bases/GPU/minute: 655768219.5 
+[PB Info 2026-Dec-07 21:06:10] # 40  0  1  0  0   0 pool:  4 26155807729 bases/GPU/minute: 641217396.0 
+[PB Info 2026-Dec-07 21:06:20] # 40  0  3  0  0   0 pool:  4 26583262508 bases/GPU/minute: 641182168.5 
+[PB Info 2026-Dec-07 21:06:30] # 40  0  3  0  0   0 pool:  3 27030152076 bases/GPU/minute: 670334352.0 
+[PB Info 2026-Dec-07 21:06:40] # 40  0  4  0  0   0 pool:  3 27467317589 bases/GPU/minute: 655748269.5 
+[PB Info 2026-Dec-07 21:06:50] # 40  0  3  0  0   0 pool:  3 27894812201 bases/GPU/minute: 641241918.0 
+[PB Info 2026-Dec-07 21:07:00] # 40  0  4  0  0   0 pool:  4 28331980548 bases/GPU/minute: 655752520.5 
+[PB Info 2026-Dec-07 21:07:10] # 40  0  4  0  0   0 pool:  4 28778860265 bases/GPU/minute: 670319575.5 
+[PB Info 2026-Dec-07 21:07:20] # 40  0  4  0  0   0 pool:  3 29216028561 bases/GPU/minute: 655752444.0 
+[PB Info 2026-Dec-07 21:07:30] # 40  0  3  0  0   0 pool:  3 29643493076 bases/GPU/minute: 641196772.5 
+[PB Info 2026-Dec-07 21:07:40] # 40  0  4  0  0   0 pool:  3 30080655923 bases/GPU/minute: 655744270.5 
+[PB Info 2026-Dec-07 21:07:50] # 40  0  4  0  0   0 pool:  3 30508095245 bases/GPU/minute: 641158983.0 
+[PB Info 2026-Dec-07 21:08:00] # 40  0  4  0  0   0 pool:  3 30925834233 bases/GPU/minute: 626608482.0 
+[PB Info 2026-Dec-07 21:08:10] # 40  0  3  0  0   0 pool:  2 31363012636 bases/GPU/minute: 655767604.5 
+[PB Info 2026-Dec-07 21:08:20] # 40  0  3  0  0   0 pool:  3 31809916000 bases/GPU/minute: 670355046.0 
+[PB Info 2026-Dec-07 21:08:30] # 40  0  4  0  0   0 pool:  4 32237383136 bases/GPU/minute: 641200704.0 
+[PB Info 2026-Dec-07 21:08:40] # 40  0  2  0  0   0 pool:  4 32674567830 bases/GPU/minute: 655777041.0 
+[PB Info 2026-Dec-07 21:08:50] # 40  0  3  0  0   0 pool:  4 33102053444 bases/GPU/minute: 641228421.0 
+[PB Info 2026-Dec-07 21:09:00] # 40  0  3  0  0   0 pool:  4 33548945315 bases/GPU/minute: 670337806.5 
+[PB Info 2026-Dec-07 21:09:10] # 40  0  3  0  0   0 pool:  4 33976411706 bases/GPU/minute: 641199586.5 
+[PB Info 2026-Dec-07 21:09:20] # 40  0  3  0  0   0 pool:  4 34413593313 bases/GPU/minute: 655772410.5 
+[PB Info 2026-Dec-07 21:09:30] # 40  0  3  0  0   0 pool:  4 34841066271 bases/GPU/minute: 641209437.0 
+[PB Info 2026-Dec-07 21:09:40] # 40  0  2  0  0   0 pool:  4 35278241025 bases/GPU/minute: 655762131.0 
+[PB Info 2026-Dec-07 21:09:50] # 40  0  4  0  0   0 pool:  4 35715410678 bases/GPU/minute: 655754479.5 
+[PB Info 2026-Dec-07 21:10:00] # 40  0  3  0  0   0 pool:  4 36142858279 bases/GPU/minute: 641171401.5 
+[PB Info 2026-Dec-07 21:10:10] # 39  0  4  0  0   0 pool:  3 36570318835 bases/GPU/minute: 641190834.0 
+[PB Info 2026-Dec-07 21:10:20] # 40  0  4  0  0   0 pool:  1 36997762482 bases/GPU/minute: 641165470.5 
+[PB Info 2026-Dec-07 21:10:30] # 40  0  4  0  0   0 pool:  2 37434943904 bases/GPU/minute: 655772133.0 
+[PB Info 2026-Dec-07 21:10:40] # 40  0  3  0  0   0 pool:  4 37872132089 bases/GPU/minute: 655782277.5 
+[PB Info 2026-Dec-07 21:10:50] # 40  0  2  0  0   0 pool:  4 38289871877 bases/GPU/minute: 626609682.0 
+[PB Info 2026-Dec-07 21:11:00] # 40  0  4  0  0   0 pool:  4 38727044757 bases/GPU/minute: 655759320.0 
+[PB Info 2026-Dec-07 21:11:10] # 40  0  4  0  0   0 pool:  2 39164242288 bases/GPU/minute: 655796296.5 
+[PB Info 2026-Dec-07 21:11:20] # 40  0  3  0  0   0 pool:  3 39611149762 bases/GPU/minute: 670361211.0 
+[PB Info 2026-Dec-07 21:11:30] # 40  0  4  0  0   0 pool:  4 40058061361 bases/GPU/minute: 670367398.5 
+[PB Info 2026-Dec-07 21:11:40] # 40  0  4  0  0   0 pool:  2 40485535312 bases/GPU/minute: 641210926.5 
+[PB Info 2026-Dec-07 21:11:50] # 40  0  3  0  0   0 pool:  3 40932427504 bases/GPU/minute: 670338288.0 
+[PB Info 2026-Dec-07 21:12:00] # 40  0  4  0  0   0 pool:  4 41379322562 bases/GPU/minute: 670342587.0 
+[PB Info 2026-Dec-07 21:12:10] # 40  0  3  0  0   0 pool:  3 41816521167 bases/GPU/minute: 655797907.5 
+[PB Info 2026-Dec-07 21:12:20] # 40  0  3  0  0   0 pool:  4 42263417980 bases/GPU/minute: 670345219.5 
+[PB Info 2026-Dec-07 21:12:30] # 40  0  4  0  0   0 pool:  4 42700595732 bases/GPU/minute: 655766628.0 
+[PB Info 2026-Dec-07 21:12:40] # 40  0  4  0  0   0 pool:  2 43137757553 bases/GPU/minute: 655742731.5 
+[PB Info 2026-Dec-07 21:12:50] # 40  0  3  0  0   0 pool:  4 43584645795 bases/GPU/minute: 670332363.0 
+[PB Info 2026-Dec-07 21:13:00] # 40  0  4  0  0   0 pool:  4 44031531570 bases/GPU/minute: 670328662.5 
+[PB Info 2026-Dec-07 21:13:10] # 40  0  3  0  0   0 pool:  4 44468692700 bases/GPU/minute: 655741695.0 
+[PB Info 2026-Dec-07 21:13:20] # 40  0  4  0  0   0 pool:  2 44886445099 bases/GPU/minute: 626628598.5 
+[PB Info 2026-Dec-07 21:13:30] # 40  0  3  0  0   0 pool:  4 45333347269 bases/GPU/minute: 670353255.0 
+[PB Info 2026-Dec-07 21:13:40] # 40  0  4  0  0   0 pool:  3 45770529400 bases/GPU/minute: 655773196.5 
+[PB Info 2026-Dec-07 21:13:50] # 40  0  3  0  0   0 pool:  2 46198007418 bases/GPU/minute: 641217027.0 
+[PB Info 2026-Dec-07 21:14:00] # 40  0  4  0  0   0 pool:  3 46635205338 bases/GPU/minute: 655796880.0 
+[PB Info 2026-Dec-07 21:14:10] # 40  0  3  0  0   0 pool:  4 47091832604 bases/GPU/minute: 684940899.0 
+[PB Info 2026-Dec-07 21:14:20] # 40  0  4  0  0   0 pool:  3 47519311592 bases/GPU/minute: 641218482.0 
+[PB Info 2026-Dec-07 21:14:30] # 40  0  2  0  0   0 pool:  4 47966221807 bases/GPU/minute: 670365322.5 
+[PB Info 2026-Dec-07 21:14:40] # 40  0  2  0  0   0 pool:  4 48393703667 bases/GPU/minute: 641222790.0 
+[PB Info 2026-Dec-07 21:14:50] # 40  0  4  0  0   0 pool:  4 48830887850 bases/GPU/minute: 655776274.5 
+[PB Info 2026-Dec-07 21:15:00] # 40  0  4  0  0   0 pool:  1 49268067112 bases/GPU/minute: 655768893.0 
+[PB Info 2026-Dec-07 21:15:10] # 40  0  3  0  0   0 pool:  4 49724666957 bases/GPU/minute: 684899767.5 
+[PB Info 2026-Dec-07 21:15:20] # 40  0  4  0  0   0 pool:  4 50152138515 bases/GPU/minute: 641207337.0 
+[PB Info 2026-Dec-07 21:15:30] # 40  0  3  0  0   0 pool:  4 50579602280 bases/GPU/minute: 641195647.5 
+[PB Info 2026-Dec-07 21:15:40] # 40  0  3  0  0   0 pool:  4 51016786600 bases/GPU/minute: 655776480.0 
+[PB Info 2026-Dec-07 21:15:50] # 40  0  2  0  0   0 pool:  3 51434540844 bases/GPU/minute: 626631366.0 
+[PB Info 2026-Dec-07 21:16:00] # 40  0  4  0  0   0 pool:  3 51881453424 bases/GPU/minute: 670368870.0 
+[PB Info 2026-Dec-07 21:16:10] # 40  0  4  0  0   0 pool:  3 52328348933 bases/GPU/minute: 670343263.5 
+[PB Info 2026-Dec-07 21:16:20] # 40  0  3  0  0   0 pool:  4 52765529333 bases/GPU/minute: 655770600.0 
+[PB Info 2026-Dec-07 21:16:30] # 40  0  4  0  0   0 pool:  3 53193003074 bases/GPU/minute: 641210611.5 
+[PB Info 2026-Dec-07 21:16:40] # 40  0  4  0  0   0 pool:  2 53639896784 bases/GPU/minute: 670340565.0 
+[PB Info 2026-Dec-07 21:16:50] # 40  0  3  0  0   0 pool:  2 54077063802 bases/GPU/minute: 655750527.0 
+[PB Info 2026-Dec-07 21:17:00] # 40  0  3  0  0   0 pool:  3 54523956658 bases/GPU/minute: 670339284.0 
+[PB Info 2026-Dec-07 21:17:10] # 40  0  2  0  0   0 pool:  3 54941714265 bases/GPU/minute: 626636410.5 
+[PB Info 2026-Dec-07 21:17:20] # 40  0  3  0  0   0 pool:  4 55388591286 bases/GPU/minute: 670315531.5 
+[PB Info 2026-Dec-07 21:17:30] # 40  0  4  0  0   0 pool:  3 55835476138 bases/GPU/minute: 670327278.0 
+[PB Info 2026-Dec-07 21:17:40] # 40  0  4  0  0   0 pool:  3 56282365013 bases/GPU/minute: 670333312.5 
+[PB Info 2026-Dec-07 21:17:50] # 40  0  3  0  0   0 pool:  4 56719552386 bases/GPU/minute: 655781059.5 
+[PB Info 2026-Dec-07 21:18:00] # 40  0  4  0  0   0 pool:  4 57156732619 bases/GPU/minute: 655770349.5 
+[PB Info 2026-Dec-07 21:18:10] # 40  0  4  0  0   0 pool:  3 57584180203 bases/GPU/minute: 641171376.0 
+[PB Info 2026-Dec-07 21:18:20] # 40  0  4  0  0   0 pool:  4 58021352223 bases/GPU/minute: 655758030.0 
+[PB Info 2026-Dec-07 21:18:30] # 40  0  4  0  0   0 pool:  4 58439094896 bases/GPU/minute: 626614009.5 
+[PB Info 2026-Dec-07 21:18:40] # 40  0  3  0  0   0 pool:  4 58885997563 bases/GPU/minute: 670354000.5 
+[PB Info 2026-Dec-07 21:18:50] # 40  0  4  0  0   0 pool:  3 59313463919 bases/GPU/minute: 641199534.0 
+[PB Info 2026-Dec-07 21:19:00] # 40  0  3  0  0   0 pool:  3 59760360684 bases/GPU/minute: 670345147.5 
+[PB Info 2026-Dec-07 21:19:10] # 40  0  2  0  0   0 pool:  4 60197554187 bases/GPU/minute: 655790254.5 
+[PB Info 2026-Dec-07 21:19:20] # 40  0  4  0  0   0 pool:  2 60625040864 bases/GPU/minute: 641230015.5 
+[PB Info 2026-Dec-07 21:19:30] # 40  0  4  0  0   0 pool:  2 61062213074 bases/GPU/minute: 655758315.0 
+[PB Info 2026-Dec-07 21:19:40] # 40  0  4  0  0   0 pool:  3 61499383264 bases/GPU/minute: 655755285.0 
+[PB Info 2026-Dec-07 21:19:50] # 40  0  4  0  0   0 pool:  3 61946296203 bases/GPU/minute: 670369408.5 
+[PB Info 2026-Dec-07 21:20:00] # 40  0  2  0  0   0 pool:  4 62354345987 bases/GPU/minute: 612074676.0 
+[PB Info 2026-Dec-07 21:20:10] # 40  0  4  0  0   0 pool:  4 62810962536 bases/GPU/minute: 684924823.5 
+[PB Info 2026-Dec-07 21:20:20] # 40  0  4  0  0   0 pool:  2 63238416882 bases/GPU/minute: 641181519.0 
+[PB Info 2026-Dec-07 21:20:30] # 40  0  4  0  0   0 pool:  4 63695021394 bases/GPU/minute: 684906768.0 
+[PB Info 2026-Dec-07 21:20:40] # 40  0  3  0  0   0 pool:  4 64122492331 bases/GPU/minute: 641206405.5 
+[PB Info 2026-Dec-07 21:20:50] # 40  0  4  0  0   0 pool:  4 64559654241 bases/GPU/minute: 655742865.0 
+[PB Info 2026-Dec-07 21:21:00] # 40  0  4  0  0   0 pool:  3 64977406799 bases/GPU/minute: 626628837.0 
+[PB Info 2026-Dec-07 21:21:10] # 40  0  4  0  0   0 pool:  2 65404856948 bases/GPU/minute: 641175223.5 
+[PB Info 2026-Dec-07 21:21:20] # 40  0  4  0  0   0 pool:  2 65842053890 bases/GPU/minute: 655795413.0 
+[PB Info 2026-Dec-07 21:21:30] # 40  0  4  0  0   0 pool:  3 66298686620 bases/GPU/minute: 684949095.0 
+[PB Info 2026-Dec-07 21:21:40] # 40  0  3  0  0   0 pool:  4 66755326039 bases/GPU/minute: 684959128.5 
+[PB Info 2026-Dec-07 21:21:50] # 40  0  4  0  0   0 pool:  4 67192530968 bases/GPU/minute: 655807393.5 
+[PB Info 2026-Dec-07 21:22:00] # 40  0  4  0  0   0 pool:  4 67629735423 bases/GPU/minute: 655806682.5 
+[PB Info 2026-Dec-07 21:22:10] # 40  0  4  0  0   0 pool:  4 68076649477 bases/GPU/minute: 670371081.0 
+[PB Info 2026-Dec-07 21:22:20] # 40  0  4  0  0   0 pool:  3 68513840255 bases/GPU/minute: 655786167.0 
+[PB Info 2026-Dec-07 21:22:30] # 40  0  3  0  0   0 pool:  4 68970484142 bases/GPU/minute: 684965830.5 
+[PB Info 2026-Dec-07 21:22:40] # 40  0  4  0  0   0 pool:  4 69407687825 bases/GPU/minute: 655805524.5 
+[PB Info 2026-Dec-07 21:22:50] # 40  0  4  0  0   0 pool:  4 69854591665 bases/GPU/minute: 670355760.0 
+[PB Info 2026-Dec-07 21:23:00] # 40  0  3  0  0   0 pool:  3 70291772944 bases/GPU/minute: 655771918.5 
+[PB Info 2026-Dec-07 21:23:10] # 40  0  4  0  0   0 pool:  3 70738662743 bases/GPU/minute: 670334698.5 
+[PB Info 2026-Dec-07 21:23:20] # 40  0  3  0  0   0 pool:  3 71185564543 bases/GPU/minute: 670352700.0 
+[PB Info 2026-Dec-07 21:23:30] # 40  0  3  0  0   0 pool:  1 71613033521 bases/GPU/minute: 641203467.0 
+[PB Info 2026-Dec-07 21:23:40] # 40  0  4  0  0   0 pool:  2 72040498024 bases/GPU/minute: 641196754.5 
+[PB Info 2026-Dec-07 21:23:50] # 40  0  4  0  0   0 pool:  2 72477678649 bases/GPU/minute: 655770937.5 
+[PB Info 2026-Dec-07 21:24:00] # 40  0  4  0  0   0 pool:  4 72924597042 bases/GPU/minute: 670377589.5 
+[PB Info 2026-Dec-07 21:24:10] # 40  0  3  0  0   0 pool:  3 73381219426 bases/GPU/minute: 684933576.0 
+[PB Info 2026-Dec-07 21:24:20] # 40  0  2  0  0   0 pool:  3 73818417025 bases/GPU/minute: 655796398.5 
+[PB Info 2026-Dec-07 21:24:30] # 40  0  4  0  0   0 pool:  3 74255637523 bases/GPU/minute: 655830747.0 
+[PB Info 2026-Dec-07 21:24:40] # 40  0  4  0  0   0 pool:  2 74702561821 bases/GPU/minute: 670386447.0 
+[PB Info 2026-Dec-07 21:24:50] # 40  0  2  0  0   0 pool:  3 75139759415 bases/GPU/minute: 655796391.0 
+[PB Info 2026-Dec-07 21:25:00] # 40  0  4  0  0   0 pool:  2 75576946207 bases/GPU/minute: 655780188.0 
+[PB Info 2026-Dec-07 21:25:10] # 40  0  3  0  0   0 pool:  4 76033580604 bases/GPU/minute: 684951595.5 
+[PB Info 2026-Dec-07 21:25:20] # 40  0  4  0  0   0 pool:  3 76461070396 bases/GPU/minute: 641234688.0 
+[PB Info 2026-Dec-07 21:25:30] # 40  0  4  0  0   0 pool:  4 76917686436 bases/GPU/minute: 684924060.0 
+[PB Info 2026-Dec-07 21:25:40] # 40  0  3  0  0   0 pool:  4 77364600159 bases/GPU/minute: 670370584.5 
+[PB Info 2026-Dec-07 21:25:50] # 40  0  3  0  0   0 pool:  3 77792081093 bases/GPU/minute: 641221401.0 
+[PB Info 2026-Dec-07 21:26:00] # 40  0  4  0  0   0 pool:  2 78239001560 bases/GPU/minute: 670380700.5 
+[PB Info 2026-Dec-07 21:26:10] # 40  0  4  0  0   0 pool:  4 78676187014 bases/GPU/minute: 655778181.0 
+[PB Info 2026-Dec-07 21:26:20] # 40  0  4  0  0   0 pool:  4 79103649208 bases/GPU/minute: 641193291.0 
+[PB Info 2026-Dec-07 21:26:30] # 40  0  4  0  0   0 pool:  3 79540833490 bases/GPU/minute: 655776423.0 
+[PB Info 2026-Dec-07 21:26:40] # 40  0  3  0  0   0 pool:  4 80016889461 bases/GPU/minute: 714083956.5 
+[PB Info 2026-Dec-07 21:26:50] # 40  0  4  0  0   0 pool:  3 80492976190 bases/GPU/minute: 714130093.5 
+[PB Info 2026-Dec-07 21:27:00] # 40  0  4  0  0   0 pool:  4 80988480528 bases/GPU/minute: 743256507.0 
+[PB Info 2026-Dec-07 21:27:10] # 40  0  4  0  0   0 pool:  3 81454868857 bases/GPU/minute: 699582493.5 
+[PB Info 2026-Dec-07 21:27:20] # 40  0  3  0  0   0 pool:  4 81930951750 bases/GPU/minute: 714124339.5 
+[PB Info 2026-Dec-07 21:27:30] # 40  0  3  0  0   0 pool:  4 82426450673 bases/GPU/minute: 743248384.5 
+[PB Info 2026-Dec-07 21:27:40] # 40  0  3  0  0   0 pool:  4 82931671051 bases/GPU/minute: 757830567.0 
+[PB Info 2026-Dec-07 21:27:50] # 40  0  4  0  0   0 pool:  4 83407789954 bases/GPU/minute: 714178354.5 
+[PB Info 2026-Dec-07 21:28:00] # 40  0  3  0  0   0 pool:  4 83903287617 bases/GPU/minute: 743246494.5 
+[PB Info 2026-Dec-07 21:28:10] # 40  0  3  0  0   0 pool:  4 84389122892 bases/GPU/minute: 728752912.5 
+[PB Info 2026-Dec-07 21:28:20] # 40  0  4  0  0   0 pool:  4 84855534270 bases/GPU/minute: 699617067.0 
+[PB Info 2026-Dec-07 21:28:30] # 40  0  4  0  0   0 pool:  2 85321947768 bases/GPU/minute: 699620247.0 
+[PB Info 2026-Dec-07 21:28:40] # 40  0  4  0  0   0 pool:  2 85798051675 bases/GPU/minute: 714155860.5 
+[PB Info 2026-Dec-07 21:28:50] # 40  0  3  0  0   0 pool:  3 86283883778 bases/GPU/minute: 728748154.5 
+[PB Info 2026-Dec-07 21:29:00] # 40  0  4  0  0   0 pool:  2 86769703963 bases/GPU/minute: 728730277.5 
+[PB Info 2026-Dec-07 21:29:10] # 40  0  4  0  0   0 pool:  2 87245862297 bases/GPU/minute: 714237501.0 
+[PB Info 2026-Dec-07 21:29:20] # 40  0  3  0  0   0 pool:  4 87712268619 bases/GPU/minute: 699609483.0 
+[PB Info 2026-Dec-07 21:29:30] # 40  0  4  0  0   0 pool:  2 88198108350 bases/GPU/minute: 728759596.5 
+[PB Info 2026-Dec-07 21:29:40] # 40  0  2  0  0   0 pool:  4 88674258026 bases/GPU/minute: 714224514.0 
+[PB Info 2026-Dec-07 21:29:50] # 40  0  4  0  0   0 pool:  2 89160037728 bases/GPU/minute: 728669553.0 
+[PB Info 2026-Dec-07 21:30:00] # 40  0  3  0  0   0 pool:  2 89645813584 bases/GPU/minute: 728663784.0 
+[PB Info 2026-Dec-07 21:30:10] # 40  0  3  0  0   0 pool:  4 90150998031 bases/GPU/minute: 757776670.5 
+[PB Info 2026-Dec-07 21:30:20] # 40  0  3  0  0   0 pool:  3 90627071166 bases/GPU/minute: 714109702.5 
+[PB Info 2026-Dec-07 21:30:30] # 40  0  3  0  0   0 pool:  3 91093514983 bases/GPU/minute: 699665725.5 
+[PB Info 2026-Dec-07 21:30:40] # 40  0  4  0  0   0 pool:  4 91579385703 bases/GPU/minute: 728806080.0 
+[PB Info 2026-Dec-07 21:30:50] # 40  0  4  0  0   0 pool:  4 92065238877 bases/GPU/minute: 728779761.0 
+[PB Info 2026-Dec-07 21:31:00] # 40  0  3  0  0   0 pool:  4 92551037336 bases/GPU/minute: 728697688.5 
+[PB Info 2026-Dec-07 21:31:10] # 40  0  4  0  0   0 pool:  3 93017415688 bases/GPU/minute: 699567528.0 
+[PB Info 2026-Dec-07 21:31:20] # 40  0  4  0  0   0 pool:  3 93512935662 bases/GPU/minute: 743279961.0 
+[PB Info 2026-Dec-07 21:31:30] # 40  0  3  0  0   0 pool:  4 93989021923 bases/GPU/minute: 714129391.5 
+[PB Info 2026-Dec-07 21:31:40] # 40  0  4  0  0   0 pool:  4 94465158991 bases/GPU/minute: 714205602.0 
+[PB Info 2026-Dec-07 21:31:50] # 40  0  4  0  0   0 pool:  3 94941295898 bases/GPU/minute: 714205360.5 
+[PB Info 2026-Dec-07 21:32:00] # 40  0  2  0  0   0 pool:  4 95427130051 bases/GPU/minute: 728751229.5 
+[PB Info 2026-Dec-07 21:32:10] # 40  0  4  0  0   0 pool:  4 95903176262 bases/GPU/minute: 714069316.5 
+[PB Info 2026-Dec-07 21:32:20] # 40  0  3  0  0   0 pool:  4 96408398430 bases/GPU/minute: 757833252.0 
+[PB Info 2026-Dec-07 21:32:30] # 40  0  4  0  0   0 pool:  3 96903855614 bases/GPU/minute: 743185776.0 
+[PB Info 2026-Dec-07 21:32:40] # 40  0  4  0  0   0 pool:  4 97389618598 bases/GPU/minute: 728644476.0 
+[PB Info 2026-Dec-07 21:32:50] # 40  0  3  0  0   0 pool:  2 97875371524 bases/GPU/minute: 728629389.0 
+[PB Info 2026-Dec-07 21:33:00] # 40  0  3  0  0   0 pool:  3 98390292110 bases/GPU/minute: 772380879.0 
+[PB Info 2026-Dec-07 21:33:10] # 40  0  4  0  0   0 pool:  4 98866318615 bases/GPU/minute: 714039757.5 
+[PB Info 2026-Dec-07 21:33:20] # 40  0  4  0  0   0 pool:  3 99332615101 bases/GPU/minute: 699444729.0 
+[PB Info 2026-Dec-07 21:33:30] # 40  0  4  0  0   0 pool:  4 99798955981 bases/GPU/minute: 699511320.0 
+[PB Info 2026-Dec-07 21:33:40] # 40  0  4  0  0   0 pool:  3 100304118113 bases/GPU/minute: 757743198.0 
+[PB Info 2026-Dec-07 21:33:46] Time spent reading: 121.833396 seconds
+[PB Info 2026-Dec-07 21:33:50] # 14  0  4  0  0   0 pool: 29 100789864756 bases/GPU/minute: 728619964.5 
+[PB Info 2026-Dec-07 21:34:00] Rate stats (based on sampling every 10 seconds):
+	min rate: 0.0 bases/GPU/minute
+	max rate: 772380879.0 bases/GPU/minute
+	avg rate: 663091215.5 bases/GPU/minute
+[PB Info 2026-Dec-07 21:34:00] Time spent monitoring (multiple of 10): 2290.029
+[PB Info 2026-Dec-07 21:34:01] bwalib run finished in 2287.642 seconds
+[PB Info 2026-Dec-07 21:34:01] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 21:34:01] ||        Program:                    GPU-PBBWA mem, Sorting Phase-I        ||
+[PB Info 2026-Dec-07 21:34:01] ||        Version:                                           4.8.0-1        ||
+[PB Info 2026-Dec-07 21:34:01] ||        Start Time:                       Mon Dec  7 20:55:50 2026        ||
+[PB Info 2026-Dec-07 21:34:01] ||        End Time:                         Mon Dec  7 21:34:01 2026        ||
+[PB Info 2026-Dec-07 21:34:01] ||        Total Time:                          38 minutes 11 seconds        ||
+[PB Info 2026-Dec-07 21:34:01] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 21:34:05] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 21:34:05] ||                 Parabricks accelerated Genomics Pipeline                 ||
+[PB Info 2026-Dec-07 21:34:05] ||                              Version 4.8.0-1                             ||
+[PB Info 2026-Dec-07 21:34:05] ||                             Sorting Phase-II                             ||
+[PB Info 2026-Dec-07 21:34:05] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 21:34:05] progressMeter - Percentage
+[PB Info 2026-Dec-07 21:34:05] 0.0
+[PB Info 2026-Dec-07 21:34:10] 7.1
+[PB Info 2026-Dec-07 21:34:15] 14.6
+[PB Info 2026-Dec-07 21:34:20] 22.3
+[PB Info 2026-Dec-07 21:34:25] 30.4
+[PB Info 2026-Dec-07 21:34:30] 38.6
+[PB Info 2026-Dec-07 21:34:35] 47.0
+[PB Info 2026-Dec-07 21:34:40] 55.9
+[PB Info 2026-Dec-07 21:34:45] 64.5
+[PB Info 2026-Dec-07 21:34:50] 74.3
+[PB Info 2026-Dec-07 21:34:55] 82.9
+[PB Info 2026-Dec-07 21:35:00] 95.4
+[PB Info 2026-Dec-07 21:35:05] 99.9
+[PB Info 2026-Dec-07 21:35:10] Sorting and Marking: 65.002 seconds
+[PB Info 2026-Dec-07 21:35:10] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 21:35:10] ||        Program:                                  Sorting Phase-II        ||
+[PB Info 2026-Dec-07 21:35:10] ||        Version:                                           4.8.0-1        ||
+[PB Info 2026-Dec-07 21:35:10] ||        Start Time:                       Mon Dec  7 21:34:05 2026        ||
+[PB Info 2026-Dec-07 21:35:10] ||        End Time:                         Mon Dec  7 21:35:10 2026        ||
+[PB Info 2026-Dec-07 21:35:10] ||        Total Time:                             1 minute 5 seconds        ||
+[PB Info 2026-Dec-07 21:35:10] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 21:35:13] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 21:35:13] ||                 Parabricks accelerated Genomics Pipeline                 ||
+[PB Info 2026-Dec-07 21:35:13] ||                              Version 4.8.0-1                             ||
+[PB Info 2026-Dec-07 21:35:13] ||                         Marking Duplicates, BQSR                         ||
+[PB Info 2026-Dec-07 21:35:13] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 21:35:13] Using PBBinBamFile for BAM writing
+[PB Info 2026-Dec-07 21:35:13] progressMeter -	Percentage
+[PB Info 2026-Dec-07 21:35:23] 3.5
+[PB Info 2026-Dec-07 21:35:33] 7.0
+[PB Info 2026-Dec-07 21:35:43] 10.7
+[PB Info 2026-Dec-07 21:35:53] 14.6
+[PB Info 2026-Dec-07 21:36:03] 18.2
+[PB Info 2026-Dec-07 21:36:13] 22.1
+[PB Info 2026-Dec-07 21:36:23] 25.8
+[PB Info 2026-Dec-07 21:36:33] 29.8
+[PB Info 2026-Dec-07 21:36:43] 34.0
+[PB Info 2026-Dec-07 21:36:53] 37.9
+[PB Info 2026-Dec-07 21:37:03] 41.8
+[PB Info 2026-Dec-07 21:37:13] 46.0
+[PB Info 2026-Dec-07 21:37:23] 50.1
+[PB Info 2026-Dec-07 21:37:33] 53.8
+[PB Info 2026-Dec-07 21:37:43] 58.8
+[PB Info 2026-Dec-07 21:37:53] 64.2
+[PB Info 2026-Dec-07 21:38:03] 69.8
+[PB Info 2026-Dec-07 21:38:13] 75.6
+[PB Info 2026-Dec-07 21:38:23] 80.7
+[PB Info 2026-Dec-07 21:38:33] 85.8
+[PB Info 2026-Dec-07 21:38:43] 94.3
+[PB Info 2026-Dec-07 21:38:51] BQSR and writing final BAM:  218.217 seconds
+[PB Info 2026-Dec-07 21:38:51] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 21:38:51] ||        Program:                          Marking Duplicates, BQSR        ||
+[PB Info 2026-Dec-07 21:38:51] ||        Version:                                           4.8.0-1        ||
+[PB Info 2026-Dec-07 21:38:51] ||        Start Time:                       Mon Dec  7 21:35:13 2026        ||
+[PB Info 2026-Dec-07 21:38:51] ||        End Time:                         Mon Dec  7 21:38:51 2026        ||
+[PB Info 2026-Dec-07 21:38:51] ||        Total Time:                           3 minutes 38 seconds        ||
+[PB Info 2026-Dec-07 21:38:51] ------------------------------------------------------------------------------
+Parabricks fq2bam wall time: 2591.12s (43.19 min)
+=== [Step 2] NVIDIA Parabricks pbrun haplotypecaller (--gvcf, 4x L4 GPUs) ===
+Please visit https://docs.nvidia.com/clara/#parabricks for detailed documentation
+
+[Parabricks Options Mesg]: haplotypecaller auto-configuration: 1 stream(s)/GPU (auto-enabled --htvc-low-memory (device
+below 18000 MiB default requirement); min device memory 15360 MiB, num_gpus=4, partition=False; caps mem=1 perf=1)
+[PB Info 2026-Dec-07 21:39:09] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 21:39:09] ||                 Parabricks accelerated Genomics Pipeline                 ||
+[PB Info 2026-Dec-07 21:39:09] ||                              Version 4.8.0-1                             ||
+[PB Info 2026-Dec-07 21:39:09] ||                         GPU-GATK4 HaplotypeCaller                        ||
+[PB Info 2026-Dec-07 21:39:09] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 21:39:24] 0 /mnt/nvme/out/parabricks.bam/mnt/nvme/out/parabricks_turnkey.g.vcf.gz
+[PB Info 2026-Dec-07 21:39:24] Multi-stream: 4 GPU(s) x 1 stream(s)/GPU = 4 pipeline(s)
+[PB Info 2026-Dec-07 21:39:24] ProgressMeter -	Current-Locus	Elapsed-Minutes	Regions-Processed	Regions/Minute
+[PB Info 2026-Dec-07 21:39:34] chr1:13680001	0.2	125377	752262
+[PB Info 2026-Dec-07 21:39:44] chr1:35731201	0.3	260975	782925
+[PB Info 2026-Dec-07 21:39:54] chr1:60638401	0.5	395557	791114
+[PB Info 2026-Dec-07 21:40:04] chr1:82483201	0.7	524015	786022
+[PB Info 2026-Dec-07 21:40:14] chr1:104347201	0.8	650432	780517
+[PB Info 2026-Dec-07 21:40:24] chr1:121315201	1.0	734210	734208
+[PB Info 2026-Dec-07 21:40:34] chr1:124195201	1.2	785603	673374
+[PB Info 2026-Dec-07 21:40:44] chr1:124713601	1.3	799525	599641
+[PB Info 2026-Dec-07 21:40:54] chr1:124766401	1.5	879974	586649
+[PB Info 2026-Dec-07 21:41:04] chr1:124766401	1.7	981302	588781
+[PB Info 2026-Dec-07 21:41:14] chr1:156225601	1.8	1092338	595820
+[PB Info 2026-Dec-07 21:41:24] chr1:221822401	2.0	1223180	611589
+[PB Info 2026-Dec-07 21:41:34] chr1:246628801	2.2	1353953	624901
+[PB Info 2026-Dec-07 21:41:44] chr2:19492801	2.3	1486032	636870
+[PB Info 2026-Dec-07 21:41:54] chr2:42696001	2.5	1614411	645764
+[PB Info 2026-Dec-07 21:42:04] chr2:64502401	2.7	1739643	652366
+[PB Info 2026-Dec-07 21:42:14] chr2:89827201	2.8	1873091	661090
+[PB Info 2026-Dec-07 21:42:24] chr2:114288001	3.0	2006210	668736
+[PB Info 2026-Dec-07 21:42:34] chr2:136536001	3.2	2135218	674279
+[PB Info 2026-Dec-07 21:42:44] chr2:159201601	3.3	2260634	678190
+[PB Info 2026-Dec-07 21:42:54] chr2:181627201	3.5	2383316	680947
+[PB Info 2026-Dec-07 21:43:04] chr2:202747201	3.7	2505388	683287
+[PB Info 2026-Dec-07 21:43:14] chr2:224904001	3.8	2631204	686401
+[PB Info 2026-Dec-07 21:43:24] chr3:5270401	4.0	2760441	690110
+[PB Info 2026-Dec-07 21:43:34] chr3:26217601	4.2	2886461	692750
+[PB Info 2026-Dec-07 21:43:44] chr3:49449601	4.3	3015909	695979
+[PB Info 2026-Dec-07 21:43:54] chr3:72206401	4.5	3144605	698801
+[PB Info 2026-Dec-07 21:44:04] chr3:92390401	4.7	3267533	700185
+[PB Info 2026-Dec-07 21:44:14] chr3:111484801	4.8	3386651	700686
+[PB Info 2026-Dec-07 21:44:24] chr3:135336001	5.0	3514772	702954
+[PB Info 2026-Dec-07 21:44:34] chr3:158596801	5.2	3640311	704576
+[PB Info 2026-Dec-07 21:44:44] chr3:182275201	5.3	3767958	706492
+[PB Info 2026-Dec-07 21:44:54] chr4:7742401	5.5	3897666	708666
+[PB Info 2026-Dec-07 21:45:04] chr4:28252801	5.7	4024681	710237
+[PB Info 2026-Dec-07 21:45:14] chr4:40296001	5.8	4114700	705377
+[PB Info 2026-Dec-07 21:45:24] chr4:48657601	6.0	4189765	698293
+[PB Info 2026-Dec-07 21:45:34] chr4:73579201	6.2	4306043	698277
+[PB Info 2026-Dec-07 21:45:44] chr4:95342401	6.3	4428609	699254
+[PB Info 2026-Dec-07 21:45:54] chr4:118958401	6.5	4549651	699946
+[PB Info 2026-Dec-07 21:46:04] chr4:139992001	6.7	4671136	700670
+[PB Info 2026-Dec-07 21:46:14] chr4:162345601	6.8	4791154	701144
+[PB Info 2026-Dec-07 21:46:24] chr4:183696001	7.0	4915954	702279
+[PB Info 2026-Dec-07 21:46:34] chr5:12427201	7.2	5042183	703560
+[PB Info 2026-Dec-07 21:46:44] chr5:34238401	7.3	5165679	704410
+[PB Info 2026-Dec-07 21:46:54] chr5:47054401	7.5	5261581	701544
+[PB Info 2026-Dec-07 21:47:04] chr5:73795201	7.7	5389677	703001
+[PB Info 2026-Dec-07 21:47:14] chr5:97176001	7.8	5513041	703792
+[PB Info 2026-Dec-07 21:47:24] chr5:119764801	8.0	5636887	704610
+[PB Info 2026-Dec-07 21:47:34] chr5:142944001	8.2	5764100	705808
+[PB Info 2026-Dec-07 21:47:44] chr5:166876801	8.3	5893892	707267
+[PB Info 2026-Dec-07 21:47:54] chr6:8361601	8.5	6024270	708737
+[PB Info 2026-Dec-07 21:48:04] chr6:34430401	8.7	6158172	710558
+[PB Info 2026-Dec-07 21:48:14] chr6:56332801	8.8	6288466	711901
+[PB Info 2026-Dec-07 21:48:24] chr6:79526401	9.0	6411966	712440
+[PB Info 2026-Dec-07 21:48:34] chr6:102364801	9.2	6538172	713255
+[PB Info 2026-Dec-07 21:48:44] chr6:123585601	9.3	6663604	713957
+[PB Info 2026-Dec-07 21:48:54] chr6:148459201	9.5	6788177	714544
+[PB Info 2026-Dec-07 21:49:04] chr7:1464001	9.7	6918641	715721
+[PB Info 2026-Dec-07 21:49:14] chr7:20116801	9.8	7042136	716149
+[PB Info 2026-Dec-07 21:49:24] chr7:43123201	10.0	7170377	717037
+[PB Info 2026-Dec-07 21:49:34] chr7:65078401	10.2	7304515	718476
+[PB Info 2026-Dec-07 21:49:44] chr7:87960001	10.3	7433162	719338
+[PB Info 2026-Dec-07 21:49:54] chr7:110049601	10.5	7561186	720112
+[PB Info 2026-Dec-07 21:50:04] chr7:134865601	10.7	7693496	721265
+[PB Info 2026-Dec-07 21:50:14] chr8:3984001	10.8	7832164	722968
+[PB Info 2026-Dec-07 21:50:24] chr8:21777601	11.0	7961944	723813
+[PB Info 2026-Dec-07 21:50:34] chr8:48244801	11.2	8102484	725595
+[PB Info 2026-Dec-07 21:50:44] chr8:71323201	11.3	8231519	726310
+[PB Info 2026-Dec-07 21:50:54] chr8:93268801	11.5	8357653	726752
+[PB Info 2026-Dec-07 21:51:04] chr8:117561601	11.7	8488133	727554
+[PB Info 2026-Dec-07 21:51:14] chr8:141643201	11.8	8623270	728726
+[PB Info 2026-Dec-07 21:51:24] chr9:16708801	12.0	8750907	729242
+[PB Info 2026-Dec-07 21:51:34] chr9:40310401	12.2	8888239	730540
+[PB Info 2026-Dec-07 21:51:44] chr9:79051201	12.3	9020290	731374
+[PB Info 2026-Dec-07 21:51:54] chr9:103848001	12.5	9154449	732355
+[PB Info 2026-Dec-07 21:52:04] chr9:128361601	12.7	9290719	733477
+[PB Info 2026-Dec-07 21:52:14] chr10:12105601	12.8	9423180	734273
+[PB Info 2026-Dec-07 21:52:24] chr10:32875201	13.0	9552426	734802
+[PB Info 2026-Dec-07 21:52:34] chr10:41515201	13.2	9642738	732359
+[PB Info 2026-Dec-07 21:52:44] chr10:49324801	13.3	9736020	730201
+[PB Info 2026-Dec-07 21:52:54] chr10:84499201	13.5	9865125	730750
+[PB Info 2026-Dec-07 21:53:04] chr10:108384001	13.7	9995522	731379
+[PB Info 2026-Dec-07 21:53:14] chr10:132801601	13.8	10131140	732371
+[PB Info 2026-Dec-07 21:53:24] chr11:20313601	14.0	10256228	732587
+[PB Info 2026-Dec-07 21:53:34] chr11:41644801	14.2	10384388	733015
+[PB Info 2026-Dec-07 21:53:44] chr11:67761601	14.3	10531776	734775
+[PB Info 2026-Dec-07 21:53:54] chr11:91214401	14.5	10660002	735172
+[PB Info 2026-Dec-07 21:54:04] chr11:112747201	14.7	10787002	735477
+[PB Info 2026-Dec-07 21:54:14] chr12:1617601	14.8	10921189	736259
+[PB Info 2026-Dec-07 21:54:24] chr12:23404801	15.0	11045945	736396
+[PB Info 2026-Dec-07 21:54:34] chr12:46094401	15.2	11180293	737162
+[PB Info 2026-Dec-07 21:54:44] chr12:68990401	15.3	11309457	737573
+[PB Info 2026-Dec-07 21:54:54] chr12:91953601	15.5	11435395	737767
+[PB Info 2026-Dec-07 21:55:04] chr12:114902401	15.7	11565837	738244
+[PB Info 2026-Dec-07 21:55:14] chr13:16156801	15.8	11673341	737263
+[PB Info 2026-Dec-07 21:55:24] chr13:33763201	16.0	11792035	737002
+[PB Info 2026-Dec-07 21:55:34] chr13:55440001	16.2	11914293	736966
+[PB Info 2026-Dec-07 21:55:44] chr13:76046401	16.3	12033222	736727
+[PB Info 2026-Dec-07 21:55:54] chr13:96801601	16.5	12154895	736660
+[PB Info 2026-Dec-07 21:56:04] chr14:21033601	16.7	12272464	736347
+[PB Info 2026-Dec-07 21:56:14] chr14:41030401	16.8	12393098	736223
+[PB Info 2026-Dec-07 21:56:24] chr14:62044801	17.0	12514017	736118
+[PB Info 2026-Dec-07 21:56:34] chr14:84148801	17.2	12639142	736260
+[PB Info 2026-Dec-07 21:56:44] chr15:23409601	17.3	12789414	737850
+[PB Info 2026-Dec-07 21:56:54] chr15:48772801	17.5	12914499	737971
+[PB Info 2026-Dec-07 21:57:04] chr15:68332801	17.7	13037712	737983
+[PB Info 2026-Dec-07 21:57:14] chr15:92702401	17.8	13166018	738281
+[PB Info 2026-Dec-07 21:57:24] chr16:11510401	18.0	13299554	738864
+[PB Info 2026-Dec-07 21:57:34] chr16:26668801	18.2	13413788	738373
+[PB Info 2026-Dec-07 21:57:44] chr16:31329601	18.3	13454060	733857
+[PB Info 2026-Dec-07 21:57:54] chr16:36216001	18.5	13533939	731564
+[PB Info 2026-Dec-07 21:58:04] chr16:36216001	18.7	13637924	730603
+[PB Info 2026-Dec-07 21:58:14] chr16:36216001	18.8	13746424	729898
+[PB Info 2026-Dec-07 21:58:24] chr16:36216001	19.0	13828685	727825
+[PB Info 2026-Dec-07 21:58:34] chr16:56947201	19.2	13938454	727223
+[PB Info 2026-Dec-07 21:58:44] chr17:72403201	19.3	14072246	727874
+[PB Info 2026-Dec-07 21:58:54] chr17:82704001	19.5	14185924	727483
+[PB Info 2026-Dec-07 21:59:04] chr18:25387201	19.7	14325709	728425
+[PB Info 2026-Dec-07 21:59:14] chr18:54720001	19.8	14457217	728935
+[PB Info 2026-Dec-07 21:59:24] chr18:78403201	20.0	14590326	729516
+[PB Info 2026-Dec-07 21:59:34] chr19:22008001	20.2	14725609	730195
+[PB Info 2026-Dec-07 21:59:44] chr19:48206401	20.3	14861763	730906
+[PB Info 2026-Dec-07 21:59:54] chr20:12393601	20.5	14996151	731519
+[PB Info 2026-Dec-07 22:00:04] chr20:28742401	20.7	15096331	730467
+[PB Info 2026-Dec-07 22:00:14] chr20:30494401	20.8	15149565	727179
+[PB Info 2026-Dec-07 22:00:24] chr20:61430401	21.0	15263015	726810
+[PB Info 2026-Dec-07 22:00:34] chr21:10416001	21.2	15315171	723551
+[PB Info 2026-Dec-07 22:00:44] chr21:36508801	21.3	15438849	723696
+[PB Info 2026-Dec-07 22:00:54] chr22:12720001	21.5	15530348	722341
+[PB Info 2026-Dec-07 22:01:04] chr22:42057601	21.7	15668175	723146
+[PB Info 2026-Dec-07 22:01:14] chrX:24388801	21.8	15880593	727355
+[PB Info 2026-Dec-07 22:01:24] chrX:84230401	22.0	16139622	733619
+[PB Info 2026-Dec-07 22:01:34] chrX:133939201	22.2	16386468	739239
+[PB Info 2026-Dec-07 22:01:44] chrY:10142401	22.3	16507339	739134
+[PB Info 2026-Dec-07 22:02:03] Total time taken: 1359.244663
+[PB Info 2026-Dec-07 22:02:03] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 22:02:03] ||        Program:                         GPU-GATK4 HaplotypeCaller        ||
+[PB Info 2026-Dec-07 22:02:03] ||        Version:                                           4.8.0-1        ||
+[PB Info 2026-Dec-07 22:02:03] ||        Start Time:                       Mon Dec  7 21:39:09 2026        ||
+[PB Info 2026-Dec-07 22:02:03] ||        End Time:                         Mon Dec  7 22:02:03 2026        ||
+[PB Info 2026-Dec-07 22:02:03] ||        Total Time:                          22 minutes 54 seconds        ||
+[PB Info 2026-Dec-07 22:02:03] ------------------------------------------------------------------------------
+/usr/local/parabricks/binaries/bin/htvc /mnt/nvme/ref/Homo_sapiens_assembly38.fasta /mnt/nvme/out/parabricks.bam 4 -o /mnt/nvme/out/parabricks_turnkey.g.vcf.gz -nt 5 --runStreamsPerGPU 1 -g -L /mnt/nvme/ref/wgs_calling_regions.hg38.interval_list --low-memory
+Variant caller done, total time: 23.0 min
+Parabricks haplotypecaller (--gvcf) wall time: 1383.74s (23.06 min)
+=== [Step 3] NVIDIA Parabricks pbrun haplotypecaller (standard VCF, 4x L4 GPUs) ===
+Please visit https://docs.nvidia.com/clara/#parabricks for detailed documentation
+
+[Parabricks Options Mesg]: haplotypecaller auto-configuration: 1 stream(s)/GPU (auto-enabled --htvc-low-memory (device
+below 18000 MiB default requirement); min device memory 15360 MiB, num_gpus=4, partition=False; caps mem=1 perf=1)
+[PB Info 2026-Dec-07 22:02:07] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 22:02:07] ||                 Parabricks accelerated Genomics Pipeline                 ||
+[PB Info 2026-Dec-07 22:02:07] ||                              Version 4.8.0-1                             ||
+[PB Info 2026-Dec-07 22:02:07] ||                         GPU-GATK4 HaplotypeCaller                        ||
+[PB Info 2026-Dec-07 22:02:07] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 22:02:21] 0 /mnt/nvme/out/parabricks.bam/mnt/nvme/out/parabricks_turnkey.vcf.gz
+[PB Info 2026-Dec-07 22:02:21] Multi-stream: 4 GPU(s) x 1 stream(s)/GPU = 4 pipeline(s)
+[PB Info 2026-Dec-07 22:02:21] ProgressMeter -	Current-Locus	Elapsed-Minutes	Regions-Processed	Regions/Minute
+[PB Info 2026-Dec-07 22:02:31] chr1:40329601	0.2	236313	1417878
+[PB Info 2026-Dec-07 22:02:41] chr1:85056001	0.3	488515	1465545
+[PB Info 2026-Dec-07 22:02:51] chr1:122520001	0.5	718596	1437192
+[PB Info 2026-Dec-07 22:03:01] chr1:124238401	0.7	794232	1191348
+[PB Info 2026-Dec-07 22:03:11] chr1:125179201	0.8	805319	966382
+[PB Info 2026-Dec-07 22:03:21] chr1:150979201	1.0	898753	898752
+[PB Info 2026-Dec-07 22:03:31] chr1:218116801	1.2	1143073	979776
+[PB Info 2026-Dec-07 22:03:41] chr2:12859201	1.3	1392905	1044678
+[PB Info 2026-Dec-07 22:03:51] chr2:53328001	1.5	1623126	1082084
+[PB Info 2026-Dec-07 22:04:01] chr2:91881601	1.7	1846559	1107935
+[PB Info 2026-Dec-07 22:04:11] chr2:136296001	1.8	2075561	1132124
+[PB Info 2026-Dec-07 22:04:21] chr2:174009601	2.0	2286537	1143267
+[PB Info 2026-Dec-07 22:04:31] chr2:210000001	2.2	2491948	1150129
+[PB Info 2026-Dec-07 22:04:41] chr3:6638401	2.3	2718567	1165100
+[PB Info 2026-Dec-07 22:04:51] chr3:44889601	2.5	2936743	1174697
+[PB Info 2026-Dec-07 22:05:01] chr3:83049601	2.7	3157422	1184033
+[PB Info 2026-Dec-07 22:05:11] chr3:120672001	2.8	3372870	1190424
+[PB Info 2026-Dec-07 22:05:21] chr3:160353601	3.0	3595338	1198445
+[PB Info 2026-Dec-07 22:05:31] chr4:2188801	3.2	3817476	1205517
+[PB Info 2026-Dec-07 22:05:41] chr4:42292801	3.3	4052817	1215845
+[PB Info 2026-Dec-07 22:05:51] chr4:49651201	3.5	4164122	1189749
+[PB Info 2026-Dec-07 22:06:01] chr4:117696001	3.7	4545569	1239699
+[PB Info 2026-Dec-07 22:06:11] chr4:184963201	3.8	4910845	1281090
+[PB Info 2026-Dec-07 22:06:21] chr5:32140801	4.0	5212180	1303045
+[PB Info 2026-Dec-07 22:06:31] chr5:102988801	4.2	5535213	1328450
+[PB Info 2026-Dec-07 22:06:41] chr5:170529601	4.3	5914350	1364850
+[PB Info 2026-Dec-07 22:06:51] chr6:56568001	4.5	6287152	1397144
+[PB Info 2026-Dec-07 22:07:01] chr6:121113601	4.7	6651026	1425219
+[PB Info 2026-Dec-07 22:07:11] chr7:21038401	4.8	6993309	1446891
+[PB Info 2026-Dec-07 22:07:21] chr7:72254401	5.0	7344816	1468963
+[PB Info 2026-Dec-07 22:07:31] chr7:140097601	5.2	7724895	1495140
+[PB Info 2026-Dec-07 22:07:41] chr8:43080001	5.3	8091300	1517118
+[PB Info 2026-Dec-07 22:07:51] chr8:110884801	5.5	8455696	1537399
+[PB Info 2026-Dec-07 22:08:01] chr9:33585601	5.7	8820932	1556635
+[PB Info 2026-Dec-07 22:08:11] chr9:103747201	5.8	9156424	1569672
+[PB Info 2026-Dec-07 22:08:21] chr10:28161601	6.0	9518285	1586380
+[PB Info 2026-Dec-07 22:08:31] chr10:42067201	6.2	9672309	1568482
+[PB Info 2026-Dec-07 22:08:41] chr10:118416001	6.3	10038271	1584990
+[PB Info 2026-Dec-07 22:08:51] chr11:41472001	6.5	10382588	1597320
+[PB Info 2026-Dec-07 22:09:01] chr11:106454401	6.7	10762192	1614328
+[PB Info 2026-Dec-07 22:09:11] chr12:37238401	6.8	11124209	1627933
+[PB Info 2026-Dec-07 22:09:21] chr12:98371201	7.0	11485500	1640785
+[PB Info 2026-Dec-07 22:09:31] chr13:22872001	7.2	11751748	1639778
+[PB Info 2026-Dec-07 22:09:41] chr13:84888001	7.3	12098883	1649847
+[PB Info 2026-Dec-07 22:09:51] chr14:46708801	7.5	12432982	1657730
+[PB Info 2026-Dec-07 22:10:01] chr15:24835201	7.7	12803254	1669989
+[PB Info 2026-Dec-07 22:10:11] chr15:90633601	7.8	13163013	1680384
+[PB Info 2026-Dec-07 22:10:21] chr16:27110401	8.0	13400198	1675024
+[PB Info 2026-Dec-07 22:10:31] chr16:34588801	8.2	13438089	1645480
+[PB Info 2026-Dec-07 22:10:41] chr16:46387201	8.3	13551725	1626207
+[PB Info 2026-Dec-07 22:10:51] chr17:26601601	8.5	13845681	1628903
+[PB Info 2026-Dec-07 22:11:01] chr18:105601	8.7	14151028	1632810
+[PB Info 2026-Dec-07 22:11:11] chr18:59726401	8.8	14484677	1639774
+[PB Info 2026-Dec-07 22:11:21] chr19:45705601	9.0	14848225	1649802
+[PB Info 2026-Dec-07 22:11:31] chr20:29107201	9.2	15091307	1646324
+[PB Info 2026-Dec-07 22:11:41] chr20:36849601	9.3	15239099	1632760
+[PB Info 2026-Dec-07 22:11:51] chr21:10454401	9.5	15365061	1617374
+[PB Info 2026-Dec-07 22:12:01] chr22:21604801	9.7	15590402	1612800
+[PB Info 2026-Dec-07 22:12:11] chrX:61142401	9.8	15976938	1624773
+[PB Info 2026-Dec-07 22:12:21] chrX:146889601	10.0	16377750	1637775
+[PB Info 2026-Dec-07 22:12:31] Total time taken: 610.715747
+[PB Info 2026-Dec-07 22:12:31] ------------------------------------------------------------------------------
+[PB Info 2026-Dec-07 22:12:31] ||        Program:                         GPU-GATK4 HaplotypeCaller        ||
+[PB Info 2026-Dec-07 22:12:31] ||        Version:                                           4.8.0-1        ||
+[PB Info 2026-Dec-07 22:12:31] ||        Start Time:                       Mon Dec  7 22:02:07 2026        ||
+[PB Info 2026-Dec-07 22:12:31] ||        End Time:                         Mon Dec  7 22:12:31 2026        ||
+[PB Info 2026-Dec-07 22:12:31] ||        Total Time:                          10 minutes 24 seconds        ||
+[PB Info 2026-Dec-07 22:12:31] ------------------------------------------------------------------------------
+/usr/local/parabricks/binaries/bin/htvc /mnt/nvme/ref/Homo_sapiens_assembly38.fasta /mnt/nvme/out/parabricks.bam 4 -o /mnt/nvme/out/parabricks_turnkey.vcf.gz -nt 5 --runStreamsPerGPU 1 -L /mnt/nvme/ref/wgs_calling_regions.hg38.interval_list --low-memory
+Variant caller done, total time: 10.4 min
+Parabricks haplotypecaller (standard VCF) wall time: 626.67s (10.44 min)
+=== [Step 4] Running official Illumina hap.py v0.3.15 & happy-eval v0.2.4 on Parabricks turnkey VCF ===
+2026-12-07 22:12:49,745 WARNING  No reference file found at default locations. You can set the environment variable 'HGREF' or 'HG19' to point to a suitable Fasta file.
+2026-12-07 22:12:56,794 ERROR    Unknown arguments specified : ['/mnt/nvme/ref/Homo_sapiens_assembly38.fasta'] 
+usage: Haplotype Comparison [-h] [-v] [-r REF] [-o REPORTS_PREFIX]
+                            [--scratch-prefix SCRATCH_PREFIX] [--keep-scratch]
+                            [-t {xcmp,ga4gh}] [-f FP_BEDFILE]
+                            [--stratification STRAT_TSV]
+                            [--stratification-region STRAT_REGIONS]
+                            [--stratification-fixchr] [-V] [-X]
+                            [--no-write-counts] [--output-vtc]
+                            [--preserve-info] [--roc ROC] [--no-roc]
+                            [--roc-regions ROC_REGIONS]
+                            [--roc-filter ROC_FILTER] [--roc-delta ROC_DELTA]
+                            [--ci-alpha CI_ALPHA] [--no-json]
+                            [--location LOCATIONS] [--pass-only]
+                            [--filters-only FILTERS_ONLY] [-R REGIONS_BEDFILE]
+                            [-T TARGETS_BEDFILE] [-L] [--no-leftshift]
+                            [--decompose] [-D] [--bcftools-norm] [--fixchr]
+                            [--no-fixchr] [--bcf] [--somatic]
+                            [--set-gt {half,hemi,het,hom,first}]
+                            [--filter-nonref] [--convert-gvcf-to-vcf]
+                            [--gender {male,female,auto,none}]
+                            [--convert-gvcf-truth] [--convert-gvcf-query]
+                            [--preprocess-truth] [--usefiltered-truth]
+                            [--preprocessing-window-size PREPROCESS_WINDOW]
+                            [--adjust-conf-regions] [--no-adjust-conf-regions]
+                            [--unhappy] [-w WINDOW]
+                            [--xcmp-enumeration-threshold MAX_ENUM]
+                            [--xcmp-expand-hapblocks HB_EXPAND]
+                            [--threads THREADS]
+                            [--engine {xcmp,vcfeval,scmp-somatic,scmp-distance}]
+                            [--engine-vcfeval-path ENGINE_VCFEVAL]
+                            [--engine-vcfeval-template ENGINE_VCFEVAL_TEMPLATE]
+                            [--scmp-distance ENGINE_SCMP_DISTANCE]
+                            [--lose-match-distance ENGINE_SCMP_DISTANCE]
+                            [--logfile LOGFILE] [--verbose | --quiet]
+                            [_vcfs [_vcfs ...]]
+
+positional arguments:
+  _vcfs                 Two VCF files.
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -v, --version         Show version number and exit.
+  -r REF, --reference REF
+                        Specify a reference file.
+  -o REPORTS_PREFIX, --report-prefix REPORTS_PREFIX
+                        Filename prefix for report output.
+  --scratch-prefix SCRATCH_PREFIX
+                        Directory for scratch files.
+  --keep-scratch        Filename prefix for scratch report output.
+  -t {xcmp,ga4gh}, --type {xcmp,ga4gh}
+                        Annotation format in input VCF file.
+  -f FP_BEDFILE, --false-positives FP_BEDFILE
+                        False positive / confident call regions (.bed or
+                        .bed.gz). Calls outside these regions will be labelled
+                        as UNK.
+  --stratification STRAT_TSV
+                        Stratification file list (TSV format -- first column
+                        is region name, second column is file name).
+  --stratification-region STRAT_REGIONS
+                        Add single stratification region, e.g.
+                        --stratification-region TEST:test.bed
+  --stratification-fixchr
+                        Add chr prefix to stratification files if necessary
+  -V, --write-vcf       Write an annotated VCF.
+  -X, --write-counts    Write advanced counts and metrics.
+  --no-write-counts     Do not write advanced counts and metrics.
+  --output-vtc          Write VTC field in the final VCF which gives the
+                        counts each position has contributed to.
+  --preserve-info       When using XCMP, preserve and merge the INFO fields in
+                        truth and query. Useful for ROC computation.
+  --roc ROC             Select a feature to produce a ROC on (INFO feature,
+                        QUAL, GQX, ...).
+  --no-roc              Disable ROC computation and only output summary
+                        statistics for more concise output.
+  --roc-regions ROC_REGIONS
+                        Select a list of regions to compute ROCs in. By
+                        default, only the '*' region will produce ROC output
+                        (aggregate variant counts).
+  --roc-filter ROC_FILTER
+                        Select a filter to ignore when making ROCs.
+  --roc-delta ROC_DELTA
+                        Minimum spacing between ROC QQ levels.
+  --ci-alpha CI_ALPHA   Confidence level for Jeffrey's CI for recall,
+                        precision and fraction of non-assessed calls.
+  --no-json             Disable JSON file output.
+  --location LOCATIONS, -l LOCATIONS
+                        Comma-separated list of locations [use naming after
+                        preprocessing], when not specified will use whole VCF.
+  --pass-only           Keep only PASS variants.
+  --filters-only FILTERS_ONLY
+                        Specify a comma-separated list of filters to apply (by
+                        default all filters are ignored / passed on.
+  -R REGIONS_BEDFILE, --restrict-regions REGIONS_BEDFILE
+                        Restrict analysis to given (sparse) regions (using -R
+                        in bcftools).
+  -T TARGETS_BEDFILE, --target-regions TARGETS_BEDFILE
+                        Restrict analysis to given (dense) regions (using -T
+                        in bcftools).
+  -L, --leftshift       Left-shift variants safely.
+  --no-leftshift        Do not left-shift variants safely.
+  --decompose           Decompose variants into primitives. This results in
+                        more granular counts.
+  -D, --no-decompose    Do not decompose variants into primitives.
+  --bcftools-norm       Enable preprocessing through bcftools norm -c x -D
+                        (requires external preprocessing to be switched on).
+  --fixchr              Add chr prefix to VCF records where necessary
+                        (default: auto, attempt to match reference).
+  --no-fixchr           Do not add chr prefix to VCF records (default: auto,
+                        attempt to match reference).
+  --bcf                 Use BCF internally. This is the default when the input
+                        file is in BCF format already. Using BCF can speed up
+                        temp file access, but may fail for VCF files that have
+                        broken headers or records that don't comply with the
+                        header.
+  --somatic             Assume the input file is a somatic call file and
+                        squash all columns into one, putting all FORMATs into
+                        INFO + use half genotypes (see also --set-gt). This
+                        will replace all sample columns and replace them with
+                        a single one.
+  --set-gt {half,hemi,het,hom,first}
+                        This is used to treat Strelka somatic files Possible
+                        values for this parameter: half / hemi / het / hom /
+                        half to assign one of the following genotypes to the
+                        resulting sample: 1 | 0/1 | 1/1 | ./1. This will
+                        replace all sample columns and replace them with a
+                        single one.
+  --filter-nonref       Remove any variants genotyped as <NON_REF>.
+  --convert-gvcf-to-vcf
+                        Convert the input set from genome VCF format to a VCF
+                        before processing.
+  --gender {male,female,auto,none}
+                        Specify sex. This determines how haploid calls on chrX
+                        get treated: for male samples, all non-ref calls (in
+                        the truthset only when running through hap.py) are
+                        given a 1/1 genotype.
+  --convert-gvcf-truth  Convert the truth set from genome VCF format to a VCF
+                        before processing.
+  --convert-gvcf-query  Convert the query set from genome VCF format to a VCF
+                        before processing.
+  --preprocess-truth    Preprocess truth file with same settings as query
+                        (default is to accept truth in original format).
+  --usefiltered-truth   Use filtered variant calls in truth file (by default,
+                        only PASS calls in the truth file are used)
+  --preprocessing-window-size PREPROCESS_WINDOW
+                        Preprocessing window size (variants further apart than
+                        that size are not expected to interfere).
+  --adjust-conf-regions
+                        Adjust confident regions to include variant locations.
+                        Note this will only include variants that are included
+                        in the CONF regions already when viewing with
+                        bcftools; this option only makes sure insertions are
+                        padded correctly in the CONF regions (to capture
+                        these, both the base before and after must be
+                        contained in the bed file).
+  --no-adjust-conf-regions
+                        Do not adjust confident regions for insertions.
+  --unhappy, --no-haplotype-comparison
+                        Disable haplotype comparison (only count direct GT
+                        matches as TP).
+  -w WINDOW, --window-size WINDOW
+                        Minimum distance between variants such that they fall
+                        into the same superlocus.
+  --xcmp-enumeration-threshold MAX_ENUM
+                        Enumeration threshold / maximum number of sequences to
+                        enumerate per block.
+  --xcmp-expand-hapblocks HB_EXPAND
+                        Expand haplotype blocks by this many basepairs left
+                        and right.
+  --threads THREADS     Number of threads to use.
+  --engine {xcmp,vcfeval,scmp-somatic,scmp-distance}
+                        Comparison engine to use.
+  --engine-vcfeval-path ENGINE_VCFEVAL
+                        This parameter should give the path to the "rtg"
+                        executable. The default is rtg
+  --engine-vcfeval-template ENGINE_VCFEVAL_TEMPLATE
+                        Vcfeval needs the reference sequence formatted in its
+                        own file format (SDF -- run rtg format -o ref.SDF
+                        ref.fa). You can specify this here to save time when
+                        running hap.py with vcfeval. If no SDF folder is
+                        specified, hap.py will create a temporary one.
+  --scmp-distance ENGINE_SCMP_DISTANCE
+                        For distance-based matching (vcfeval and scmp), this
+                        is the distance between variants to use.
+  --lose-match-distance ENGINE_SCMP_DISTANCE
+                        For distance-based matching (vcfeval and scmp), this
+                        is the distance between variants to use.
+  --logfile LOGFILE     Write logging information into file rather than to
+                        stderr
+  --verbose             Raise logging level from warning to info.
+  --quiet               Set logging level to output errors only.
+[2026-12-07T22:12:56Z] Node C (4x GPU) exiting with rc=1; syncing final logs to s3://cladecall-bench-668100850015/results/node-c-parabricks-4xl4 and terminating...

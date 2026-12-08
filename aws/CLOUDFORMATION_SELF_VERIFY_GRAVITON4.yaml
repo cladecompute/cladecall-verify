@@ -49,8 +49,8 @@ Parameters:
       - giab-full-chr20
       - custom-bam
     Description: >-
-      giab-chr20 (~6 min, ~$0.10 Spot): 10 Mb GIAB HG002 chr20:10M-20M 30x GVCF;
-      giab-full-chr20 (~12 min, ~$0.20 Spot): full 57.94 Mb chr20 30x GVCF;
+      giab-chr20 (~8 min, ~$0.12 Spot): 10 Mb GIAB HG002 chr20:10M-20M 30x GVCF;
+      giab-full-chr20 (~12 min, ~$0.20 Spot): full human chr20 (64.44 Mb contig) 30x GVCF;
       custom-bam: verify your own S3 BAM inside your VPC.
   ResultsBucket:
     Type: String
@@ -279,7 +279,7 @@ Resources:
                 bash -euo pipefail -c 'samtools faidx /w/ref.fa && java -Xmx4g -jar /opt/broad.jar CreateSequenceDictionary -R /w/ref.fa -O /w/ref.dict'
               GIAB_URL="https://giab.s3.amazonaws.com/data/AshkenazimTrio/HG002_NA24385_son/NIST_HiSeq_HG002_Homogeneity-10953946/NHGRI_Illumina300X_AJtrio_novoalign_bams/HG002.GRCh38.60x.1.bam"
               docker run --rm -v /mnt/nvme/work:/w "${!CFN_IMAGE_URI}" \
-                bash -euo pipefail -c "samtools view -@ 16 -s 42.5 -b '$GIAB_URL' '$INTERVAL' -o /w/sample.bam && samtools index -@ 16 /w/sample.bam"
+                bash -euo pipefail -c "samtools view -@ 16 -s 42.5 -u '$GIAB_URL' '$INTERVAL' | samtools addreplacerg -@ 16 -r \$'@RG\tID:HG002\tSM:HG002\tPL:ILLUMINA' -o /w/sample.bam - && samtools index -@ 16 /w/sample.bam"
             fi
 
             # 4. Run unmodified Broad 4.5.0.0 vs CladeCall (--network=none)
@@ -287,8 +287,8 @@ Resources:
             docker run --rm --network=none -v /mnt/nvme/work:/w -v /mnt/nvme/out:/out -v "$STOCK_JAR:/opt/broad.jar:ro" "${!CFN_IMAGE_URI}" \
               java -Xmx16g -jar /opt/broad.jar HaplotypeCaller -R /w/ref.fa -I /w/sample.bam -L "$INTERVAL" -ERC GVCF --native-pair-hmm-threads 4 -O /out/stock.g.vcf.gz
             T1=$(python3 -c 'import time; print(time.monotonic())')
-            docker run --rm --network=none "${!LIC_ARGS[@]}" -v /mnt/nvme/work:/w -v /mnt/nvme/out:/out -e GATK_ACCEL_HEAP=16g "${!CFN_IMAGE_URI}" \
-              gatk-accel HaplotypeCaller -R /w/ref.fa -I /w/sample.bam -L "$INTERVAL" -ERC GVCF --native-pair-hmm-threads 4 -O /out/accel.g.vcf.gz
+            docker run --rm --network=none "${!LIC_ARGS[@]}" -v /mnt/nvme/work:/w -v /mnt/nvme/out:/out -e GATK_ACCEL_HEAP=16g -e GATK_ACCEL_THREADS=4 "${!CFN_IMAGE_URI}" \
+              gatk-accel HaplotypeCaller -R /w/ref.fa -I /w/sample.bam -L "$INTERVAL" -ERC GVCF -O /out/accel.g.vcf.gz
             T2=$(python3 -c 'import time; print(time.monotonic())')
 
             # 5. Compute 64-char SHA-256 digests and emit JSON + Markdown + HTML QMS reports

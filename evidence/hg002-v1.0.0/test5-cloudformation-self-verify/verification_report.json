@@ -1,0 +1,31 @@
+{
+  "schema": "cladecall.equivalence-verification.v1",
+  "generated_utc": "2026-12-07T20:32:05Z",
+  "laboratory": "Clade Compute Official Self-Verify Evidence Run",
+  "host": {
+    "platform": "Linux-7.0.0-1021-aws-aarch64-with-glibc2.39",
+    "machine": "aarch64",
+    "cpus": 64
+  },
+  "provenance": {
+    "container_image": "668100850015.dkr.ecr.us-east-1.amazonaws.com/cladecall:v1.0.0",
+    "broad_gatk_4_5_0_0_jar_sha256": "7c5505c9ada6a49075635031ff488cf277b1266de57eeffb95a5a30ce0cd39b9",
+    "network_isolation": "--network=none"
+  },
+  "erc_mode": "GVCF",
+  "all_passed": true,
+  "samples": [
+    {
+      "sample": "giab-chr20",
+      "intervals": "chr20:10000001-20000000",
+      "records": 1607357,
+      "stock_records": 1607357,
+      "stock_sha256": "738abca54808effd7572c9bc7dbdb2a26fa68ccfc1a0509211166f4c59a88d36",
+      "accel_sha256": "738abca54808effd7572c9bc7dbdb2a26fa68ccfc1a0509211166f4c59a88d36",
+      "identical": true,
+      "stock_wall_sec": 275.92,
+      "accel_wall_sec": 20.78,
+      "speedup": 13.28
+    }
+  ]
+}

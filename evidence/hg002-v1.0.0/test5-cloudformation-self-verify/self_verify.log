@@ -1,0 +1,376 @@
+=== CladeCall 1-Click Self-Verification (Mode=giab-chr20) ===
+dpkg-preconfigure: unable to re-open stdin: No such file or directory
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+mdadm: chunk size defaults to 512K
+mdadm: Defaulting to version 1.2 metadata
+mdadm: array /dev/md0 started.
+log stripe unit (524288 bytes) is too large (maximum is 256KiB)
+log stripe unit adjusted to 32KiB
+Stopping 'docker.service', but its triggering units are still active:
+docker.socket
+
+WARNING! Your credentials are stored unencrypted in '/root/.docker/config.json'.
+Configure a credential helper to remove this warning. See
+https://docs.docker.com/go/credential-store/
+
+Login Succeeded
+v1.0.0: Pulling from cladecall
+4f3faf5f523e: Pulling fs layer
+6afe45431a2e: Pulling fs layer
+8b9d75e61d82: Pulling fs layer
+a5ace39bb1d5: Pulling fs layer
+6009634f8fed: Pulling fs layer
+bf8a1ba4e00a: Pulling fs layer
+0f19f514d4f0: Pulling fs layer
+b9f7e7181d45: Pulling fs layer
+e02741c03328: Pulling fs layer
+ca1f404389e8: Pulling fs layer
+eae589dd4a2c: Pulling fs layer
+be8bb2cda4e8: Pulling fs layer
+1bb3892d4c27: Pulling fs layer
+ae21c50bbb2d: Pulling fs layer
+fd115c954c7c: Pulling fs layer
+190bfb977ae8: Pulling fs layer
+6afe45431a2e: Download complete
+eae589dd4a2c: Download complete
+8b9d75e61d82: Download complete
+1bb3892d4c27: Download complete
+0f19f514d4f0: Download complete
+ae21c50bbb2d: Download complete
+fd115c954c7c: Download complete
+190bfb977ae8: Download complete
+bf8a1ba4e00a: Download complete
+ca1f404389e8: Download complete
+b9f7e7181d45: Download complete
+6009634f8fed: Download complete
+4f3faf5f523e: Download complete
+a5ace39bb1d5: Download complete
+be8bb2cda4e8: Download complete
+4f3faf5f523e: Pull complete
+a5ace39bb1d5: Pull complete
+8b9d75e61d82: Pull complete
+fd115c954c7c: Pull complete
+be8bb2cda4e8: Pull complete
+6afe45431a2e: Pull complete
+0f19f514d4f0: Pull complete
+ae21c50bbb2d: Pull complete
+6009634f8fed: Pull complete
+b9f7e7181d45: Pull complete
+e02741c03328: Download complete
+eae589dd4a2c: Pull complete
+1bb3892d4c27: Pull complete
+190bfb977ae8: Pull complete
+bf8a1ba4e00a: Pull complete
+ca1f404389e8: Pull complete
+e02741c03328: Pull complete
+Digest: sha256:5279c8693517bc2e6e762b01eb031540d81d303fa7fac0143a09762275875441
+Status: Downloaded newer image for 668100850015.dkr.ecr.us-east-1.amazonaws.com/cladecall:v1.0.0
+668100850015.dkr.ecr.us-east-1.amazonaws.com/cladecall:v1.0.0
+=== gatk-accel-pro Enterprise Self-Test & Air-Gap Diagnostic ===
+Host Arch      : aarch64 (64 vCPUs)
+Host RAM       : 123.5 GB
+Java Runtime   : openjdk version "21.0.13.1" 2026-11-17 LTS
+Native Engine  : /opt/gatk-accel/libgatk_native_assembly.so (1.5M)
+GATK JAR       : /opt/gatk-accel/gatk-accel.jar (423M)
+Tool bwa-mem3  : OK (0.18.0)
+Tool dupblaster: OK (dupblaster 0.3.1)
+Tool mako      : OK (mako 0.1.9 (rev cd06480))
+Tool samtools  : OK (samtools 1.19.2)
+Tool bcftools  : OK (bcftools 1.19)
+Tool minimap2  : OK (2.26-r1175)
+Tool pigz      : OK (pigz 2.8)
+License Notices: OK (/opt/gatk-accel/THIRD_PARTY_LICENSES.txt)
+=== AWS Marketplace Entitlement ===
+[gatk-accel-marketplace] offline license (file:/etc/gatk-accel/eval.lic [EVAL-20261207-7d60 (Clade Systems LLC Internal Verification)]) takes priority; AWS Marketplace metering skipped
+=== Verifying Offline Ed25519 License & Native JNI Load ===
+ERROR StatusConsoleListener Could not determine local host name
+ java.net.UnknownHostException: 12d9a05b367c: 12d9a05b367c: Temporary failure in name resolution
+	at java.base/java.net.InetAddress.getLocalHost(Unknown Source)
+	at org.apache.logging.log4j.core.util.NetUtils.getLocalHostname(NetUtils.java:56)
+	at org.apache.logging.log4j.core.LoggerContext.lambda$setConfiguration$0(LoggerContext.java:615)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(Unknown Source)
+	at org.apache.logging.log4j.core.LoggerContext.setConfiguration(LoggerContext.java:615)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:694)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:711)
+	at org.apache.logging.log4j.core.LoggerContext.start(LoggerContext.java:253)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:155)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:47)
+	at org.apache.logging.log4j.LogManager.getContext(LogManager.java:196)
+	at org.apache.logging.log4j.LogManager.getLogger(LogManager.java:599)
+	at org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCallerScatterMain.<clinit>(HaplotypeCallerScatterMain.java:62)
+	at org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCallerFastMain.main(HaplotypeCallerFastMain.java:20)
+Caused by: java.net.UnknownHostException: 12d9a05b367c: Temporary failure in name resolution
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Unknown Source)
+	at java.base/java.net.InetAddress$PlatformResolver.lookupByName(Unknown Source)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(Unknown Source)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(Unknown Source)
+	at java.base/java.net.InetAddress.getAllByName0(Unknown Source)
+	... 14 more
+gatk-accel-pro license: VALID | id=EVAL-20261207-7d60 | org=Clade Systems LLC Internal Verification | tier=eval | expires=2027-01-06 (30d remaining) | max_cores=64 | source=file:/etc/gatk-accel/eval.lic
+ERROR StatusConsoleListener Could not determine local host name
+ java.net.UnknownHostException: 147bc2172a00: 147bc2172a00: Temporary failure in name resolution
+	at java.base/java.net.InetAddress.getLocalHost(Unknown Source)
+	at org.apache.logging.log4j.core.util.NetUtils.getLocalHostname(NetUtils.java:56)
+	at org.apache.logging.log4j.core.LoggerContext.lambda$setConfiguration$0(LoggerContext.java:615)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(Unknown Source)
+	at org.apache.logging.log4j.core.LoggerContext.setConfiguration(LoggerContext.java:615)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:694)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:711)
+	at org.apache.logging.log4j.core.LoggerContext.start(LoggerContext.java:253)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:155)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:47)
+	at org.apache.logging.log4j.LogManager.getContext(LogManager.java:196)
+	at org.apache.logging.log4j.LogManager.getLogger(LogManager.java:599)
+	at org.broadinstitute.hellbender.utils.Utils.<clinit>(Utils.java:72)
+	at org.broadinstitute.hellbender.Main.<clinit>(Main.java:45)
+Caused by: java.net.UnknownHostException: 147bc2172a00: Temporary failure in name resolution
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Unknown Source)
+	at java.base/java.net.InetAddress$PlatformResolver.lookupByName(Unknown Source)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(Unknown Source)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(Unknown Source)
+	at java.base/java.net.InetAddress.getAllByName0(Unknown Source)
+	... 14 more
+20:26:53.651 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/opt/broad.jar!/com/intel/gkl/native/libgkl_compression.so
+20:26:53.661 WARN  NativeLibraryLoader - Unable to load libgkl_compression.so from native/libgkl_compression.so (/tmp/libgkl_compression12170305916390162344.so: /tmp/libgkl_compression12170305916390162344.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+20:26:53.662 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/opt/broad.jar!/com/intel/gkl/native/libgkl_compression.so
+20:26:53.666 WARN  NativeLibraryLoader - Unable to load libgkl_compression.so from native/libgkl_compression.so (/tmp/libgkl_compression15977883070668022535.so: /tmp/libgkl_compression15977883070668022535.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+[Mon Dec 07 20:26:53 UTC 2026] CreateSequenceDictionary --OUTPUT /w/ref.dict --REFERENCE /w/ref.fa --TRUNCATE_NAMES_AT_WHITESPACE true --NUM_SEQUENCES 2147483647 --VERBOSITY INFO --QUIET false --VALIDATION_STRINGENCY STRICT --COMPRESSION_LEVEL 2 --MAX_RECORDS_IN_RAM 500000 --CREATE_INDEX false --CREATE_MD5_FILE false --help false --version false --showHidden false --USE_JDK_DEFLATER false --USE_JDK_INFLATER false
+[Mon Dec 07 20:27:01 UTC 2026] picard.sam.CreateSequenceDictionary done. Elapsed time: 0.13 minutes.
+Runtime.totalMemory()=3210739712
+Tool returned:
+0
+ERROR StatusConsoleListener Could not determine local host name
+ java.net.UnknownHostException: 6e618db57f88: 6e618db57f88: Temporary failure in name resolution
+	at java.base/java.net.InetAddress.getLocalHost(Unknown Source)
+	at org.apache.logging.log4j.core.util.NetUtils.getLocalHostname(NetUtils.java:56)
+	at org.apache.logging.log4j.core.LoggerContext.lambda$setConfiguration$0(LoggerContext.java:615)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(Unknown Source)
+	at org.apache.logging.log4j.core.LoggerContext.setConfiguration(LoggerContext.java:615)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:694)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:711)
+	at org.apache.logging.log4j.core.LoggerContext.start(LoggerContext.java:253)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:155)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:47)
+	at org.apache.logging.log4j.LogManager.getContext(LogManager.java:196)
+	at org.apache.logging.log4j.LogManager.getLogger(LogManager.java:599)
+	at org.broadinstitute.hellbender.utils.Utils.<clinit>(Utils.java:72)
+	at org.broadinstitute.hellbender.Main.<clinit>(Main.java:45)
+Caused by: java.net.UnknownHostException: 6e618db57f88: Temporary failure in name resolution
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Unknown Source)
+	at java.base/java.net.InetAddress$PlatformResolver.lookupByName(Unknown Source)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(Unknown Source)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(Unknown Source)
+	at java.base/java.net.InetAddress.getAllByName0(Unknown Source)
+	... 14 more
+20:27:08.314 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/opt/broad.jar!/com/intel/gkl/native/libgkl_compression.so
+20:27:08.336 WARN  NativeLibraryLoader - Unable to load libgkl_compression.so from native/libgkl_compression.so (/tmp/libgkl_compression8970761948654481430.so: /tmp/libgkl_compression8970761948654481430.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+20:27:08.339 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/opt/broad.jar!/com/intel/gkl/native/libgkl_compression.so
+20:27:08.343 WARN  NativeLibraryLoader - Unable to load libgkl_compression.so from native/libgkl_compression.so (/tmp/libgkl_compression9653847927762787710.so: /tmp/libgkl_compression9653847927762787710.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+20:27:08.402 INFO  HaplotypeCaller - ------------------------------------------------------------
+20:27:08.404 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v4.5.0.0
+20:27:08.404 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+20:27:08.404 INFO  HaplotypeCaller - Initializing engine
+20:27:08.433 WARN  IntelInflaterFactory - IntelInflater is not supported, using Java.util.zip.Inflater
+20:27:08.434 WARN  IntelInflaterFactory - IntelInflater is not supported, using Java.util.zip.Inflater
+20:27:08.526 INFO  IntervalArgumentCollection - Processing 10000000 bp from intervals
+20:27:08.530 INFO  HaplotypeCaller - Done initializing engine
+20:27:08.531 INFO  HaplotypeCallerEngine - Tool is in reference confidence mode and the annotation, the following changes will be made to any specified annotations: 'StrandBiasBySample' will be enabled. 'ChromosomeCounts', 'FisherStrand', 'StrandOddsRatio' and 'QualByDepth' annotations have been disabled
+20:27:08.540 INFO  NativeLibraryLoader - Loading libgkl_utils.so from jar:file:/opt/broad.jar!/com/intel/gkl/native/libgkl_utils.so
+20:27:08.541 WARN  NativeLibraryLoader - Unable to load libgkl_utils.so from native/libgkl_utils.so (/tmp/libgkl_utils14595147969079608420.so: /tmp/libgkl_utils14595147969079608420.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+20:27:08.541 WARN  IntelSmithWaterman - Intel GKL Utils not loaded
+20:27:08.541 INFO  SmithWatermanAligner - AVX accelerated SmithWaterman implementation is not supported, falling back to the Java implementation
+20:27:08.543 INFO  HaplotypeCallerEngine - Standard Emitting and Calling confidence set to -0.0 for reference-model confidence output
+20:27:08.543 INFO  HaplotypeCallerEngine - All sites annotated with PLs forced to true for reference-model confidence output
+20:27:08.549 INFO  NativeLibraryLoader - Loading libgkl_utils.so from jar:file:/opt/broad.jar!/com/intel/gkl/native/libgkl_utils.so
+20:27:08.549 WARN  NativeLibraryLoader - Unable to load libgkl_utils.so from native/libgkl_utils.so (/tmp/libgkl_utils10426086453393467344.so: /tmp/libgkl_utils10426086453393467344.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+20:27:08.549 WARN  IntelPairHmm - Intel GKL Utils not loaded
+20:27:08.549 INFO  PairHMM - OpenMP multi-threaded AVX-accelerated native PairHMM implementation is not supported
+20:27:08.550 INFO  NativeLibraryLoader - Loading libgkl_utils.so from jar:file:/opt/broad.jar!/com/intel/gkl/native/libgkl_utils.so
+20:27:08.550 WARN  NativeLibraryLoader - Unable to load libgkl_utils.so from native/libgkl_utils.so (/tmp/libgkl_utils3779168566254205560.so: /tmp/libgkl_utils3779168566254205560.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+20:27:08.550 WARN  IntelPairHmm - Intel GKL Utils not loaded
+20:27:08.550 WARN  PairHMM - ***WARNING: Machine does not have the AVX instruction set support needed for the accelerated AVX PairHmm. Falling back to the MUCH slower LOGLESS_CACHING implementation!
+20:27:08.552 WARN  IntelDeflaterFactory - Intel Deflater not supported, using Java.util.zip.Deflater
+20:27:08.592 INFO  ProgressMeter - Starting traversal
+20:27:08.593 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+20:27:09.110 WARN  InbreedingCoeff - InbreedingCoeff will not be calculated at position chr20:10002077 and possibly subsequent; at least 10 samples must have called genotypes
+20:27:18.632 INFO  ProgressMeter -       chr20:10236338              0.2                  1270           7590.4
+20:27:28.665 INFO  ProgressMeter -       chr20:10538779              0.3                  2870           8579.1
+20:27:38.676 INFO  ProgressMeter -       chr20:10976491              0.5                  4910           9792.9
+20:27:48.705 INFO  ProgressMeter -       chr20:11430073              0.7                  7090          10605.3
+20:27:58.834 INFO  ProgressMeter -       chr20:11868691              0.8                  9210          10999.0
+20:28:08.846 INFO  ProgressMeter -       chr20:12239892              1.0                 11060          11013.6
+20:28:18.847 INFO  ProgressMeter -       chr20:12472284              1.2                 12290          10496.2
+20:28:28.870 INFO  ProgressMeter -       chr20:12784287              1.3                 13910          10396.5
+20:28:32.607 WARN  DepthPerSampleHC - Annotation will not be calculated at position chr20:12941819 and possibly subsequent; genotype for sample HG002 is not called
+20:28:32.607 WARN  StrandBiasBySample - Annotation will not be calculated at position chr20:12941819 and possibly subsequent; genotype for sample HG002 is not called
+20:28:38.879 INFO  ProgressMeter -       chr20:13192615              1.5                 15940          10593.0
+20:28:48.886 INFO  ProgressMeter -       chr20:13724962              1.7                 18360          10983.8
+20:28:58.928 INFO  ProgressMeter -       chr20:14230321              1.8                 20680          11245.8
+20:29:08.937 INFO  ProgressMeter -       chr20:14676728              2.0                 22860          11397.4
+20:29:18.976 INFO  ProgressMeter -       chr20:15137360              2.2                 25050          11527.6
+20:29:29.024 INFO  ProgressMeter -       chr20:15578691              2.3                 27220          11629.9
+20:29:39.085 INFO  ProgressMeter -       chr20:15916320              2.5                 28940          11538.2
+20:29:49.259 INFO  ProgressMeter -       chr20:16243605              2.7                 30720          11472.2
+20:29:59.287 INFO  ProgressMeter -       chr20:16520081              2.8                 32170          11308.0
+20:30:09.311 INFO  ProgressMeter -       chr20:16898244              3.0                 33860          11241.8
+20:30:19.342 INFO  ProgressMeter -       chr20:17198127              3.2                 35500          11166.5
+20:30:29.451 INFO  ProgressMeter -       chr20:17509489              3.3                 37080          11076.5
+20:30:39.453 INFO  ProgressMeter -       chr20:17888218              3.5                 39050          11111.6
+20:30:49.461 INFO  ProgressMeter -       chr20:18169774              3.7                 40600          11029.2
+20:30:59.489 INFO  ProgressMeter -       chr20:18452705              3.8                 42220          10971.2
+20:31:09.534 INFO  ProgressMeter -       chr20:18700382              4.0                 43610          10859.9
+20:31:19.595 INFO  ProgressMeter -       chr20:19086175              4.2                 45570          10893.1
+20:31:29.659 INFO  ProgressMeter -       chr20:19496084              4.4                 47630          10946.7
+20:31:39.681 INFO  ProgressMeter -       chr20:19885835              4.5                 49660          10991.3
+20:31:42.865 INFO  HaplotypeCaller - 17338 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+0 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+17338 total reads filtered out of 2104637 reads processed
+20:31:42.865 INFO  ProgressMeter -       chr20:19999418              4.6                 50241          10990.8
+20:31:42.865 INFO  ProgressMeter - Traversal complete. Processed 50241 total regions in 4.6 minutes.
+20:31:42.867 WARN  IntelDeflaterFactory - Intel Deflater not supported, using Java.util.zip.Deflater
+20:31:42.869 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 89.029623943
+20:31:42.869 INFO  SmithWatermanAligner - Total compute time in java Smith-Waterman : 23.78 sec
+20:31:42.870 INFO  HaplotypeCaller - Shutting down engine
+[December 7, 2026, 8:31:42 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 4.58 minutes.
+Runtime.totalMemory()=1107296256
+[gatk-accel-marketplace] offline license (file:/etc/gatk-accel/eval.lic [EVAL-20261207-7d60 (Clade Systems LLC Internal Verification)]) takes priority; AWS Marketplace metering skipped
+ERROR StatusConsoleListener Could not determine local host name
+ java.net.UnknownHostException: f7f02e331c98: f7f02e331c98: Temporary failure in name resolution
+	at java.base/java.net.InetAddress.getLocalHost(Unknown Source)
+	at org.apache.logging.log4j.core.util.NetUtils.getLocalHostname(NetUtils.java:56)
+	at org.apache.logging.log4j.core.LoggerContext.lambda$setConfiguration$0(LoggerContext.java:615)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(Unknown Source)
+	at org.apache.logging.log4j.core.LoggerContext.setConfiguration(LoggerContext.java:615)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:694)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:711)
+	at org.apache.logging.log4j.core.LoggerContext.start(LoggerContext.java:253)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:155)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:47)
+	at org.apache.logging.log4j.LogManager.getContext(LogManager.java:196)
+	at org.apache.logging.log4j.LogManager.getLogger(LogManager.java:599)
+	at org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCallerScatterMain.<clinit>(HaplotypeCallerScatterMain.java:62)
+	at org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCallerFastMain.main(HaplotypeCallerFastMain.java:20)
+Caused by: java.net.UnknownHostException: f7f02e331c98: Temporary failure in name resolution
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Unknown Source)
+	at java.base/java.net.InetAddress$PlatformResolver.lookupByName(Unknown Source)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(Unknown Source)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(Unknown Source)
+	at java.base/java.net.InetAddress.getAllByName0(Unknown Source)
+	... 14 more
+20:31:43.682 INFO  HaplotypeCaller - ------------------------------------------------------------
+20:31:43.687 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) vunspecified-SNAPSHOT
+20:31:43.687 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+20:31:43.688 INFO  HaplotypeCaller - Initializing engine
+20:31:43.933 INFO  IntervalArgumentCollection - Processing 10000000 bp from intervals
+20:31:43.938 INFO  HaplotypeCaller - Done initializing engine
+20:31:43.943 INFO  HaplotypeCallerEngine - Tool is in reference confidence mode and the annotation, the following changes will be made to any specified annotations: 'StrandBiasBySample' will be enabled. 'ChromosomeCounts', 'FisherStrand', 'StrandOddsRatio' and 'QualByDepth' annotations have been disabled
+20:31:43.977 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+20:31:43.983 INFO  HaplotypeCallerEngine - Standard Emitting and Calling confidence set to -0.0 for reference-model confidence output
+20:31:43.983 INFO  HaplotypeCallerEngine - All sites annotated with PLs forced to true for reference-model confidence output
+20:31:44.044 INFO  NativeLibraryLoader - Loading libgkl_utils.so from jar:file:/opt/gatk-accel/gatk-accel.jar!/com/intel/gkl/native/libgkl_utils.so
+20:31:44.049 WARN  NativeLibraryLoader - Unable to load libgkl_utils.so from native/libgkl_utils.so (/tmp/libgkl_utils12282072422707398210.so: /tmp/libgkl_utils12282072422707398210.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+20:31:44.049 WARN  IntelPairHmm - Intel GKL Utils not loaded
+20:31:44.049 INFO  NativeLibraryLoader - Loading libgkl_utils.so from jar:file:/opt/gatk-accel/gatk-accel.jar!/com/intel/gkl/native/libgkl_utils.so
+20:31:44.054 WARN  NativeLibraryLoader - Unable to load libgkl_utils.so from native/libgkl_utils.so (/tmp/libgkl_utils9649611800442805484.so: /tmp/libgkl_utils9649611800442805484.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+20:31:44.054 WARN  IntelPairHmm - Intel GKL Utils not loaded
+20:31:44.054 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+20:31:44.113 INFO  HaplotypeCallerEngine - Tool is in reference confidence mode and the annotation, the following changes will be made to any specified annotations: 'StrandBiasBySample' will be enabled. 'ChromosomeCounts', 'FisherStrand', 'StrandOddsRatio' and 'QualByDepth' annotations have been disabled
+20:31:44.115 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+20:31:44.116 INFO  HaplotypeCallerEngine - Standard Emitting and Calling confidence set to -0.0 for reference-model confidence output
+20:31:44.116 INFO  NativeLibraryLoader - Loading libgkl_utils.so from jar:file:/opt/gatk-accel/gatk-accel.jar!/com/intel/gkl/native/libgkl_utils.so
+20:31:44.117 WARN  NativeLibraryLoader - Unable to load libgkl_utils.so from native/libgkl_utils.so (/tmp/libgkl_utils562542571916987930.so: /tmp/libgkl_utils562542571916987930.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+20:31:44.117 WARN  IntelPairHmm - Intel GKL Utils not loaded
+20:31:44.117 INFO  NativeLibraryLoader - Loading libgkl_utils.so from jar:file:/opt/gatk-accel/gatk-accel.jar!/com/intel/gkl/native/libgkl_utils.so
+20:31:44.117 WARN  NativeLibraryLoader - Unable to load libgkl_utils.so from native/libgkl_utils.so (/tmp/libgkl_utils17818152380723381548.so: /tmp/libgkl_utils17818152380723381548.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+20:31:44.117 WARN  IntelPairHmm - Intel GKL Utils not loaded
+20:31:44.118 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+20:31:44.121 INFO  HaplotypeCallerEngine - Tool is in reference confidence mode and the annotation, the following changes will be made to any specified annotations: 'StrandBiasBySample' will be enabled. 'ChromosomeCounts', 'FisherStrand', 'StrandOddsRatio' and 'QualByDepth' annotations have been disabled
+20:31:44.124 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+20:31:44.124 INFO  HaplotypeCallerEngine - Standard Emitting and Calling confidence set to -0.0 for reference-model confidence output
+20:31:44.124 INFO  NativeLibraryLoader - Loading libgkl_utils.so from jar:file:/opt/gatk-accel/gatk-accel.jar!/com/intel/gkl/native/libgkl_utils.so
+20:31:44.125 WARN  NativeLibraryLoader - Unable to load libgkl_utils.so from native/libgkl_utils.so (/tmp/libgkl_utils14482288038992460791.so: /tmp/libgkl_utils14482288038992460791.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+20:31:44.125 WARN  IntelPairHmm - Intel GKL Utils not loaded
+20:31:44.125 INFO  NativeLibraryLoader - Loading libgkl_utils.so from jar:file:/opt/gatk-accel/gatk-accel.jar!/com/intel/gkl/native/libgkl_utils.so
+20:31:44.125 WARN  NativeLibraryLoader - Unable to load libgkl_utils.so from native/libgkl_utils.so (/tmp/libgkl_utils13025555476590269306.so: /tmp/libgkl_utils13025555476590269306.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+20:31:44.125 WARN  IntelPairHmm - Intel GKL Utils not loaded
+20:31:44.126 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+20:31:44.128 INFO  HaplotypeCallerEngine - Tool is in reference confidence mode and the annotation, the following changes will be made to any specified annotations: 'StrandBiasBySample' will be enabled. 'ChromosomeCounts', 'FisherStrand', 'StrandOddsRatio' and 'QualByDepth' annotations have been disabled
+20:31:44.131 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+20:31:44.131 INFO  HaplotypeCallerEngine - Standard Emitting and Calling confidence set to -0.0 for reference-model confidence output
+20:31:44.132 INFO  NativeLibraryLoader - Loading libgkl_utils.so from jar:file:/opt/gatk-accel/gatk-accel.jar!/com/intel/gkl/native/libgkl_utils.so
+20:31:44.132 WARN  NativeLibraryLoader - Unable to load libgkl_utils.so from native/libgkl_utils.so (/tmp/libgkl_utils5534595073839966019.so: /tmp/libgkl_utils5534595073839966019.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+20:31:44.133 WARN  IntelPairHmm - Intel GKL Utils not loaded
+20:31:44.133 INFO  NativeLibraryLoader - Loading libgkl_utils.so from jar:file:/opt/gatk-accel/gatk-accel.jar!/com/intel/gkl/native/libgkl_utils.so
+20:31:44.133 WARN  NativeLibraryLoader - Unable to load libgkl_utils.so from native/libgkl_utils.so (/tmp/libgkl_utils11712164675806042301.so: /tmp/libgkl_utils11712164675806042301.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+20:31:44.133 WARN  IntelPairHmm - Intel GKL Utils not loaded
+20:31:44.133 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+20:31:44.135 INFO  HaplotypeCallerEngine - Tool is in reference confidence mode and the annotation, the following changes will be made to any specified annotations: 'StrandBiasBySample' will be enabled. 'ChromosomeCounts', 'FisherStrand', 'StrandOddsRatio' and 'QualByDepth' annotations have been disabled
+20:31:44.137 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+20:31:44.137 INFO  HaplotypeCallerEngine - Standard Emitting and Calling confidence set to -0.0 for reference-model confidence output
+20:31:44.138 INFO  NativeLibraryLoader - Loading libgkl_utils.so from jar:file:/opt/gatk-accel/gatk-accel.jar!/com/intel/gkl/native/libgkl_utils.so
+20:31:44.138 WARN  NativeLibraryLoader - Unable to load libgkl_utils.so from native/libgkl_utils.so (/tmp/libgkl_utils14648332522179137223.so: /tmp/libgkl_utils14648332522179137223.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+20:31:44.138 WARN  IntelPairHmm - Intel GKL Utils not loaded
+20:31:44.138 INFO  NativeLibraryLoader - Loading libgkl_utils.so from jar:file:/opt/gatk-accel/gatk-accel.jar!/com/intel/gkl/native/libgkl_utils.so
+20:31:44.139 WARN  NativeLibraryLoader - Unable to load libgkl_utils.so from native/libgkl_utils.so (/tmp/libgkl_utils2809705466780551763.so: /tmp/libgkl_utils2809705466780551763.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+20:31:44.139 WARN  IntelPairHmm - Intel GKL Utils not loaded
+20:31:44.139 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+20:31:44.140 INFO  HaplotypeCaller - Enabled exact ordered active-region calling with 4 isolated workers
+20:31:44.140 INFO  ProgressMeter - Starting traversal
+20:31:44.141 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+20:31:44.419 WARN  InbreedingCoeff - InbreedingCoeff will not be calculated at position chr20:10002077 and possibly subsequent; at least 10 samples must have called genotypes
+20:31:50.575 WARN  DepthPerSampleHC - Annotation will not be calculated at position chr20:12941819 and possibly subsequent; genotype for sample HG002 is not called
+20:31:50.575 WARN  StrandBiasBySample - Annotation will not be calculated at position chr20:12941819 and possibly subsequent; genotype for sample HG002 is not called
+20:31:54.141 INFO  ProgressMeter -       chr20:15107902              0.2                 24860         149160.0
+20:32:03.582 INFO  HaplotypeCaller - 17338 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+0 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+17338 total reads filtered out of 2104637 reads processed
+20:32:03.582 INFO  ProgressMeter -       chr20:19999418              0.3                 50241         155056.8
+20:32:03.582 INFO  ProgressMeter - Traversal complete. Processed 50241 total regions in 0.3 minutes.
+20:32:03.587 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+20:32:03.587 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 5155873.359348262
+20:32:03.588 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.00 sec
+20:32:03.589 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+20:32:03.589 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 5155873.359348262
+20:32:03.589 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.73 sec
+20:32:03.589 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+20:32:03.589 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 5155873.359348262
+20:32:03.589 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.67 sec
+20:32:03.589 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+20:32:03.589 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 5155873.359348262
+20:32:03.589 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.70 sec
+20:32:03.589 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+20:32:03.589 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 5155873.359348262
+20:32:03.589 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.71 sec
+20:32:03.589 INFO  HaplotypeCaller - Shutting down engine
+[December 7, 2026, 8:32:03 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.33 minutes.
+Runtime.totalMemory()=2226651136
+VERIFICATION: PASS (100.000% SHA-256 IDENTICAL) records=1607357 speedup=13.28x sha256=738abca54808effd7572c9bc7dbdb2a26fa68ccfc1a0509211166f4c59a88d36
+Uploaded verification reports to s3://cladecall-bench-668100850015/results/test5-cfn-self-verify-v3/20261207T202532Z
+[2026-12-07T20:32:06Z] Self-verify exited with code 0; uploading log to s3://cladecall-bench-668100850015/results/test5-cfn-self-verify-v3/20261207T202532Z and terminating EC2...
