@@ -47,17 +47,14 @@ This directory contains **unmodified, verbatim primary logs, provenance manifest
 ### 4. [`node-c-parabricks-4xt4/`](./node-c-parabricks-4xt4/) — Live NVIDIA Clara Parabricks `4.8.0-1` (`g4dn.12xlarge`, 4× Tesla T4 GPUs)
 - **Host:** `g4dn.12xlarge` On-Demand (`$3.912/hr`, `us-east-1`, 4× NVIDIA Tesla T4 GPUs, 48 vCPU, 192 GB RAM, Linux `7.0.0-1018-aws x86_64`).
 - **Exact Same 89 GB HG002 FASTQs + Broad GRCh38 (`parabricks_fq2bam.log`, `parabricks_hc_gvcf.log`, `parabricks_hc_none.log`):**
-  - `pbrun fq2bam`: **`2,591.1 s` (`43.19 min`)** = **`$2.82` OD** (vs. CladeCall Stage 1 `13.50 min` / `$0.67` OD → **3.20× faster, 4.2× cheaper**).
-  - `pbrun haplotypecaller --gvcf`: **`1,374 s` (`22.90 min`)** = **`$1.49` OD** (vs. CladeCall `-ERC GVCF` `8.00 min` / `$0.40` OD → **2.86× faster, 3.7× cheaper**).
-  - `pbrun haplotypecaller` (standard VCF): **`624 s` (`10.40 min`)** = **`$0.68` OD** (vs. CladeCall `-ERC NONE` `5.37 min` / `$0.27` OD → **1.94× faster, 2.5× cheaper**).
-  - **Total Turnkey `FASTQ → GVCF`:** **`66.09 min` (`$4.31` OD, 4 GPUs)** vs. CladeCall **`21.50 min` (`$1.06` OD / `~$0.34` Spot, 0 GPUs)** → **3.07× faster, 4.05× cheaper OD**.
+  - *Hardware caveat:* `g4dn.12xlarge` uses 4× NVIDIA Tesla T4 (oldest Parabricks-supported GPU, `--low-memory`, 1 stream/GPU). Newer 4× L4 GPUs are substantially faster (NVIDIA Parabricks v4.8 docs cite `17.75 min` for `fq2bam` on 4× L4).
+  - `pbrun fq2bam`: **`2,591.1 s` (`43.19 min`)** = **`$2.82` OD** (vs. CladeCall Stage 1 `13.50 min` / `$0.67` OD on Graviton4 → **3.20× faster, 4.2× cheaper vs. 4× T4**).
+  - `pbrun haplotypecaller --gvcf`: **`1,383.74 s` (`23.06 min` wall; `22m 54s` internal engine)** = **`$1.50` OD** (vs. CladeCall `-ERC GVCF` `8.00 min` / `$0.40` OD → **2.88× faster, 3.75× cheaper vs. 4× T4**).
+  - `pbrun haplotypecaller` (standard VCF): **`624 s` (`10.40 min`)** = **`$0.68` OD** (vs. CladeCall `-ERC NONE` `5.37 min` / `$0.27` OD → **1.94× faster, 2.5× cheaper vs. 4× T4**).
+  - **Total Turnkey `FASTQ → GVCF` (4× Tesla T4 vs. 1 Graviton4 CPU):** **`66.25 min` (`$4.32` OD, 4× T4 GPUs)** vs. CladeCall **`21.50 min` (`$1.06` OD at `$2.9696/hr` OD, 0 GPUs)** → **3.08× faster, 4.08× cheaper OD vs. 4× T4**.
 
-### 5. [`diag-x86-pairhmm/`](./diag-x86-pairhmm/) — Live Intel Xeon Sapphire Rapids AVX-512 (`c7i.16xlarge`) vs. Broad GATK `4.5.0.0` + Intel GKL
-- **Host:** `c7i.16xlarge` On-Demand (`us-east-1a`, Intel Xeon Sapphire Rapids AVX-512), running on Node A's exact shared 30× `hg002.30x.bam`.
-- **10 Mb `chr20:10000001-20000000` (`1,680,012` GVCF records, `-ERC GVCF`):**
-  - **Stock Broad `4.5.0.0` + Intel GKL AVX-512 (`4t` default / `f64`):** **`217.34 s`** / **`216.24 s`**
-  - **CladeCall Rust AVX-512 `FgklPairHmm (f64)` (`16t`):** **`17.23 s`** (**`12.61×` faster** than Stock Broad + Intel GKL AVX-512!)
-  - **Parity (`parity_fgkl_f64_vs_broad_f32.json` & `parity_fgkl_f64_vs_broad_f64.json`):** **`0` diffs across all `1,680,012` records**, `structural_header_identical: true` (`3,455` header lines), identical SHA-256 `e1731e4d5193e486578bec61ff2aa13044c6ab0bc496f7af367fd47579c8ee08` against **BOTH** Stock Broad `4.5.0.0` default (`f32`) AND `--native-pair-hmm-use-double-precision` (`f64`)!
-- **Pericentromeric Hotspot Stress Test (`chr16:34500000-35100000`):**
-  - **CladeCall Rust AVX-512 `FgklPairHmm (f32 / f64)` (`4t`):** **`27.61 s` / `38.96 s`**
-  - **Stock Broad `4.5.0.0` Intel GKL AVX-512 (`4t`) & legacy `IntelPairHmmOMP` (`4t`):** both **timed out at `180 s`** (exceeded `71 min` in full-genome multi-shard scatter — motivating the default switch to lock-free Rust `FgklPairHmm (f64)` on `x86_64` in `v1.0.1`).
+### 5. [`diag-x86-pairhmm/`](./diag-x86-pairhmm/) — Diagnostic on Intel Xeon Sapphire Rapids (`c7i.16xlarge`) *(GKL-less Stock Baseline — Rerun with `libgomp1` Pending)*
+- **Important correction (caught during re-audit E1–E3):** On this diagnostic host, `libgomp1` was not installed outside Docker, so the stock Broad `4.5.0.0` baseline failed to load `libgkl_utils.so` and fell back to **pure-Java `LOGLESS_CACHING` + Java Smith-Waterman** (both `broad_default_f32` and `broad_f64` ran identical pure-Java code at `4t`, taking `217.34 s` / `216.24 s`, while CladeCall ran at `16t`). Therefore, this diagnostic **does not measure speedup or parity against Intel GKL AVX-512**; an equal-thread rerun with `libgomp1` installed and `IntelPairHmm - Using CPU-supported AVX-512 instructions` confirmed on the stock side is pending.
+- **What this diagnostic *did* confirm:**
+  - **CladeCall `v1.0.0` on `x86_64` has a known pericentromeric straggler bug:** On `c7i.16xlarge`, `v1.0.0`'s default `IntelPairHmmOMP` path took `71.0 min` on a single `chr16:34.5M–35.1M` shard (and timed out at `180 s` in this diagnostic), and differed by `6` records out of `1,680,012` vs. the pure-Java baseline on `chr20:10M–20M`.
+  - **Rust SIMD `FgklPairHmm (f64)` (`-Dgatk.forceFgklPairHmm=true`):** Completed `chr16:34.5M–35.1M` in **`38.96 s`** (`27.61 s` in `f32` mode) and matched the pure-Java Broad `4.5.0.0` baseline with **`0` diffs across all `1,680,012` records** (`structural_header_identical: true`, SHA-256 `e1731e4d...`). Parity against **GKL-enabled** Broad `4.5.0.0` on x86_64 will be settled by the upcoming `libgomp1` rerun before releasing `v1.0.1`.
