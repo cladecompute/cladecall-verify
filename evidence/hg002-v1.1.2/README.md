@@ -50,3 +50,10 @@ Confirmed `IntelPairHmm - Using CPU-supported AVX-512 instructions` in `broad47_
 - Executed on AWS `c7i.2xlarge` (Nextflow `26.10.7`, Docker) on a **10 Mb (`chr20:10M–20M`), single-sample HG002** slice using unmodified [`integrations/nextflow/nf-core-sarek.config`](../../integrations/nextflow/nf-core-sarek.config) with `-params-file sarek_params.json` (`--step variant_calling --tools haplotypecaller --joint_germline`). This proves drop-in `sarek 3.12.0` pipeline integration; its output was not compared against stock `sarek` output.
 - **`sarek_3_12_0_run.log` & `sarek_3_12_0_nextflow.log`:** **`-[nf-core/sarek] Pipeline completed successfully-`** (`9 / 9` processes PASS in `1m 46s`).
 - **`sarek_hc_command.run`, `sarek_hc_command.sh`, `sarek_hc_command.log`:** Confirms `GATK4_HAPLOTYPECALLER` ran inside `CladeCall v1.1.2` with `--network=none -e GATK_ACCEL_THREADS=2 -e GATK_ACCEL_SHARDS=4 -e GATK_ACCEL_HEAP=10g`, verified offline Ed25519 key, completed 4 shards in `51.94 s`, reported `GATK v4.7.0.0`, and fed cleanly through downstream `GATK4_GENOMICSDBIMPORT` and `GATK4_GENOTYPEGVCFS` (`sarek_output_files.txt`).
+
+---
+
+## 4. Live 1-Click AWS CloudFormation Trial Stack Proof (`v1.1.2`, `Mode=giab-chr20`, `--network=none`) — [`cfn-self-verify/`](cfn-self-verify/)
+
+- Executed live via `aws cloudformation create-stack` using unmodified [`aws/CLOUDFORMATION_SELF_VERIFY_GRAVITON4.yaml`](../../aws/CLOUDFORMATION_SELF_VERIFY_GRAVITON4.yaml) on AWS Graviton4 `c8gd.16xlarge` Spot (`us-east-1`, `cladecall:v1.1.2` + offline Ed25519 eval `.lic`).
+- **`verification_report.json`, `verification_report.md`, `verification_report.html`, `self_verify.log`:** **`PASS (0 RECORD-BODY DIFFS)`** across **`1,607,358`** GIAB HG002 `chr20:10M–20M` GVCF records (`structural_header_identical: true`, SHA-256 `d2e4201b7b6cab0c13fbb983b28150f406d7303fb59c3be30fa17cf415ad83c7`, **`19.79 s` vs. `283.06 s` = `14.3×`**), uploaded all 4 artifacts to S3, and auto-terminated EC2 in `~7 min` (`~$0.10` Spot).

@@ -1,0 +1,33 @@
+{
+  "schema": "cladecall.equivalence-verification.v1",
+  "generated_utc": "2026-12-08T20:56:36Z",
+  "laboratory": "Clade Systems LLC Trial Verification",
+  "host": {
+    "platform": "Linux-7.0.0-1021-aws-aarch64-with-glibc2.39",
+    "machine": "aarch64",
+    "cpus": 64
+  },
+  "provenance": {
+    "container_image": "<AWS_ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/cladecall:v1.1.2",
+    "container_digest": "<AWS_ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/cladecall@sha256:99b410b38171a9af7c169b89ee9a28068398af56aaf77e94a54813b77a4d28b8",
+    "broad_gatk_4_7_0_0_jar_sha256": "882e180707e0e6887885853fc486fa54098620fe9a80bdcdaaa655c7e3861365",
+    "network_isolation": "--network=none"
+  },
+  "erc_mode": "GVCF",
+  "structural_header_identical": true,
+  "all_passed": true,
+  "samples": [
+    {
+      "sample": "giab-chr20",
+      "intervals": "chr20:10000001-20000000",
+      "records": 1607358,
+      "stock_records": 1607358,
+      "stock_sha256": "d2e4201b7b6cab0c13fbb983b28150f406d7303fb59c3be30fa17cf415ad83c7",
+      "accel_sha256": "d2e4201b7b6cab0c13fbb983b28150f406d7303fb59c3be30fa17cf415ad83c7",
+      "identical": true,
+      "stock_wall_sec": 283.06,
+      "accel_wall_sec": 19.79,
+      "speedup": 14.3
+    }
+  ]
+}

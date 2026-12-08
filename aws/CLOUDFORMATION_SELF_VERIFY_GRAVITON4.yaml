@@ -1,11 +1,11 @@
 AWSTemplateFormatVersion: '2010-09-09'
 Description: >-
-  CladeCall 1-Click Ephemeral AWS Graviton4 Self-Verification Stack.
-  Launches a single c8gd.16xlarge (Spot by default, ~$0.15 total spend), runs
+  CladeCall v1.1.2 1-Click Ephemeral AWS Graviton4 Self-Verification Stack.
+  Launches a single c8gd.16xlarge (Spot by default, ~$0.12 total spend), runs
   UNMODIFIED Broad Institute GATK 4.7.0.0 side-by-side against CladeCall
   (--network=none), uploads timestamped JSON + Markdown + printable HTML SHA-256
-  equivalence reports to your own S3 bucket, and AUTOMATICALLY TERMINATES the
-  EC2 instance upon completion or failure ($0/hr idle cost).
+  equivalence reports and logs to your own S3 bucket, and AUTOMATICALLY TERMINATES
+  the EC2 instance upon completion, failure, or 60-min safety timeout ($0/hr idle).
 
 Metadata:
   AWS::CloudFormation::Interface:
@@ -18,10 +18,13 @@ Metadata:
           - ResultsBucket
           - ResultsPrefix
       - Label:
-          default: Container Image & License (Evaluation Key or AWS Marketplace)
+          default: Container Image, Private Registry Auth & Offline License
         Parameters:
           - ImageUri
           - LicenseS3Uri
+          - RegistryUsername
+          - RegistryToken
+          - RegistryTokenS3Uri
       - Label:
           default: Optional Custom Customer BAM (only used when Mode = custom-bam)
         Parameters:
@@ -49,7 +52,7 @@ Parameters:
       - giab-full-chr20
       - custom-bam
     Description: >-
-      giab-chr20 (~8 min, ~$0.12 Spot): 10 Mb GIAB HG002 chr20:10M-20M 30x GVCF;
+      giab-chr20 (~7 min, ~$0.10 Spot): 10 Mb GIAB HG002 chr20:10M-20M 30x GVCF;
       giab-full-chr20 (~12 min, ~$0.20 Spot): full human chr20 (64.44 Mb contig) 30x GVCF;
       custom-bam: verify your own S3 BAM inside your VPC.
   ResultsBucket:
@@ -57,15 +60,29 @@ Parameters:
     Description: Name of an existing S3 bucket in your AWS account to receive verification reports.
   ResultsPrefix:
     Type: String
-    Default: gatk-accel-self-verify
+    Default: cladecall-self-verify
     Description: Key prefix inside ResultsBucket for uploaded JSON/MD/HTML reports and raw logs.
   ImageUri:
     Type: String
-    Description: Container image URI (AWS Marketplace ECR URI or GHCR pilot image).
+    Default: ghcr.io/cladecompute/cladecall:v1.1.2
+    Description: Container image URI (private GHCR pilot image or AWS ECR / Marketplace URI).
   LicenseS3Uri:
     Type: String
     Default: ''
-    Description: Optional s3://bucket/eval.lic for offline Ed25519 evaluation keys (leave blank for AWS Marketplace containers).
+    Description: s3://bucket/eval.lic for offline Ed25519 evaluation keys (required for direct-license pilots; leave blank for AWS Marketplace).
+  RegistryUsername:
+    Type: String
+    Default: clade-pilot
+    Description: Optional registry username for private GHCR pulls (ignored for AWS ECR / public images).
+  RegistryToken:
+    Type: String
+    NoEcho: true
+    Default: ''
+    Description: Optional read-only GHCR token (read:packages) for private GHCR pulls. Leave blank if using ECR or RegistryTokenS3Uri.
+  RegistryTokenS3Uri:
+    Type: String
+    Default: ''
+    Description: Optional s3://bucket/ghcr.token containing a read-only GHCR token (enterprise alternative to RegistryToken).
   CustomReferenceS3Uri:
     Type: String
     Default: ''
@@ -73,14 +90,14 @@ Parameters:
   CustomBamS3Uri:
     Type: String
     Default: ''
-    Description: Optional s3://bucket/sample.bam (requires .bai alongside) when Mode=custom-bam.
+    Description: Optional s3://bucket/sample.bam (requires .bam.bai or .bai alongside) when Mode=custom-bam.
   CustomIntervals:
     Type: String
-    Default: chr20
+    Default: chr20:10000001-20000000
     Description: Interval (-L) passed identically to Broad 4.7.0.0 and CladeCall when Mode=custom-bam.
   SubnetId:
     Type: AWS::EC2::Subnet::Id
-    Description: Public or NAT-enabled VPC subnet for launching the ephemeral Graviton4 verification node.
+    Description: Public (MapPublicIpOnLaunch=true) or NAT-enabled VPC subnet for launching the ephemeral Graviton4 verification node.
   InstanceType:
     Type: String
     Default: c8gd.16xlarge
@@ -95,7 +112,7 @@ Parameters:
     AllowedValues:
       - 'true'
       - 'false'
-    Description: Use EC2 Spot pricing (~$0.87/hr for c8gd.16xlarge vs $3.14/hr On-Demand).
+    Description: Use EC2 Spot pricing (~$0.87-$1.10/hr for c8gd.16xlarge vs $3.1354/hr On-Demand). Switch to false if Spot capacity is unavailable in your AZ.
   Arm64AmiId:
     Type: AWS::SSM::Parameter::Value<AWS::EC2::Image::Id>
     Default: /aws/service/canonical/ubuntu/server/24.04/stable/current/arm64/hvm/ebs-gp3/ami-id
@@ -104,6 +121,7 @@ Parameters:
 Conditions:
   IsSpot: !Equals [!Ref UseSpot, 'true']
   HasLicenseS3: !Not [!Equals [!Ref LicenseS3Uri, '']]
+  HasRegistryTokenS3: !Not [!Equals [!Ref RegistryTokenS3Uri, '']]
   IsCustomBam: !Equals [!Ref Mode, 'custom-bam']
 
 Resources:
@@ -150,17 +168,26 @@ Resources:
                     - Path: !Select [1, !Split ['s3://', !Ref LicenseS3Uri]]
                 - !Ref AWS::NoValue
               - !If
+                - HasRegistryTokenS3
+                - Effect: Allow
+                  Action:
+                    - s3:GetObject
+                  Resource: !Sub
+                    - 'arn:aws:s3:::${Path}'
+                    - Path: !Select [1, !Split ['s3://', !Ref RegistryTokenS3Uri]]
+                - !Ref AWS::NoValue
+              - !If
                 - IsCustomBam
                 - Effect: Allow
                   Action:
                     - s3:GetObject
                   Resource:
                     - !Sub
-                      - 'arn:aws:s3:::${Path}*'
-                      - Path: !Select [1, !Split ['s3://', !Ref CustomReferenceS3Uri]]
+                      - 'arn:aws:s3:::${Bucket}/*'
+                      - Bucket: !Select [0, !Split ['/', !Select [1, !Split ['s3://', !Ref CustomReferenceS3Uri]]]]
                     - !Sub
-                      - 'arn:aws:s3:::${Path}*'
-                      - Path: !Select [1, !Split ['s3://', !Ref CustomBamS3Uri]]
+                      - 'arn:aws:s3:::${Bucket}/*'
+                      - Bucket: !Select [0, !Split ['/', !Select [1, !Split ['s3://', !Ref CustomBamS3Uri]]]]
                 - !Ref AWS::NoValue
 
   VerifyInstanceProfile:
@@ -176,6 +203,12 @@ Resources:
         InstanceType: !Ref InstanceType
         ImageId: !Ref Arm64AmiId
         InstanceInitiatedShutdownBehavior: terminate
+        BlockDeviceMappings:
+          - DeviceName: /dev/sda1
+            Ebs:
+              VolumeSize: 30
+              VolumeType: gp3
+              DeleteOnTermination: true
         IamInstanceProfile:
           Arn: !GetAtt VerifyInstanceProfile.Arn
         InstanceMarketOptions: !If
@@ -194,20 +227,34 @@ Resources:
             LOG="/tmp/self_verify.log"
             exec > >(tee -a "$LOG") 2>&1
 
+            # 60-minute hard safety watchdog so this ephemeral node can never run indefinitely
+            ( sleep 3600 && shutdown -h now ) &
+            WATCHDOG_PID=$!
+
             cleanup_and_terminate() {
               rc=$?
-              echo "[$(date -u +%FT%TZ)] Self-verify exited with code $rc; uploading log to $DEST and terminating EC2..."
-              aws s3 cp "$LOG" "$DEST/self_verify.log" --only-show-errors || true
+              kill "$WATCHDOG_PID" 2>/dev/null || true
+              rm -f /tmp/registry.token /mnt/nvme/registry.token 2>/dev/null || true
+              echo "[$(date -u +%FT%TZ)] Self-verify exited with code $rc; uploading artifacts & log to $DEST and terminating EC2..."
+              if command -v aws >/dev/null 2>&1; then
+                for f in verification_report.json verification_report.md verification_report.html; do
+                  if [[ -f "/mnt/nvme/out/$f" ]]; then
+                    aws s3 cp "/mnt/nvme/out/$f" "$DEST/$f" --only-show-errors || true
+                  fi
+                done
+                aws s3 cp "$LOG" "$DEST/self_verify.log" --only-show-errors || true
+              fi
               # Guaranteed self-termination via InstanceInitiatedShutdownBehavior: terminate
               shutdown -h now || poweroff -f || true
             }
             trap cleanup_and_terminate EXIT
 
-            echo "=== CladeCall 1-Click Self-Verification (Mode=${Mode}) ==="
+            echo "=== CladeCall v1.1.2 1-Click Self-Verification (Mode=${Mode}) ==="
+            export DEBIAN_FRONTEND=noninteractive
             apt-get update -qq
-            apt-get install -y -qq docker.io unzip curl python3 mdadm >/dev/null
+            apt-get install -y -qq docker.io unzip curl python3 mdadm xfsprogs >/dev/null
 
-            # Mount ephemeral NVMe RAID-0 at /mnt/nvme
+            # Mount ephemeral NVMe RAID-0 at /mnt/nvme (falls back safely to 30 GiB root EBS if absent)
             mkdir -p /mnt/nvme
             NVME_DEVS=()
             for d in /dev/nvme*n1; do
@@ -236,18 +283,34 @@ Resources:
             # Bind CloudFormation parameters into bash variables cleanly (avoids Fn::Sub collision)
             CFN_IMAGE_URI="${ImageUri}"
             CFN_LIC_S3="${LicenseS3Uri}"
+            CFN_REG_USER="${RegistryUsername}"
+            CFN_REG_TOKEN="${RegistryToken}"
+            CFN_REG_TOKEN_S3="${RegistryTokenS3Uri}"
             CFN_MODE="${Mode}"
             CFN_REF_S3="${CustomReferenceS3Uri}"
             CFN_BAM_S3="${CustomBamS3Uri}"
             CFN_INTERVALS="${CustomIntervals}"
             CFN_REGION="${AWS::Region}"
 
-            # ECR login if pulling from ECR / AWS Marketplace
+            # Authenticate to AWS ECR or private GHCR before pulling image
             if [[ "${!CFN_IMAGE_URI}" == *".dkr.ecr."* ]]; then
               ECR_REG="${!CFN_IMAGE_URI%%/*}"
               aws ecr get-login-password --region "${!CFN_REGION}" | docker login --username AWS --password-stdin "$ECR_REG"
+            elif [[ -n "${!CFN_REG_TOKEN_S3}" ]]; then
+              REG_HOST="${!CFN_IMAGE_URI%%/*}"
+              aws s3 cp "${!CFN_REG_TOKEN_S3}" /tmp/registry.token --only-show-errors
+              tr -d '\r\n' < /tmp/registry.token | docker login --username "${!CFN_REG_USER:-clade-pilot}" --password-stdin "$REG_HOST"
+              rm -f /tmp/registry.token
+            elif [[ -n "${!CFN_REG_TOKEN}" ]]; then
+              REG_HOST="${!CFN_IMAGE_URI%%/*}"
+              printf '%s' "${!CFN_REG_TOKEN}" | docker login --username "${!CFN_REG_USER:-clade-pilot}" --password-stdin "$REG_HOST"
             fi
-            docker pull "${!CFN_IMAGE_URI}"
+
+            if ! docker pull "${!CFN_IMAGE_URI}"; then
+              echo "ERROR: docker pull failed for ${!CFN_IMAGE_URI}. If pulling from private ghcr.io, pass RegistryToken or RegistryTokenS3Uri (read:packages)." >&2
+              exit 1
+            fi
+            IMAGE_DIGEST="$(docker image inspect --format='{{index .RepoDigests 0}}' "${!CFN_IMAGE_URI}" 2>/dev/null || docker image inspect --format='{{.Id}}' "${!CFN_IMAGE_URI}")"
 
             LIC_ARGS=()
             if [[ -n "${!CFN_LIC_S3}" ]]; then
@@ -255,8 +318,16 @@ Resources:
               LIC_ARGS=(-v /mnt/nvme/eval.lic:/etc/gatk-accel/eval.lic:ro -e GATK_ACCEL_LICENSE_FILE=/etc/gatk-accel/eval.lic)
             fi
 
-            # 1. Air-gapped self-test
+            # 1. Air-gapped self-test & license/supply-chain hygiene check
             docker run --rm --network=none "${!LIC_ARGS[@]}" "${!CFN_IMAGE_URI}" gatk-accel --self-test
+            docker run --rm --network=none "${!CFN_IMAGE_URI}" bash -euo pipefail -c '
+              if command -v bwa >/dev/null 2>&1; then
+                echo "FAIL: GPLv3 bwa binary unexpectedly present in PATH" >&2
+                exit 1
+              fi
+              test -s /opt/gatk-accel/THIRD_PARTY_LICENSES.txt
+              echo "PASS: --network=none isolated, zero GPLv3 bwa binary, THIRD_PARTY_LICENSES.txt verified."
+            '
 
             # 2. Download unmodified upstream Broad GATK 4.7.0.0 JAR
             curl -sSfL "https://github.com/broadinstitute/gatk/releases/download/4.7.0.0/gatk-4.7.0.0.zip" -o /mnt/nvme/gatk.zip
@@ -270,7 +341,9 @@ Resources:
               aws s3 cp "${!CFN_REF_S3}.fai" /mnt/nvme/work/ref.fa.fai --only-show-errors
               aws s3 cp "${!CFN_REF_S3%.*}.dict" /mnt/nvme/work/ref.dict --only-show-errors
               aws s3 cp "${!CFN_BAM_S3}" /mnt/nvme/work/sample.bam --only-show-errors
-              aws s3 cp "${!CFN_BAM_S3}.bai" /mnt/nvme/work/sample.bam.bai --only-show-errors
+              if ! aws s3 cp "${!CFN_BAM_S3}.bai" /mnt/nvme/work/sample.bam.bai --only-show-errors 2>/dev/null; then
+                aws s3 cp "${!CFN_BAM_S3%.*}.bai" /mnt/nvme/work/sample.bam.bai --only-show-errors
+              fi
               INTERVAL="${!CFN_INTERVALS}"
             else
               INTERVAL=$([[ "${!CFN_MODE}" == "giab-full-chr20" ]] && echo "chr20" || echo "chr20:10000001-20000000")
@@ -291,55 +364,92 @@ Resources:
               gatk-accel HaplotypeCaller -R /w/ref.fa -I /w/sample.bam -L "$INTERVAL" -ERC GVCF -O /out/accel.g.vcf.gz
             T2=$(python3 -c 'import time; print(time.monotonic())')
 
-            # 5. Compute 64-char SHA-256 digests and emit JSON + Markdown + HTML QMS reports
-            python3 - "$T0" "$T1" "$T2" "$INTERVAL" "$STOCK_JAR_SHA" <<'PY'
-            import datetime, gzip, hashlib, json, os, platform, sys
+            # 5. Compute 64-char SHA-256 digests, structural header check, and emit JSON + Markdown + HTML QMS reports
+            python3 - "$T0" "$T1" "$T2" "$INTERVAL" "$STOCK_JAR_SHA" "$IMAGE_DIGEST" <<'PY'
+            import datetime, gzip, hashlib, html, json, os, platform, re, sys
             t0, t1, t2 = map(float, sys.argv[1:4])
-            interval, jar_sha = sys.argv[4], sys.argv[5]
-            def digest(p):
-                h, n = hashlib.sha256(), 0
+            interval, jar_sha, img_digest = sys.argv[4], sys.argv[5], sys.argv[6]
+            vol = re.compile(r"^##(GATKCommandLine|fileDate|source|reference=)")
+            def inspect_vcf(p):
+                h, n, hdrs = hashlib.sha256(), 0, []
                 with gzip.open(p, "rt", encoding="utf-8") as f:
                     for l in f:
-                        if l.startswith("#"): continue
+                        if l.startswith("#"):
+                            s = l.rstrip("\r\n")
+                            if not vol.match(s):
+                                hdrs.append(s)
+                            continue
                         h.update(l.encode("utf-8")); n += 1
-                return h.hexdigest(), n
-            s_sha, s_n = digest("/mnt/nvme/out/stock.g.vcf.gz")
-            a_sha, a_n = digest("/mnt/nvme/out/accel.g.vcf.gz")
-            ok = (s_sha == a_sha) and (s_n == a_n)
+                return h.hexdigest(), n, hdrs
+            s_sha, s_n, s_hdr = inspect_vcf("/mnt/nvme/out/stock.g.vcf.gz")
+            a_sha, a_n, a_hdr = inspect_vcf("/mnt/nvme/out/accel.g.vcf.gz")
+            hdr_ok = (s_hdr == a_hdr)
+            ok = (s_sha == a_sha) and (s_n == a_n) and hdr_ok
             s_sec, a_sec = round(t1 - t0, 2), round(t2 - t1, 2)
             spd = round(s_sec / max(a_sec, 0.01), 2)
             ts = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            lab = "${LabName}"
+            mode = "${Mode}"
             rep = {
                 "schema": "cladecall.equivalence-verification.v1",
                 "generated_utc": ts,
-                "laboratory": "${LabName}",
+                "laboratory": lab,
                 "host": {"platform": platform.platform(), "machine": platform.machine(), "cpus": os.cpu_count()},
-                "provenance": {"container_image": "${ImageUri}", "broad_gatk_4_7_0_0_jar_sha256": jar_sha, "network_isolation": "--network=none"},
-                "erc_mode": "GVCF", "all_passed": ok,
-                "samples": [{"sample": "${Mode}", "intervals": interval, "records": a_n, "stock_records": s_n,
-                             "stock_sha256": s_sha, "accel_sha256": a_sha, "identical": ok,
-                             "stock_wall_sec": s_sec, "accel_wall_sec": a_sec, "speedup": spd}]
+                "provenance": {
+                    "container_image": "${ImageUri}",
+                    "container_digest": img_digest,
+                    "broad_gatk_4_7_0_0_jar_sha256": jar_sha,
+                    "network_isolation": "--network=none",
+                },
+                "erc_mode": "GVCF",
+                "structural_header_identical": hdr_ok,
+                "all_passed": ok,
+                "samples": [{
+                    "sample": mode, "intervals": interval, "records": a_n, "stock_records": s_n,
+                    "stock_sha256": s_sha, "accel_sha256": a_sha, "identical": ok,
+                    "stock_wall_sec": s_sec, "accel_wall_sec": a_sec, "speedup": spd,
+                }],
             }
             open("/mnt/nvme/out/verification_report.json", "w").write(json.dumps(rep, indent=2) + "\n")
             verdict = "PASS (0 RECORD-BODY DIFFS)" if ok else "FAIL (MISMATCH)"
             md_lines = [
                 f"# CladeCall Self-Verification Report ({verdict})", "",
-                "- **Generated (UTC):** `" + ts + "`",
-                "- **Host:** `" + str(rep["host"]["platform"]) + "` (" + str(rep["host"]["cpus"]) + " vCPU)",
-                "- **Broad 4.7.0.0 JAR SHA-256:** `" + jar_sha + "`",
-                "- **Interval:** `" + interval + "` | **Records:** " + f"{a_n:,}",
-                "- **Timing:** Broad `" + str(s_sec) + "s` vs CladeCall `" + str(a_sec) + "s` (**" + str(spd) + "x**)",
-                "- **Stock SHA-256:** `" + s_sha + "`",
-                "- **Accel SHA-256:** `" + a_sha + "`",
+                f"- **Laboratory:** {lab}",
+                f"- **Generated (UTC):** `{ts}`",
+                f"- **Host:** `{rep['host']['platform']}` ({rep['host']['cpus']} vCPU)",
+                f"- **Container Digest:** `{img_digest}` (`--network=none`)",
+                f"- **Broad 4.7.0.0 JAR SHA-256:** `{jar_sha}`",
+                f"- **Interval:** `{interval}` | **Records:** {a_n:,} (Stock: {s_n:,}) | **Headers Identical:** `{hdr_ok}`",
+                f"- **Timing:** Broad `{s_sec}s` vs CladeCall `{a_sec}s` (**{spd}x**)",
+                f"- **Stock SHA-256:** `{s_sha}`",
+                f"- **Accel SHA-256:** `{a_sha}`",
             ]
             open("/mnt/nvme/out/verification_report.md", "w").write("\n".join(md_lines) + "\n")
-            print("VERIFICATION:", verdict, "records=" + str(a_n), "speedup=" + str(spd) + "x", "sha256=" + a_sha)
+            badge_bg = "#059669" if ok else "#dc2626"
+            doc_html = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/>
+            <title>CladeCall Self-Verification Report — {html.escape(lab)}</title>
+            <style>body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;margin:32px;color:#0f172a;font-size:13px;line-height:1.5;}}
+            .hdr{{background:#0b2545;color:#fff;padding:18px 22px;border-radius:8px;display:flex;justify-content:space-between;align-items:center;}}
+            .pill{{background:{badge_bg};padding:8px 14px;border-radius:5px;font-weight:800;font-size:12px;}}
+            table{{width:100%;border-collapse:collapse;margin:16px 0;font-size:12px;}}
+            th{{background:#0b2545;color:#fff;text-align:left;padding:8px;}}
+            td{{padding:7px 8px;border-bottom:1px solid #e2e8f0;}}
+            .mono{{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;word-break:break-all;}}
+            .meta{{background:#f8fafc;border:1px solid #cbd5e1;border-radius:6px;padding:12px 16px;margin:14px 0;font-size:12px;}}</style></head><body>
+            <div class="hdr"><div><div style="font-size:11px;color:#7dd3fc;text-transform:uppercase;font-weight:700;">AWS 1-Click Self-Verification Dossier</div>
+            <div style="font-size:20px;font-weight:800;margin-top:2px;">{html.escape(lab)}</div></div><div class="pill">{verdict}</div></div>
+            <div class="meta"><b>Generated (UTC):</b> {ts} &nbsp;|&nbsp; <b>Host:</b> <span class="mono">{html.escape(rep['host']['platform'])}</span> ({rep['host']['cpus']} vCPU)<br/>
+            <b>Container Digest:</b> <span class="mono">{html.escape(img_digest)}</span> (<span class="mono">--network=none</span>)<br/>
+            <b>Broad GATK 4.7.0.0 JAR SHA-256:</b> <span class="mono">{html.escape(jar_sha)}</span></div>
+            <table><thead><tr><th>Mode</th><th>Interval</th><th>Records</th><th>Broad 4.7.0.0</th><th>CladeCall</th><th>Speedup</th><th>Headers</th><th>64-Char Body SHA-256</th></tr></thead>
+            <tbody><tr><td><b>{html.escape(mode)}</b></td><td class="mono">{html.escape(interval)}</td><td>{a_n:,}</td><td>{s_sec} s</td><td><b>{a_sec} s</b></td><td><b>{spd}x</b></td><td>{hdr_ok}</td><td class="mono">{a_sha}</td></tr></tbody></table>
+            <p style="font-size:11px;color:#475569;">Software equivalence evidence supporting laboratory-directed revalidation under CLIA 42 CFR &sect;493.1253, AMP/CAP (Roy et al., 2018), CAP Molecular Pathology rules, and ISO 15189:2022 &sect;7.3; scope and approval rest solely with the Laboratory Director.</p>
+            <p style="font-size:12px;margin-top:24px;"><b>Laboratory Director Signature:</b> _______________________________ &nbsp;&nbsp; <b>Date:</b> _______________</p>
+            </body></html>"""
+            open("/mnt/nvme/out/verification_report.html", "w").write(doc_html)
+            print("VERIFICATION:", verdict, "records=" + str(a_n), "headers_ok=" + str(hdr_ok), "speedup=" + str(spd) + "x", "sha256=" + a_sha)
             sys.exit(0 if ok else 2)
             PY
-
-            aws s3 cp /mnt/nvme/out/verification_report.json "$DEST/verification_report.json" --only-show-errors
-            aws s3 cp /mnt/nvme/out/verification_report.md "$DEST/verification_report.md" --only-show-errors
-            echo "Uploaded verification reports to $DEST"
 
   VerifyInstance:
     Type: AWS::EC2::Instance
@@ -350,7 +460,7 @@ Resources:
         Version: !GetAtt VerifyLaunchTemplate.LatestVersionNumber
       Tags:
         - Key: Name
-          Value: !Sub 'gatk-accel-self-verify-${Mode}'
+          Value: !Sub 'cladecall-self-verify-${Mode}'
         - Key: AutoTerminate
           Value: 'true'
 
@@ -359,5 +469,5 @@ Outputs:
     Description: Ephemeral Graviton4 verification EC2 instance ID (auto-terminates when finished).
     Value: !Ref VerifyInstance
   ResultsS3Prefix:
-    Description: S3 prefix where verification_report.json, verification_report.md, and self_verify.log are uploaded.
+    Description: S3 prefix where verification_report.json, verification_report.md, verification_report.html, and self_verify.log are uploaded.
     Value: !Sub 's3://${ResultsBucket}/${ResultsPrefix}/'
