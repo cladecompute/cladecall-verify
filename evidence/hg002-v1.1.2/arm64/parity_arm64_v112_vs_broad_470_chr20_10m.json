@@ -1,0 +1,43 @@
+{
+  "mode": "position_keyed_streaming_v3",
+  "label_a": "broad_470_chr20_10m",
+  "label_b": "cladecall_v112_chr20_10m",
+  "records_a": 1701444,
+  "records_b": 1701444,
+  "record_delta_b_minus_a": 0,
+  "sha256_a": "193c01f9fafb30185014edf0403498e017cb1b704ffdc4a76fa6f9f6789d99a6",
+  "sha256_b": "193c01f9fafb30185014edf0403498e017cb1b704ffdc4a76fa6f9f6789d99a6",
+  "body_identical": true,
+  "structural_header_identical": true,
+  "shared_keys": 1701444,
+  "shared_byte_identical": 1701444,
+  "shared_diff_total": 0,
+  "shared_diff_variant": 0,
+  "shared_diff_refblock": 0,
+  "shared_diff_categories": {},
+  "shared_field_diffs": {
+    "gt_diffs": 0,
+    "qual_diffs": 0,
+    "gq_diffs": 0,
+    "ad_diffs": 0,
+    "alt_diffs": 0,
+    "info_diffs": 0,
+    "max_pl_delta": 0
+  },
+  "only_in_a": {
+    "total": 0,
+    "variant": 0,
+    "refblock": 0,
+    "in_giab_hc": null
+  },
+  "only_in_b": {
+    "total": 0,
+    "variant": 0,
+    "refblock": 0,
+    "in_giab_hc": null
+  },
+  "gt_diff_in_giab_hc": null,
+  "only_in_a_examples": [],
+  "only_in_b_examples": [],
+  "diff_examples_by_category": {}
+}

@@ -1,0 +1,5 @@
+>>> TIMING [cladecall_v112_full_chr20_default]: 145.53s
+>>> TIMING [cladecall_v112_full_chr20_nodlog10]: 128.14s
+>>> TIMING [broad47_gkl_f64_full_chr20_16x4t]: 370.39s
+>>> TIMING [broad47_gkl_f64_full_chr20_nodlog10_16x4t]: 369.64s
+>>> TIMING [cladecall_v112_full_chr20_intel_f64_nodlog10]: 129.60s

@@ -1,0 +1,4 @@
+>>> TIMING [bwa_mem3_index]: 112.19s
+>>> TIMING [cladecall_v112_64c_turnkey_none]: 1229.29s
+>>> TIMING [cladecall_v112_chr20_10m_gvcf_4t_noaltbam]: 21.42s
+>>> TIMING [broad_460_462_470_parallel_chr20_10m]: 294.65s
