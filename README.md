@@ -4,7 +4,7 @@
 
 This repository contains the open-source (MIT) verification harness, 1-click AWS Graviton4 CloudFormation stack, equivalence & benchmark reports, and workflow integrations for **CladeCall `v1.1.2`** — drop-in native Rust & SIMD acceleration for **Broad Institute GATK `4.7.0.0`** (`HaplotypeCaller`, invoked via `gatk` or `gatk-accel`; `v1.1.2` directly verified `0` diffs across Broad `4.6.0.0`, `4.6.2.0`, and `4.7.0.0` on `chr20:10M–20M`; `v1.0.x` remains available for Graviton4 / ARM64 labs pinned to `4.5.0.0`) plus an optional BQSR-free MIT-licensed Stage 1 (`bwa-mem3` + `dupblaster` + `mako`).
 
-> **Don't trust vendor benchmarks.** Run [`scripts/self_verify_suite.sh`](scripts/self_verify_suite.sh) against official **Broad Institute GATK `4.7.0.0`** (or `4.6.0.0` / `4.6.2.0`) on public GIAB **HG002** (or your own internal BAM) inside your own VPC under `--network=none` and inspect the SHA-256 digests yourself.
+> **Don't trust vendor benchmarks.** Run [`scripts/self_verify_suite.sh`](scripts/self_verify_suite.sh) against official **Broad Institute GATK `4.7.0.0`** (or `4.6.0.0` / `4.6.2.0`) on public GIAB **HG002** (or your own internal BAM) inside your own VPC under `--network=none` and inspect the SHA-256 digests yourself. For a full architectural & cost comparison against Sentieon, NVIDIA Parabricks, and Illumina DRAGEN, see our **[GATK Alternatives Buyer's Guide](https://cladecompute.com/guides/gatk-alternatives-for-high-throughput-labs)**.
 
 ---
 
