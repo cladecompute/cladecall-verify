@@ -36,7 +36,9 @@ All 30× GRCh38 metrics below come from **one single unified no-alt GRCh38 bench
 
 ---
 
-## Customer Self-Verification (Air-Gapped)
+## Customer Self-Verification, RUO Bridging & OEM Integration (Air-Gapped)
+
+> **RUO & OEM Documentation:** See **[cladecompute.com/ruo-oem](https://cladecompute.com/ruo-oem)**, our ready-to-adopt **[RUO Bridging Verification Protocol](docs/RUO_BRIDGING_VERIFICATION_PROTOCOL.md)** (ISO 15189:2022 §7.3 / EU IVDR Art. 5(5) / CLIA-CAP), our **[OEM & Tertiary SaaS Integration Pack](docs/OEM_INTEGRATION_PACK.md)** (ISO 13485 partner spec), and the multi-sample cohort runner [`scripts/cohort_bridging_verify.sh`](scripts/cohort_bridging_verify.sh) (`samples.example.tsv`).
 
 Request a free 30-day offline Ed25519 evaluation key (`GPRO1...`) at **[cladecompute.com/#pilot](https://cladecompute.com/#pilot)** or email `thomas@cladecompute.com`, then run:
 

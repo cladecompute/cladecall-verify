@@ -1,0 +1,11 @@
+# CladeCall Multi-Sample Cohort Bridging Manifest (TSV)
+# Columns: sample_id<TAB>bam_path[<TAB>intervals_override]
+# Recommended ISO 15189 / IVDR Art. 5(5) / CLIA-CAP bridging cohort:
+#   - 2-3 NIST GIAB reference materials (HG001/NA12878, HG002, HG005)
+#   - 8-20 anonymized internal clinical BAMs spanning SNVs, indels, homopolymers & target panels
+sample_id	bam_path	intervals
+GIAB_HG001_NA12878	/data/validation/HG001.bam	chr20:10000001-20000000
+GIAB_HG002_AshkenaziSon	/data/validation/HG002.bam	chr20:10000001-20000000
+CLINICAL_VAL_01_SNV	/data/validation/clinical_val_01.bam	chr20:10000001-20000000
+CLINICAL_VAL_02_INDEL	/data/validation/clinical_val_02.bam	chr20:10000001-20000000
+CLINICAL_VAL_03_HOMOPOLYMER	/data/validation/clinical_val_03.bam	chr20:10000001-20000000
