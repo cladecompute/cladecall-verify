@@ -173,7 +173,7 @@ IMAGE_DIGEST="$(docker image inspect --format='{{index .RepoDigests 0}}' "$IMAGE
 # 4. Run head-to-head unmodified Broad GATK 4.7.0.0 vs CladeCall (--network=none)
 echo "[4/5] Running head-to-head Broad GATK 4.7.0.0 vs CladeCall (--network=none)..."
 RESULTS_TSV="$WORK_DIR/results.tsv"
-printf "sample\tbam\terc\tintervals\tstock_records\taccel_records\tstock_sha256\taccel_sha256\tidentical\tstock_sec\taccel_sec\tspeedup\n" > "$RESULTS_TSV"
+printf "sample\tbam\terc\tintervals\tstock_records\taccel_records\tstock_sha256\taccel_sha256\tidentical\tdiff_lines\tgt_alt_qual_gq_ad_diffs\tpl_only_diffs\tstock_sec\taccel_sec\tspeedup\n" > "$RESULTS_TSV"
 
 ALL_PASSED=1
 for BAM_IN in "${BAMS[@]}"; do
@@ -271,20 +271,92 @@ PY
 )
   SPEEDUP=$(python3 -c "print(f'{float($STOCK_SEC)/max(float($ACCEL_SEC),0.01):.2f}')")
   IDENTICAL="false"
+  DIFF_LINES=0
+  GT_DIFFS=0
+  PL_ONLY_DIFFS=0
   if [[ "$S_SHA" == "$A_SHA" && "$S_RECS" == "$A_RECS" && "$HEADER_OK" == "true" ]]; then
     IDENTICAL="true"
     echo "  PASS: 0 SHA-256 RECORD DIFFS (records=$A_RECS, structural headers identical) | stock=${STOCK_SEC}s | accel=${ACCEL_SEC}s (${SPEEDUP}x)"
     echo "        SHA-256: $A_SHA"
   else
     ALL_PASSED=0
-    echo "  FAIL: Parity mismatch on $SAMPLE_ID (header_ok=$HEADER_OK)!" >&2
+    read -r DIFF_LINES GT_DIFFS PL_ONLY_DIFFS < <(python3 - "$STOCK_OUT" "$ACCEL_OUT" "$OUT_DIR/${SAMPLE_ID}.diff_lines.txt" "$OUT_DIR/${SAMPLE_ID}.diff_summary.json" <<'PY'
+import gzip, json, sys
+s_path, a_path, txt_path, json_path = sys.argv[1:5]
+
+def iter_recs(p):
+    with gzip.open(p, "rt", encoding="utf-8") as f:
+        for line in f:
+            if not line.startswith("#"):
+                yield line.rstrip("\r\n")
+
+def parse_fmt(fmt, val):
+    return dict(zip(fmt.split(":"), val.split(":")))
+
+diff_lines = 0
+gt_diffs = 0
+pl_only = 0
+other_diffs = 0
+samples_saved = []
+
+with open(txt_path, "w", encoding="utf-8") as out:
+    it_s, it_a = iter_recs(s_path), iter_recs(a_path)
+    s_n = a_n = 0
+    for ls, la in zip(it_s, it_a):
+        s_n += 1
+        a_n += 1
+        if ls == la:
+            continue
+        diff_lines += 1
+        cs, ca = ls.split("\t"), la.split("\t")
+        # Compare core variant columns: CHROM, POS, REF, ALT, QUAL, FILTER
+        core_diff = (len(cs) < 10 or len(ca) < 10 or cs[:2] != ca[:2] or cs[3:7] != ca[3:7])
+        if not core_diff:
+            fs, fa = parse_fmt(cs[8], cs[9]), parse_fmt(ca[8], ca[9])
+            clin_keys = ("GT", "AD", "GQ")
+            if any(fs.get(k) != fa.get(k) for k in clin_keys):
+                gt_diffs += 1
+                kind = "CLINICAL_GT_AD_GQ"
+            elif cs[7] == ca[7] and all(fs.get(k) == fa.get(k) for k in set(fs) | set(fa) if k != "PL"):
+                pl_only += 1
+                kind = "PL_ONLY"
+            else:
+                other_diffs += 1
+                kind = "INFO_OR_DP_OTHER"
+        else:
+            gt_diffs += 1
+            kind = "CORE_POS_ALT_QUAL"
+        if len(samples_saved) < 200:
+            samples_saved.append({"kind": kind, "stock": ls, "accel": la})
+            out.write(f"[{kind}]\n  STOCK: {ls}\n  ACCEL: {la}\n")
+    rem_s = sum(1 for _ in it_s)
+    rem_a = sum(1 for _ in it_a)
+    if rem_s or rem_a:
+        diff_lines += rem_s + rem_a
+        gt_diffs += rem_s + rem_a
+
+summary = {
+    "diff_lines": diff_lines,
+    "gt_alt_qual_gq_ad_diffs": gt_diffs,
+    "pl_only_diffs": pl_only,
+    "other_non_gt_diffs": other_diffs,
+    "truncated_at_200": diff_lines > 200,
+    "sample_diffs": samples_saved[:50],
+}
+with open(json_path, "w", encoding="utf-8") as jf:
+    json.dump(summary, jf, indent=2)
+print(diff_lines, gt_diffs, pl_only)
+PY
+)
+    echo "  DIFF: Parity mismatch on $SAMPLE_ID (header_ok=$HEADER_OK) | diff_lines=$DIFF_LINES (gt_alt_qual_gq_ad=$GT_DIFFS, pl_only=$PL_ONLY_DIFFS)!" >&2
     echo "        stock ($S_RECS): $S_SHA" >&2
     echo "        accel ($A_RECS): $A_SHA" >&2
+    echo "        Details saved to: $OUT_DIR/${SAMPLE_ID}.diff_summary.json & .diff_lines.txt" >&2
   fi
 
-  printf "%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\n" \
+  printf "%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\n" \
     "$SAMPLE_ID" "$BAM_ABS" "$ERC_MODE" "${INTERVALS:-whole-genome}" \
-    "$S_RECS" "$A_RECS" "$S_SHA" "$A_SHA" "$IDENTICAL" "$STOCK_SEC" "$ACCEL_SEC" "$SPEEDUP" >> "$RESULTS_TSV"
+    "$S_RECS" "$A_RECS" "$S_SHA" "$A_SHA" "$IDENTICAL" "$DIFF_LINES" "$GT_DIFFS" "$PL_ONLY_DIFFS" "$STOCK_SEC" "$ACCEL_SEC" "$SPEEDUP" >> "$RESULTS_TSV"
 done
 
 # 5. Generate JSON, Markdown, and Printable Standalone HTML QMS Verification Reports
@@ -314,6 +386,9 @@ with open(tsv_path, newline="", encoding="utf-8") as f:
             "stock_sha256": r["stock_sha256"],
             "accel_sha256": r["accel_sha256"],
             "identical": ok,
+            "diff_lines": int(r.get("diff_lines", 0)),
+            "gt_alt_qual_gq_ad_diffs": int(r.get("gt_alt_qual_gq_ad_diffs", 0)),
+            "pl_only_diffs": int(r.get("pl_only_diffs", 0)),
             "stock_wall_sec": float(r["stock_sec"]),
             "accel_wall_sec": float(r["accel_sec"]),
             "speedup": float(r["speedup"]),

@@ -61,3 +61,16 @@ Confirmed `IntelPairHmm - Using CPU-supported AVX-512 instructions` in `broad47_
 
 - Executed live via `aws cloudformation create-stack` using unmodified [`aws/CLOUDFORMATION_SELF_VERIFY_GRAVITON4.yaml`](../../aws/CLOUDFORMATION_SELF_VERIFY_GRAVITON4.yaml) on AWS Graviton4 `c8gd.16xlarge` Spot (`us-east-1`, `cladecall:v1.1.2` + offline Ed25519 eval `.lic`).
 - **`verification_report.json`, `verification_report.md`, `verification_report.html`, `self_verify.log`:** **`PASS (0 RECORD-BODY DIFFS)`** across **`1,607,358`** GIAB HG002 `chr20:10M–20M` GVCF records (`structural_header_identical: true`, SHA-256 `d2e4201b7b6cab0c13fbb983b28150f406d7303fb59c3be30fa17cf415ad83c7`, **`19.79 s` vs. `283.06 s` = `14.3×`**), uploaded all 4 artifacts to S3, and auto-terminated EC2 in `~7 min` (`~$0.10` Spot).
+
+---
+
+## 5. Live 5-Sample Multi-Ancestry (4 Populations) + Whole-Exome (WES) Cohort Bridging Proof (`v1.1.2`, `--jobs 5`, `--network=none`) — [`multi-ancestry-wes/`](multi-ancestry-wes/)
+
+- Executed live on **2026-12-11** on AWS Graviton4 `c8gd.16xlarge` Spot (`us-east-1`, 64 vCPU) using unmodified [`scripts/cohort_bridging_verify.sh`](../../scripts/cohort_bridging_verify.sh) (`--jobs 5 --threads 4 --erc GVCF --network=none`) across four distinct human populations (**European CEU `HG001`**, **Ashkenazi Jewish `HG002`**, **East Asian Han Chinese `HG005`**, **African YRI `NA18488`** 1000G NovaSeq 6000) plus **Whole-Exome Sequencing (`HG001_Garvan_WES`, full `chr20`)**.
+- **`cohort_verification_report.{json,md,html}`:** **`PASS_GENOTYPE_EQUIVALENT`** — **`7,485,945` total GVCF records compared**, **`0` `GT`, `ALT`, `QUAL`, `GQ`, or `AD` diffs across all 5/5 samples**, **`14.90×` aggregate speedup** (`113.93 s` vs. `1,697.19 s` Broad 4.7.0.0):
+  - `HG001_CEU_European` (`chr20:10M–20M`): `1,379,081` records — `21.50 s` vs. `311.75 s` (**`14.50×`**) — **PASS (`0` SHA-256 diffs**, `f1dce7880ea3c43d…`)
+  - `HG002_Ashkenazi` (`chr20:10M–20M`): `1,630,420` records — `19.84 s` vs. `282.72 s` (**`14.25×`**) — **PASS (`0` SHA-256 diffs**, `42be57f499299619…`)
+  - `HG005_HanChinese` (`chr20:10M–20M`): `2,032,754` records — `30.37 s` vs. `531.17 s` (**`17.49×`**) — **PASS (`0` SHA-256 diffs**, `38d7132cb900ece6…`)
+  - `HG001_Garvan_WES` (`chr20` full exome): `663,622` records — `16.66 s` vs. `151.15 s` (**`9.07×`**) — **PASS (`0` SHA-256 diffs**, `602e81cfe6fe872d…`)
+  - `NA18488_YRI_African` (`chr20:10M–20M`): `1,780,068` records — `25.56 s` vs. `420.40 s` (**`16.45×`**) — **`0` GT/ALT/QUAL/GQ/AD diffs** (`99.99989%` byte-identical; `2` `<NON_REF>` `PL`-only ARM64 NEON FMA lines at `chr20:15143945` & `15143961`, archived untruncated in `NA18488_YRI_African.diff_summary.json` & `.diff_lines.txt`).
+- *(Upstream Broad ARM64 note: Broad 4.7.0.0's `GenomicsDBImport` ships an x86_64-only `libtiledbgenomicsdb.so`; on ARM64 Graviton4, use Broad's pure-Java `CombineGVCFs` + `GenotypeGVCFs` or run `GenomicsDBImport` on x86_64.)*

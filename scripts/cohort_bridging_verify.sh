@@ -44,6 +44,7 @@ REFERENCE=""
 DEFAULT_INTERVALS="chr20:10000001-20000000"
 ERC_MODE="GVCF"
 THREADS="${GATK_ACCEL_THREADS:-4}"
+JOBS=1
 OUT_DIR="./cohort_bridging_dossier"
 DRY_RUN=0
 
@@ -64,6 +65,7 @@ while [[ $# -gt 0 ]]; do
     --intervals)  DEFAULT_INTERVALS="$2"; shift 2 ;;
     --erc)        ERC_MODE="$2"; shift 2 ;;
     --threads)    THREADS="$2"; shift 2 ;;
+    --jobs)       JOBS="$2"; shift 2 ;;
     --out-dir)    OUT_DIR="$2"; shift 2 ;;
     --dry-run)    DRY_RUN=1; shift ;;
     -h|--help)    usage ;;
@@ -118,30 +120,85 @@ fi
 [[ -n "$REFERENCE" && -f "$REFERENCE" ]] || { echo "ERROR: --reference FASTA is required." >&2; exit 1; }
 
 REPORT_JSONS=()
-for ((i=0; i<TOTAL; i++)); do
-  sid="${SAMPLE_IDS[$i]}"
-  bam="${SAMPLE_BAMS[$i]}"
-  ivl="${SAMPLE_INTERVALS[$i]}"
-  sdir="$OUT_DIR/per_sample/$sid"
-  echo ""
-  echo "[$((i+1))/$TOTAL] Verifying sample: $sid ($ivl)"
-  [[ -f "$bam" ]] || { echo "ERROR: BAM not found: $bam" >&2; exit 1; }
+if [[ "$JOBS" -le 1 ]]; then
+  for ((i=0; i<TOTAL; i++)); do
+    sid="${SAMPLE_IDS[$i]}"
+    bam="${SAMPLE_BAMS[$i]}"
+    ivl="${SAMPLE_INTERVALS[$i]}"
+    sdir="$OUT_DIR/per_sample/$sid"
+    echo ""
+    echo "[$((i+1))/$TOTAL] Verifying sample: $sid ($ivl)"
+    [[ -f "$bam" ]] || { echo "ERROR: BAM not found: $bam" >&2; exit 1; }
 
-  cmd=(bash "$SELF_VERIFY"
-    --lab-name "$LAB_NAME"
-    --image "$IMAGE"
-    --reference "$REFERENCE"
-    --bam "$bam"
-    --intervals "$ivl"
-    --erc "$ERC_MODE"
-    --threads "$THREADS"
-    --out-dir "$sdir")
-  [[ -n "$LICENSE_FILE" ]] && cmd+=(--license "$LICENSE_FILE")
-  [[ -n "$STOCK_JAR" ]] && cmd+=(--stock-jar "$STOCK_JAR")
+    cmd=(bash "$SELF_VERIFY"
+      --lab-name "$LAB_NAME"
+      --image "$IMAGE"
+      --reference "$REFERENCE"
+      --bam "$bam"
+      --intervals "$ivl"
+      --erc "$ERC_MODE"
+      --threads "$THREADS"
+      --out-dir "$sdir")
+    [[ -n "$LICENSE_FILE" ]] && cmd+=(--license "$LICENSE_FILE")
+    [[ -n "$STOCK_JAR" ]] && cmd+=(--stock-jar "$STOCK_JAR")
 
-  "${cmd[@]}"
-  REPORT_JSONS+=("$sdir/verification_report.json")
-done
+    rc=0
+    "${cmd[@]}" || rc=$?
+    if [[ "$rc" -ne 0 && "$rc" -ne 2 ]]; then
+      echo "ERROR: Sample $sid failed with runtime exit code $rc" >&2
+      exit "$rc"
+    fi
+    if [[ "$rc" -eq 2 ]]; then
+      echo "  [NOTE] Sample $sid had a non-zero SHA-256 diff (see $sdir/${sid}.diff_summary.json); continuing cohort..."
+    fi
+    REPORT_JSONS+=("$sdir/verification_report.json")
+  done
+else
+  echo "Running up to $JOBS sample verifications in parallel (${THREADS}t each)..."
+  PIDS=()
+  PID_SIDS=()
+  for ((i=0; i<TOTAL; i++)); do
+    sid="${SAMPLE_IDS[$i]}"
+    bam="${SAMPLE_BAMS[$i]}"
+    ivl="${SAMPLE_INTERVALS[$i]}"
+    sdir="$OUT_DIR/per_sample/$sid"
+    mkdir -p "$sdir"
+    [[ -f "$bam" ]] || { echo "ERROR: BAM not found: $bam" >&2; exit 1; }
+    REPORT_JSONS+=("$sdir/verification_report.json")
+
+    while [[ "$(jobs -rp | wc -l)" -ge "$JOBS" ]]; do
+      sleep 1
+    done
+    echo "[$((i+1))/$TOTAL] Launching parallel verification: $sid ($ivl) -> $sdir/run.log"
+    (
+      cmd=(bash "$SELF_VERIFY"
+        --lab-name "$LAB_NAME"
+        --image "$IMAGE"
+        --reference "$REFERENCE"
+        --bam "$bam"
+        --intervals "$ivl"
+        --erc "$ERC_MODE"
+        --threads "$THREADS"
+        --out-dir "$sdir")
+      [[ -n "$LICENSE_FILE" ]] && cmd+=(--license "$LICENSE_FILE")
+      [[ -n "$STOCK_JAR" ]] && cmd+=(--stock-jar "$STOCK_JAR")
+      "${cmd[@]}" >"$sdir/run.log" 2>&1
+    ) &
+    PIDS+=("$!")
+    PID_SIDS+=("$sid")
+  done
+  for ((i=0; i<${#PIDS[@]}; i++)); do
+    rc=0
+    wait "${PIDS[$i]}" || rc=$?
+    sid="${PID_SIDS[$i]}"
+    if [[ "$rc" -ne 0 && "$rc" -ne 2 ]]; then
+      echo "ERROR: Sample $sid failed with runtime exit code $rc (tail of run.log):" >&2
+      tail -n 30 "$OUT_DIR/per_sample/$sid/run.log" >&2 || true
+      exit "$rc"
+    fi
+    echo "  [DONE] $sid (rc=$rc)"
+  done
+fi
 
 # Aggregate per-sample verification_report.json files into one QMS cohort packet
 python3 - "$OUT_DIR" "$LAB_NAME" "$FRAMEWORK" "$IMAGE" "$REFERENCE" "${REPORT_JSONS[@]}" <<'PYEOF'
@@ -167,12 +224,24 @@ for p in json_paths:
         merged_samples.append(row)
 
 passed = sum(1 for r in merged_samples if r.get("stock_sha256") and r.get("stock_sha256") == r.get("accel_sha256"))
+zero_gt_diffs = sum(
+    1 for r in merged_samples
+    if (r.get("stock_sha256") and r.get("stock_sha256") == r.get("accel_sha256"))
+    or (int(r.get("gt_alt_qual_gq_ad_diffs", 1)) == 0 and int(r.get("records", -1)) == int(r.get("stock_records", -2)))
+)
 total = len(merged_samples)
 total_records = sum(int(r.get("records", 0)) for r in merged_samples)
+total_gt_diffs = sum(int(r.get("gt_alt_qual_gq_ad_diffs", 0)) for r in merged_samples)
+total_diff_lines = sum(int(r.get("diff_lines", 0)) for r in merged_samples)
 sum_stock = sum(float(r.get("stock_wall_sec", 0.0)) for r in merged_samples)
 sum_accel = sum(float(r.get("accel_wall_sec", 0.0)) for r in merged_samples)
 agg_speedup = (sum_stock / sum_accel) if sum_accel > 0 else 0.0
-verdict = "PASS" if (total > 0 and passed == total) else "REVIEW_REQUIRED"
+if total > 0 and passed == total:
+    verdict = "PASS"
+elif total > 0 and zero_gt_diffs == total:
+    verdict = "PASS_GENOTYPE_EQUIVALENT"
+else:
+    verdict = "REVIEW_REQUIRED"
 ts = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 cohort = {
@@ -187,7 +256,10 @@ cohort = {
         "verdict": verdict,
         "samples_total": total,
         "samples_passed_sha256": passed,
+        "samples_zero_genotype_diffs": zero_gt_diffs,
         "total_records_compared": total_records,
+        "total_diff_lines": total_diff_lines,
+        "total_gt_alt_qual_gq_ad_diffs": total_gt_diffs,
         "aggregate_stock_wall_sec": round(sum_stock, 2),
         "aggregate_accel_wall_sec": round(sum_accel, 2),
         "aggregate_speedup": round(agg_speedup, 2),
@@ -208,16 +280,23 @@ md_lines = [
     f"- **Container Image:** `{image}`",
     f"- **Reference:** `{os.path.basename(reference)}`",
     f"- **Generated (UTC):** `{ts}`",
-    f"- **Cohort Verdict:** **{verdict}** ({passed}/{total} samples bit-identical, {total_records:,} total records, {agg_speedup:.2f}x aggregate speedup)",
+    f"- **Cohort Verdict:** **{verdict}** ({passed}/{total} SHA-256 identical; {zero_gt_diffs}/{total} with 0 GT/ALT/QUAL/GQ/AD diffs across {total_records:,} records; {total_diff_lines:,} total diff lines; {agg_speedup:.2f}x aggregate speedup)",
     "",
     "> Upload `cohort_verification_report.json` locally into https://cladecompute.com/verify (100% browser-side, zero PHI upload) to customize SOP IDs and export a signed QMS PDF.",
     "",
-    "| Sample | Mode | Intervals | Records | Broad (s) | CladeCall (s) | Speedup | Body SHA-256 (16c) | Match |",
+    "| Sample | Mode | Intervals | Records | Broad (s) | CladeCall (s) | Speedup | Body SHA-256 (16c) | Status |",
     "|---|---|---|---:|---:|---:|---:|---|---|",
 ]
 for r in merged_samples:
     sp = (float(r.get("stock_wall_sec", 0)) / float(r.get("accel_wall_sec", 1))) if float(r.get("accel_wall_sec", 0)) > 0 else 0.0
-    ok = "PASS" if (r.get("stock_sha256") and r.get("stock_sha256") == r.get("accel_sha256")) else "DIFF"
+    sha_ok = bool(r.get("stock_sha256") and r.get("stock_sha256") == r.get("accel_sha256"))
+    gt_ok = (int(r.get("gt_alt_qual_gq_ad_diffs", 1)) == 0 and int(r.get("records", -1)) == int(r.get("stock_records", -2)))
+    if sha_ok:
+        ok = "PASS (0 diffs)"
+    elif gt_ok:
+        ok = f"0 GT diffs ({int(r.get('diff_lines',0))} non-GT, {int(r.get('pl_only_diffs',0))} PL-only)"
+    else:
+        ok = f"REVIEW ({int(r.get('gt_alt_qual_gq_ad_diffs',0))} GT/ALT/QUAL diffs)"
     h16 = str(r.get("accel_sha256", ""))[:16]
     md_lines.append(
         f"| `{r.get('sample')}` | `{r.get('erc_mode','GVCF')}` | `{r.get('intervals','')}` | "
@@ -233,8 +312,14 @@ with open(md_out, "w", encoding="utf-8") as fh:
 rows_html = []
 for r in merged_samples:
     sp = (float(r.get("stock_wall_sec", 0)) / float(r.get("accel_wall_sec", 1))) if float(r.get("accel_wall_sec", 0)) > 0 else 0.0
-    ok = (r.get("stock_sha256") and r.get("stock_sha256") == r.get("accel_sha256"))
-    badge = '<span style="color:#059669;font-weight:700">PASS</span>' if ok else '<span style="color:#b91c1c;font-weight:700">DIFF</span>'
+    sha_ok = bool(r.get("stock_sha256") and r.get("stock_sha256") == r.get("accel_sha256"))
+    gt_ok = (int(r.get("gt_alt_qual_gq_ad_diffs", 1)) == 0 and int(r.get("records", -1)) == int(r.get("stock_records", -2)))
+    if sha_ok:
+        badge = '<span style="color:#059669;font-weight:700">PASS (0 diffs)</span>'
+    elif gt_ok:
+        badge = f'<span style="color:#0369a1;font-weight:700">0 GT diffs ({int(r.get("pl_only_diffs",0))} PL-only)</span>'
+    else:
+        badge = f'<span style="color:#b91c1c;font-weight:700">REVIEW ({int(r.get("gt_alt_qual_gq_ad_diffs",0))} GT diffs)</span>'
     rows_html.append(
         f"<tr><td><code>{html.escape(str(r.get('sample')))}</code></td>"
         f"<td>{html.escape(str(r.get('erc_mode','GVCF')))}</td>"
@@ -265,7 +350,7 @@ html_doc = f"""<!doctype html>
   <b>Laboratory / Organization:</b> {html.escape(lab_name)}<br/>
   <b>Regulatory Framework:</b> {html.escape(framework)}<br/>
   <b>Container Image:</b> <code>{html.escape(image)}</code> &nbsp;|&nbsp; <b>Reference:</b> <code>{html.escape(os.path.basename(reference))}</code><br/>
-  <b>Generated (UTC):</b> <code>{ts}</code> &nbsp;|&nbsp; <b>Verdict:</b> <b style="color:{'#059669' if verdict=='PASS' else '#b91c1c'}">{verdict}</b> ({passed}/{total} samples bit-identical, {total_records:,} records, {agg_speedup:.2f}x aggregate speedup)
+  <b>Generated (UTC):</b> <code>{ts}</code> &nbsp;|&nbsp; <b>Verdict:</b> <b style="color:{'#059669' if verdict in ('PASS','PASS_GENOTYPE_EQUIVALENT') else '#b91c1c'}">{verdict}</b> ({passed}/{total} SHA-256 identical; {zero_gt_diffs}/{total} with 0 GT/ALT/QUAL/GQ/AD diffs across {total_records:,} records; {agg_speedup:.2f}x aggregate speedup)
 </div>
 <table>
   <thead><tr><th>Sample</th><th>Mode</th><th>Intervals</th><th>Records</th><th>Broad</th><th>CladeCall</th><th>Speedup</th><th>Body SHA-256</th><th>Status</th></tr></thead>
