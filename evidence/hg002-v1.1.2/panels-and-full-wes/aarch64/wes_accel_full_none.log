@@ -1,0 +1,1894 @@
+[gatk-accel-marketplace] offline license (file:/etc/gatk-accel/license.key [EVAL-20261207-7d60 (Clade Systems LLC Internal Verification)]) takes priority; AWS Marketplace metering skipped
+2026-12-25T17:50:56.074648757Z main ERROR Could not determine local host name java.net.UnknownHostException: 918cabdf0935: 918cabdf0935: Temporary failure in name resolution
+	at java.base/java.net.InetAddress.getLocalHost(Unknown Source)
+	at org.apache.logging.log4j.core.util.NetUtils.getHostname(NetUtils.java:71)
+	at org.apache.logging.log4j.core.util.NetUtils.getLocalHostname(NetUtils.java:56)
+	at org.apache.logging.log4j.core.LoggerContext.lambda$setConfiguration$0(LoggerContext.java:633)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(Unknown Source)
+	at org.apache.logging.log4j.core.LoggerContext.setConfiguration(LoggerContext.java:633)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:728)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:750)
+	at org.apache.logging.log4j.core.LoggerContext.start(LoggerContext.java:263)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:153)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:46)
+	at org.apache.logging.log4j.LogManager.getContext(LogManager.java:138)
+	at org.apache.logging.log4j.LogManager.getLogger(LogManager.java:555)
+	at org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCallerScatterMain.<clinit>(HaplotypeCallerScatterMain.java:62)
+	at org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCallerFastMain.main(HaplotypeCallerFastMain.java:20)
+Caused by: java.net.UnknownHostException: 918cabdf0935: Temporary failure in name resolution
+	at java.base/java.net.Inet4AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.Inet4AddressImpl.lookupAllHostAddr(Unknown Source)
+	at java.base/java.net.InetAddress$PlatformResolver.lookupByName(Unknown Source)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(Unknown Source)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(Unknown Source)
+	at java.base/java.net.InetAddress.getAllByName0(Unknown Source)
+	... 15 more
+
+17:50:56.313 INFO  FeatureManager - Using codec BEDCodec to read file file:///beds/wes_cds_pad100.bed
+17:50:56.646 INFO  HaplotypeCallerScatterMain - Starting in-process parallel scatter: 64 shards (64 concurrent workers, 1 inner region threads/shard, 72279022 bp total)
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.211 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.213 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.214 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.214 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.214 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.214 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.214 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.214 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.214 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.214 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.214 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.214 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.214 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.214 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.214 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.214 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.214 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.214 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.214 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.214 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.214 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.214 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.214 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.214 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.214 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.214 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.214 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.214 INFO  HaplotypeCaller - Initializing engine
+17:50:57.214 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.214 INFO  HaplotypeCaller - Initializing engine
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.214 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.214 INFO  HaplotypeCaller - Initializing engine
+17:50:57.213 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.215 INFO  HaplotypeCaller - Initializing engine
+17:50:57.215 INFO  HaplotypeCaller - Initializing engine
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.215 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.215 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.215 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.213 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.215 INFO  HaplotypeCaller - Initializing engine
+17:50:57.215 INFO  HaplotypeCaller - Initializing engine
+17:50:57.215 INFO  HaplotypeCaller - Initializing engine
+17:50:57.215 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.215 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.215 INFO  HaplotypeCaller - Initializing engine
+17:50:57.213 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.215 INFO  HaplotypeCaller - Initializing engine
+17:50:57.213 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.215 INFO  HaplotypeCaller - Initializing engine
+17:50:57.213 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.215 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.215 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.213 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.215 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.215 INFO  HaplotypeCaller - Initializing engine
+17:50:57.215 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.215 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.215 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.215 INFO  HaplotypeCaller - Initializing engine
+17:50:57.215 INFO  HaplotypeCaller - Initializing engine
+17:50:57.216 INFO  HaplotypeCaller - Initializing engine
+17:50:57.215 INFO  HaplotypeCaller - Initializing engine
+17:50:57.216 INFO  HaplotypeCaller - Initializing engine
+17:50:57.216 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.216 INFO  HaplotypeCaller - Initializing engine
+17:50:57.215 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.215 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.216 INFO  HaplotypeCaller - Initializing engine
+17:50:57.214 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.214 INFO  HaplotypeCaller - Initializing engine
+17:50:57.214 INFO  HaplotypeCaller - Initializing engine
+17:50:57.214 INFO  HaplotypeCaller - Initializing engine
+17:50:57.214 INFO  HaplotypeCaller - Initializing engine
+17:50:57.216 INFO  HaplotypeCaller - Initializing engine
+17:50:57.214 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.214 INFO  HaplotypeCaller - Initializing engine
+17:50:57.214 INFO  HaplotypeCaller - Initializing engine
+17:50:57.214 INFO  HaplotypeCaller - Initializing engine
+17:50:57.214 INFO  HaplotypeCaller - Initializing engine
+17:50:57.216 INFO  HaplotypeCaller - Initializing engine
+17:50:57.214 INFO  HaplotypeCaller - Initializing engine
+17:50:57.214 INFO  HaplotypeCaller - Initializing engine
+17:50:57.214 INFO  HaplotypeCaller - Initializing engine
+17:50:57.214 INFO  HaplotypeCaller - Initializing engine
+17:50:57.214 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.217 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.217 INFO  HaplotypeCaller - Initializing engine
+17:50:57.214 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.217 INFO  HaplotypeCaller - Initializing engine
+17:50:57.214 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.217 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.214 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.217 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.217 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.217 INFO  HaplotypeCaller - Initializing engine
+17:50:57.217 INFO  HaplotypeCaller - Initializing engine
+17:50:57.214 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.214 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.214 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.214 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.218 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.218 INFO  HaplotypeCaller - Initializing engine
+17:50:57.218 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.218 INFO  HaplotypeCaller - Initializing engine
+17:50:57.214 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:50:57.218 INFO  HaplotypeCaller - Initializing engine
+17:50:57.218 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.218 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.218 INFO  HaplotypeCaller - Initializing engine
+17:50:57.218 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.218 INFO  HaplotypeCaller - Initializing engine
+17:50:57.218 INFO  HaplotypeCaller - Initializing engine
+17:50:57.218 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.217 INFO  HaplotypeCaller - Initializing engine
+17:50:57.217 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.217 INFO  HaplotypeCaller - Initializing engine
+17:50:57.217 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.216 INFO  HaplotypeCaller - Initializing engine
+17:50:57.218 INFO  HaplotypeCaller - Initializing engine
+17:50:57.218 INFO  HaplotypeCaller - Initializing engine
+17:50:57.219 INFO  HaplotypeCaller - Initializing engine
+17:50:57.216 INFO  HaplotypeCaller - Initializing engine
+17:50:57.216 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.216 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.216 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.216 INFO  HaplotypeCaller - Initializing engine
+17:50:57.219 INFO  HaplotypeCaller - Initializing engine
+17:50:57.219 INFO  HaplotypeCaller - Initializing engine
+17:50:57.219 INFO  HaplotypeCaller - Initializing engine
+17:50:57.219 INFO  HaplotypeCaller - Initializing engine
+17:50:57.219 INFO  HaplotypeCaller - Initializing engine
+17:50:57.216 INFO  HaplotypeCaller - Initializing engine
+17:50:57.215 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:57.215 INFO  HaplotypeCaller - Initializing engine
+17:50:57.218 INFO  HaplotypeCaller - Initializing engine
+17:50:57.221 INFO  HaplotypeCaller - Initializing engine
+17:50:57.221 INFO  HaplotypeCaller - Initializing engine
+17:50:57.218 INFO  HaplotypeCaller - Initializing engine
+17:50:57.222 INFO  HaplotypeCaller - Initializing engine
+17:50:57.222 INFO  HaplotypeCaller - Initializing engine
+17:50:59.354 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.365 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.376 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.378 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.397 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.397 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.403 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.403 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.453 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.453 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.464 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.466 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.472 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.472 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.472 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.503 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.505 INFO  ProgressMeter - Starting traversal
+17:50:59.505 INFO  ProgressMeter - Starting traversal
+17:50:59.505 INFO  ProgressMeter - Starting traversal
+17:50:59.505 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.505 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.505 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.505 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.510 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.510 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.510 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.511 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.514 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.518 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.518 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.518 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.523 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.525 INFO  ProgressMeter - Starting traversal
+17:50:59.525 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.526 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.530 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.530 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.530 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.531 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.532 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.534 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.534 INFO  ProgressMeter - Starting traversal
+17:50:59.535 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.535 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.538 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.538 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.538 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.539 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.539 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.539 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.539 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.541 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.545 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.546 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.546 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.554 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.555 INFO  ProgressMeter - Starting traversal
+17:50:59.555 INFO  ProgressMeter - Starting traversal
+17:50:59.556 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.556 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.556 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.560 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.560 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.561 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.561 INFO  ProgressMeter - Starting traversal
+17:50:59.561 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.566 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.568 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.572 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.572 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.572 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.575 INFO  ProgressMeter - Starting traversal
+17:50:59.576 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.577 INFO  ProgressMeter - Starting traversal
+17:50:59.577 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.587 INFO  ProgressMeter - Starting traversal
+17:50:59.587 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.606 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.608 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.612 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.612 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.613 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.618 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.619 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.624 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.624 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.624 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.630 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.631 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.635 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.636 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.636 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.645 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.645 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.648 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.648 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.648 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.649 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.650 INFO  ProgressMeter - Starting traversal
+17:50:59.650 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.652 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.652 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.652 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.652 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.652 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.652 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.653 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.654 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.654 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.659 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.660 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.662 INFO  ProgressMeter - Starting traversal
+17:50:59.662 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.666 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.666 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.666 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.667 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.668 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.670 INFO  ProgressMeter - Starting traversal
+17:50:59.671 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.673 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.673 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.673 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.674 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.676 INFO  ProgressMeter - Starting traversal
+17:50:59.676 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.677 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.681 INFO  ProgressMeter - Starting traversal
+17:50:59.681 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.681 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.682 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.682 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.685 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.685 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.687 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.687 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.689 INFO  ProgressMeter - Starting traversal
+17:50:59.689 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.690 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.692 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.692 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.692 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.692 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.692 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.692 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.692 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.696 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.696 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.696 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.710 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.711 INFO  IntervalArgumentCollection - Processing 1129342 bp from intervals
+17:50:59.712 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.712 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.713 INFO  ProgressMeter - Starting traversal
+17:50:59.713 INFO  ProgressMeter - Starting traversal
+17:50:59.713 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.713 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.714 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.715 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.715 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.715 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.715 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.715 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.715 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.715 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.716 INFO  ProgressMeter - Starting traversal
+17:50:59.716 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.716 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.716 INFO  ProgressMeter - Starting traversal
+17:50:59.716 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.716 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.717 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.718 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.719 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.719 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.719 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.719 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.719 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.720 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.720 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.720 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.721 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.721 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.721 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.723 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.723 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.723 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.724 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.725 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.728 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.728 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.728 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.728 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.728 INFO  ProgressMeter - Starting traversal
+17:50:59.729 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.729 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.730 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.731 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.731 INFO  ProgressMeter - Starting traversal
+17:50:59.732 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.732 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.732 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.732 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.732 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.732 INFO  ProgressMeter - Starting traversal
+17:50:59.732 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.733 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.733 INFO  ProgressMeter - Starting traversal
+17:50:59.733 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.734 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.734 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.735 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.735 INFO  ProgressMeter - Starting traversal
+17:50:59.735 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.736 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.736 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.736 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.738 INFO  ProgressMeter - Starting traversal
+17:50:59.738 INFO  ProgressMeter - Starting traversal
+17:50:59.738 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.738 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.743 INFO  ProgressMeter - Starting traversal
+17:50:59.744 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.744 INFO  ProgressMeter - Starting traversal
+17:50:59.744 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.745 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.746 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.746 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.746 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.748 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.749 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.749 INFO  ProgressMeter - Starting traversal
+17:50:59.749 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.749 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.749 WARN  InbreedingCoeff - InbreedingCoeff will not be calculated at position chr5:96766240 and possibly subsequent; at least 10 samples must have called genotypes
+17:50:59.749 WARN  InbreedingCoeff - InbreedingCoeff will not be calculated at position chr19:32915536 and possibly subsequent; at least 10 samples must have called genotypes
+17:50:59.749 WARN  InbreedingCoeff - InbreedingCoeff will not be calculated at position chr19:9966820 and possibly subsequent; at least 10 samples must have called genotypes
+17:50:59.749 WARN  InbreedingCoeff - InbreedingCoeff will not be calculated at position chr17:7596064 and possibly subsequent; at least 10 samples must have called genotypes
+17:50:59.749 WARN  InbreedingCoeff - InbreedingCoeff will not be calculated at position chr2:130463291 and possibly subsequent; at least 10 samples must have called genotypes
+17:50:59.749 WARN  InbreedingCoeff - InbreedingCoeff will not be calculated at position chr8:144506688 and possibly subsequent; at least 10 samples must have called genotypes
+17:50:59.749 WARN  InbreedingCoeff - InbreedingCoeff will not be calculated at position chr1:225079264 and possibly subsequent; at least 10 samples must have called genotypes
+17:50:59.749 WARN  InbreedingCoeff - InbreedingCoeff will not be calculated at position chr19:46724761 and possibly subsequent; at least 10 samples must have called genotypes
+17:50:59.749 WARN  InbreedingCoeff - InbreedingCoeff will not be calculated at position chrX:105935140 and possibly subsequent; at least 10 samples must have called genotypes
+17:50:59.749 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.750 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.750 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.751 INFO  ProgressMeter - Starting traversal
+17:50:59.751 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.752 INFO  ProgressMeter - Starting traversal
+17:50:59.752 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.763 INFO  ProgressMeter - Starting traversal
+17:50:59.763 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.763 INFO  ProgressMeter - Starting traversal
+17:50:59.764 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.780 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.781 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.784 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.784 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.784 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.787 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.788 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.789 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.790 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.791 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.792 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.792 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.792 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.792 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.793 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.793 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.793 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.795 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.795 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.795 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.800 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.801 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.804 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.804 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.804 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.804 INFO  ProgressMeter - Starting traversal
+17:50:59.804 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.806 INFO  ProgressMeter - Starting traversal
+17:50:59.807 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.807 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.808 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.811 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.811 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.811 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.812 INFO  ProgressMeter - Starting traversal
+17:50:59.813 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.814 INFO  ProgressMeter - Starting traversal
+17:50:59.814 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.819 INFO  ProgressMeter - Starting traversal
+17:50:59.819 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.819 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.820 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.823 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.825 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.825 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.827 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.828 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.829 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.830 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.830 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.830 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.831 INFO  ProgressMeter - Starting traversal
+17:50:59.831 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.831 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.831 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.832 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.835 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.835 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.835 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.835 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.836 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.836 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.836 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.836 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.837 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.837 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.837 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.837 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.838 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.838 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.839 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.839 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.839 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.840 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.840 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.840 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.840 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.840 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.841 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.841 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.841 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.841 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.841 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.850 INFO  ProgressMeter - Starting traversal
+17:50:59.850 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.856 INFO  ProgressMeter - Starting traversal
+17:50:59.856 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.856 INFO  ProgressMeter - Starting traversal
+17:50:59.856 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.867 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.869 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.871 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.872 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.872 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.873 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.874 INFO  ProgressMeter - Starting traversal
+17:50:59.875 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.876 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.876 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.877 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.877 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.880 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.880 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.880 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.881 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.882 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.883 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.889 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.890 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.893 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.894 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.894 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.895 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.896 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.897 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.903 INFO  IntervalArgumentCollection - Processing 1129360 bp from intervals
+17:50:59.904 INFO  HaplotypeCaller - Done initializing engine
+17:50:59.949 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.949 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.949 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.951 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.951 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.952 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.952 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.952 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.952 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.952 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.952 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.952 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.952 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.952 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.952 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.952 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.952 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.952 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.952 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.952 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.952 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.952 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.952 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.952 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.952 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.952 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.952 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.952 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.952 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.953 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.953 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.953 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.954 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.954 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.954 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.955 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.955 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.955 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.960 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.960 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.960 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.961 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.961 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:59.961 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.961 INFO  HaplotypeCallerEngine - Disabling physical phasing, which is supported only for reference-model confidence output
+17:50:59.961 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.961 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.961 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:59.963 INFO  ProgressMeter - Starting traversal
+17:50:59.963 INFO  ProgressMeter - Starting traversal
+17:50:59.963 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.965 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.967 INFO  ProgressMeter - Starting traversal
+17:50:59.967 INFO  ProgressMeter - Starting traversal
+17:50:59.968 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.968 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.969 INFO  ProgressMeter - Starting traversal
+17:50:59.969 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.971 INFO  ProgressMeter - Starting traversal
+17:50:59.971 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.972 INFO  ProgressMeter - Starting traversal
+17:50:59.972 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.973 INFO  ProgressMeter - Starting traversal
+17:50:59.973 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.973 INFO  ProgressMeter - Starting traversal
+17:50:59.973 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.978 INFO  ProgressMeter - Starting traversal
+17:50:59.978 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.979 INFO  ProgressMeter - Starting traversal
+17:50:59.979 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.979 INFO  ProgressMeter - Starting traversal
+17:50:59.979 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.979 INFO  ProgressMeter - Starting traversal
+17:50:59.979 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.980 INFO  ProgressMeter - Starting traversal
+17:50:59.980 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:59.990 INFO  ProgressMeter - Starting traversal
+17:50:59.991 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:51:00.001 INFO  ProgressMeter - Starting traversal
+17:51:00.001 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:51:00.006 INFO  ProgressMeter - Starting traversal
+17:51:00.006 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:51:00.008 INFO  ProgressMeter - Starting traversal
+17:51:00.009 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:51:00.021 INFO  ProgressMeter - Starting traversal
+17:51:00.021 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:51:03.361 INFO  HaplotypeCaller - 71769 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+59528 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+131297 total reads filtered out of 618878 reads processed
+17:51:03.362 INFO  ProgressMeter -        chrY:25622344              0.1                  5817          96175.3
+17:51:03.362 INFO  ProgressMeter - Traversal complete. Processed 5817 total regions in 0.1 minutes.
+17:51:03.370 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:03.371 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 2.4195280785200242E7
+17:51:03.371 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.17 sec
+17:51:03.372 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:03 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.10 minutes.
+Runtime.totalMemory()=23722459136
+17:51:03.628 INFO  HaplotypeCaller - 6705 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+52461 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+59166 total reads filtered out of 537637 reads processed
+17:51:03.628 INFO  ProgressMeter -       chr6:118652601              0.1                  6529         102684.1
+17:51:03.628 INFO  ProgressMeter - Traversal complete. Processed 6529 total regions in 0.1 minutes.
+17:51:03.633 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:03.633 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 2.6278991046473656E7
+17:51:03.633 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.21 sec
+17:51:03.633 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:03 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.11 minutes.
+Runtime.totalMemory()=23722459136
+17:51:03.640 INFO  HaplotypeCaller - 41000 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+54372 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+95372 total reads filtered out of 572451 reads processed
+17:51:03.640 INFO  ProgressMeter -       chr2:182231216              0.1                  6371          97341.5
+17:51:03.640 INFO  ProgressMeter - Traversal complete. Processed 6371 total regions in 0.1 minutes.
+17:51:03.642 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:03.642 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 2.6343474961658426E7
+17:51:03.642 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.26 sec
+17:51:03.642 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:03 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.11 minutes.
+Runtime.totalMemory()=23722459136
+17:51:03.644 INFO  HaplotypeCaller - 63458 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+71841 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+135299 total reads filtered out of 708253 reads processed
+17:51:03.644 INFO  ProgressMeter -       chrX:105908628              0.1                  5823          85028.0
+17:51:03.644 INFO  ProgressMeter - Traversal complete. Processed 5823 total regions in 0.1 minutes.
+17:51:03.646 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:03.646 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 2.637510892531106E7
+17:51:03.646 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.19 sec
+17:51:03.646 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:03 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.11 minutes.
+Runtime.totalMemory()=23722459136
+17:51:03.649 INFO  HaplotypeCaller - 747 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+60735 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+61482 total reads filtered out of 582222 reads processed
+17:51:03.652 INFO  ProgressMeter -      chr12:120768584              0.1                  6591         107637.5
+17:51:03.652 INFO  ProgressMeter - Traversal complete. Processed 6591 total regions in 0.1 minutes.
+17:51:03.655 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:03.655 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 2.6436552464299813E7
+17:51:03.655 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.18 sec
+17:51:03.655 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:03 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.11 minutes.
+Runtime.totalMemory()=23722459136
+17:51:03.732 INFO  HaplotypeCaller - 22405 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+50441 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+72846 total reads filtered out of 538324 reads processed
+17:51:03.732 INFO  ProgressMeter -        chr5:96765281              0.1                  6622         105698.3
+17:51:03.732 INFO  ProgressMeter - Traversal complete. Processed 6622 total regions in 0.1 minutes.
+17:51:03.733 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:03.733 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 2.700296955682927E7
+17:51:03.733 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.18 sec
+17:51:03.733 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:03 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.11 minutes.
+Runtime.totalMemory()=23722459136
+17:51:03.774 INFO  HaplotypeCaller - 31610 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+62982 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+94592 total reads filtered out of 622914 reads processed
+17:51:03.774 INFO  ProgressMeter -       chr15:68307549              0.1                  6528          99969.4
+17:51:03.774 INFO  ProgressMeter - Traversal complete. Processed 6528 total regions in 0.1 minutes.
+17:51:03.775 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:03.775 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 2.7241485122137323E7
+17:51:03.775 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.19 sec
+17:51:03.775 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:03 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.11 minutes.
+Runtime.totalMemory()=23865589760
+17:51:03.853 INFO  HaplotypeCaller - 3473 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+86974 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+90447 total reads filtered out of 752818 reads processed
+17:51:03.853 INFO  ProgressMeter -        chr3:57368344              0.1                  6137          86113.2
+17:51:03.854 INFO  ProgressMeter - Traversal complete. Processed 6137 total regions in 0.1 minutes.
+17:51:03.854 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:03.854 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 2.780983951885349E7
+17:51:03.854 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.32 sec
+17:51:03.854 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:03 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.11 minutes.
+Runtime.totalMemory()=23865589760
+17:51:03.873 INFO  HaplotypeCaller - 552 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+58703 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+59255 total reads filtered out of 568122 reads processed
+17:51:03.873 INFO  ProgressMeter -       chr2:229418116              0.1                  6610          98730.4
+17:51:03.873 INFO  ProgressMeter - Traversal complete. Processed 6610 total regions in 0.1 minutes.
+17:51:03.875 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:03.875 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 2.7966241027311336E7
+17:51:03.875 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.24 sec
+17:51:03.875 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:03 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.11 minutes.
+Runtime.totalMemory()=23865589760
+17:51:03.892 INFO  HaplotypeCaller - 912 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+62160 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+63072 total reads filtered out of 592664 reads processed
+17:51:03.892 INFO  ProgressMeter -        chr2:74147744              0.1                  6548         101257.7
+17:51:03.892 INFO  ProgressMeter - Traversal complete. Processed 6548 total regions in 0.1 minutes.
+17:51:03.893 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:03.893 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 2.8097086918164E7
+17:51:03.893 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.25 sec
+17:51:03.893 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:03 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.11 minutes.
+Runtime.totalMemory()=23865589760
+17:51:03.931 INFO  HaplotypeCaller - 1975 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+51544 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+53519 total reads filtered out of 521038 reads processed
+17:51:03.931 INFO  ProgressMeter -       chr4:122207570              0.1                  6699          98490.6
+17:51:03.931 INFO  ProgressMeter - Traversal complete. Processed 6699 total regions in 0.1 minutes.
+17:51:03.933 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:03.933 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 2.8361225859007783E7
+17:51:03.933 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.21 sec
+17:51:03.933 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:03 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.11 minutes.
+Runtime.totalMemory()=23865589760
+17:51:03.949 INFO  HaplotypeCaller - 7538 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+81544 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+89082 total reads filtered out of 718266 reads processed
+17:51:03.952 INFO  ProgressMeter -        chr1:45729666              0.1                  6297          89192.6
+17:51:03.952 INFO  ProgressMeter - Traversal complete. Processed 6297 total regions in 0.1 minutes.
+17:51:03.953 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:03.953 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 2.8487215191398364E7
+17:51:03.953 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.34 sec
+17:51:03.953 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:03 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.11 minutes.
+Runtime.totalMemory()=23865589760
+17:51:03.965 INFO  HaplotypeCaller - 2225 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+54787 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+57012 total reads filtered out of 541861 reads processed
+17:51:03.966 INFO  ProgressMeter -       chr1:100912313              0.1                  6677         100784.9
+17:51:03.966 INFO  ProgressMeter - Traversal complete. Processed 6677 total regions in 0.1 minutes.
+17:51:03.967 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:03.967 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 2.8588861578721546E7
+17:51:03.967 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.23 sec
+17:51:03.967 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:03 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.11 minutes.
+Runtime.totalMemory()=23865589760
+17:51:04.036 INFO  HaplotypeCaller - 1850 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+56990 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+58840 total reads filtered out of 560779 reads processed
+17:51:04.036 INFO  ProgressMeter -       chr3:191461442              0.1                  6616          98869.2
+17:51:04.036 INFO  ProgressMeter - Traversal complete. Processed 6616 total regions in 0.1 minutes.
+17:51:04.037 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.037 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 2.907338978928254E7
+17:51:04.037 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.21 sec
+17:51:04.037 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.11 minutes.
+Runtime.totalMemory()=23865589760
+17:51:04.046 INFO  HaplotypeCaller - 25729 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+67075 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+92804 total reads filtered out of 648968 reads processed
+17:51:04.047 INFO  ProgressMeter -      chr10:122605757              0.1                  6546          96548.7
+17:51:04.047 INFO  ProgressMeter - Traversal complete. Processed 6546 total regions in 0.1 minutes.
+17:51:04.048 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.048 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 2.913852541718764E7
+17:51:04.048 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.27 sec
+17:51:04.048 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.11 minutes.
+Runtime.totalMemory()=23865589760
+17:51:04.111 INFO  HaplotypeCaller - 2654 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+61505 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+64159 total reads filtered out of 600359 reads processed
+17:51:04.111 INFO  ProgressMeter -       chr14:81268315              0.1                  6545          95547.4
+17:51:04.111 INFO  ProgressMeter - Traversal complete. Processed 6545 total regions in 0.1 minutes.
+17:51:04.113 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.113 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 2.9553106178335436E7
+17:51:04.113 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.25 sec
+17:51:04.113 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.12 minutes.
+Runtime.totalMemory()=23865589760
+17:51:04.144 INFO  HaplotypeCaller - 80800 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+83505 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+164305 total reads filtered out of 797854 reads processed
+17:51:04.144 INFO  ProgressMeter -       chr16:71734560              0.1                  6188          82838.0
+17:51:04.144 INFO  ProgressMeter - Traversal complete. Processed 6188 total regions in 0.1 minutes.
+17:51:04.145 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.145 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 2.975402005923454E7
+17:51:04.145 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.28 sec
+17:51:04.145 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.12 minutes.
+Runtime.totalMemory()=23865589760
+17:51:04.165 INFO  HaplotypeCaller - 13593 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+71852 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+85445 total reads filtered out of 670647 reads processed
+17:51:04.165 INFO  ProgressMeter -       chr1:180190618              0.1                  6534          94263.0
+17:51:04.165 INFO  ProgressMeter - Traversal complete. Processed 6534 total regions in 0.1 minutes.
+17:51:04.167 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.167 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 2.9885533371540066E7
+17:51:04.167 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.30 sec
+17:51:04.167 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.12 minutes.
+Runtime.totalMemory()=23865589760
+17:51:04.168 INFO  HaplotypeCaller - 17821 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+66029 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+83850 total reads filtered out of 632654 reads processed
+17:51:04.168 INFO  ProgressMeter -       chr1:225043945              0.1                  6595          90673.7
+17:51:04.168 INFO  ProgressMeter - Traversal complete. Processed 6595 total regions in 0.1 minutes.
+17:51:04.169 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.169 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 2.9901972846183635E7
+17:51:04.169 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.26 sec
+17:51:04.170 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.12 minutes.
+Runtime.totalMemory()=23865589760
+17:51:04.248 INFO  HaplotypeCaller - 18024 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+73228 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+91252 total reads filtered out of 682061 reads processed
+17:51:04.249 INFO  ProgressMeter -       chr9:128611924              0.1                  6505          88343.1
+17:51:04.249 INFO  ProgressMeter - Traversal complete. Processed 6505 total regions in 0.1 minutes.
+17:51:04.250 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.250 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.041528666811481E7
+17:51:04.250 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.30 sec
+17:51:04.250 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.12 minutes.
+Runtime.totalMemory()=23865589760
+17:51:04.334 INFO  HaplotypeCaller - 1832 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+76549 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+78381 total reads filtered out of 695798 reads processed
+17:51:04.334 INFO  ProgressMeter -       chr20:45297819              0.1                  6489          84953.1
+17:51:04.334 INFO  ProgressMeter - Traversal complete. Processed 6489 total regions in 0.1 minutes.
+17:51:04.335 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.335 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.0911003831526916E7
+17:51:04.335 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.38 sec
+17:51:04.335 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.12 minutes.
+Runtime.totalMemory()=23721934848
+17:51:04.347 INFO  HaplotypeCaller - 4308 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+69669 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+73977 total reads filtered out of 639662 reads processed
+17:51:04.347 INFO  ProgressMeter -        chr12:2691159              0.1                  6698          88519.8
+17:51:04.347 INFO  ProgressMeter - Traversal complete. Processed 6698 total regions in 0.1 minutes.
+17:51:04.348 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.348 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.0996269781938422E7
+17:51:04.348 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.29 sec
+17:51:04.348 INFO  HaplotypeCaller - Shutting down engine
+17:51:04.348 INFO  HaplotypeCaller - 10857 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+55077 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+65934 total reads filtered out of 553789 reads processed
+17:51:04.348 INFO  ProgressMeter -        chr5:26988007              0.1                  6783          92917.8
+17:51:04.348 INFO  ProgressMeter - Traversal complete. Processed 6783 total regions in 0.1 minutes.
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.12 minutes.
+Runtime.totalMemory()=23721934848
+17:51:04.348 INFO  HaplotypeCaller - 14319 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+71729 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+86048 total reads filtered out of 668175 reads processed
+17:51:04.348 INFO  ProgressMeter -       chr11:64000428              0.1                  6476          84231.5
+17:51:04.348 INFO  ProgressMeter - Traversal complete. Processed 6476 total regions in 0.1 minutes.
+17:51:04.349 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.349 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.100723267921391E7
+17:51:04.349 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.34 sec
+17:51:04.349 INFO  HaplotypeCaller - Shutting down engine
+17:51:04.349 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.349 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.100845078048303E7
+17:51:04.349 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.28 sec
+17:51:04.349 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.12 minutes.
+Runtime.totalMemory()=23721934848
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.12 minutes.
+Runtime.totalMemory()=23721934848
+17:51:04.363 INFO  HaplotypeCaller - 13757 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+79379 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+93136 total reads filtered out of 716910 reads processed
+17:51:04.363 INFO  ProgressMeter -       chr12:71939132              0.1                  6273          78806.5
+17:51:04.363 INFO  ProgressMeter - Traversal complete. Processed 6273 total regions in 0.1 minutes.
+17:51:04.364 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.364 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.1081537732331555E7
+17:51:04.364 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.31 sec
+17:51:04.364 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.12 minutes.
+Runtime.totalMemory()=23721934848
+17:51:04.447 INFO  HaplotypeCaller - 35795 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+62304 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+98099 total reads filtered out of 625739 reads processed
+17:51:04.447 INFO  ProgressMeter -         chr7:5345872              0.1                  6751          90658.0
+17:51:04.447 INFO  ProgressMeter - Traversal complete. Processed 6751 total regions in 0.1 minutes.
+17:51:04.448 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.449 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.1538368869344834E7
+17:51:04.449 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.32 sec
+17:51:04.449 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.12 minutes.
+Runtime.totalMemory()=23721934848
+17:51:04.513 INFO  HaplotypeCaller - 119063 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+64621 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+183684 total reads filtered out of 719115 reads processed
+17:51:04.513 INFO  ProgressMeter -       chr15:40808156              0.1                  6560          83762.5
+17:51:04.513 INFO  ProgressMeter - Traversal complete. Processed 6560 total regions in 0.1 minutes.
+17:51:04.514 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.514 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.1891694661295395E7
+17:51:04.514 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.33 sec
+17:51:04.514 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.12 minutes.
+Runtime.totalMemory()=23721934848
+17:51:04.535 INFO  HaplotypeCaller - 5037 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+64929 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+69966 total reads filtered out of 620172 reads processed
+17:51:04.535 INFO  ProgressMeter -       chr13:49540808              0.1                  6851          85798.4
+17:51:04.535 INFO  ProgressMeter - Traversal complete. Processed 6851 total regions in 0.1 minutes.
+17:51:04.536 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.536 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.201475852270887E7
+17:51:04.536 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.38 sec
+17:51:04.536 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.12 minutes.
+Runtime.totalMemory()=23721934848
+17:51:04.538 INFO  HaplotypeCaller - 11271 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+61935 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+73206 total reads filtered out of 589171 reads processed
+17:51:04.538 INFO  ProgressMeter -       chr12:48145465              0.1                  6780          89034.8
+17:51:04.538 INFO  ProgressMeter - Traversal complete. Processed 6780 total regions in 0.1 minutes.
+17:51:04.539 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.539 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.2027552542198118E7
+17:51:04.539 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.43 sec
+17:51:04.539 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.12 minutes.
+Runtime.totalMemory()=23721934848
+17:51:04.569 INFO  HaplotypeCaller - 177323 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+81048 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+258371 total reads filtered out of 878498 reads processed
+17:51:04.569 INFO  ProgressMeter -       chr16:28986336              0.1                  6460          80231.8
+17:51:04.569 INFO  ProgressMeter - Traversal complete. Processed 6460 total regions in 0.1 minutes.
+17:51:04.570 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.570 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.2198144321420737E7
+17:51:04.570 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.38 sec
+17:51:04.570 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.12 minutes.
+Runtime.totalMemory()=23721934848
+17:51:04.590 INFO  HaplotypeCaller - 24453 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+92622 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+117075 total reads filtered out of 805128 reads processed
+17:51:04.591 INFO  ProgressMeter -       chr11:94490734              0.1                  6432          76647.5
+17:51:04.591 INFO  ProgressMeter - Traversal complete. Processed 6432 total regions in 0.1 minutes.
+17:51:04.592 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.592 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.2300503747556165E7
+17:51:04.592 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.36 sec
+17:51:04.592 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.12 minutes.
+Runtime.totalMemory()=23721934848
+17:51:04.613 INFO  HaplotypeCaller - 12240 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+69408 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+81648 total reads filtered out of 640317 reads processed
+17:51:04.613 INFO  ProgressMeter -        chr3:37282159              0.1                  6762          87571.8
+17:51:04.613 INFO  ProgressMeter - Traversal complete. Processed 6762 total regions in 0.1 minutes.
+17:51:04.614 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.614 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.242053678319711E7
+17:51:04.614 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.45 sec
+17:51:04.614 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.12 minutes.
+Runtime.totalMemory()=23721934848
+17:51:04.660 INFO  HaplotypeCaller - 71303 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+69167 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+140470 total reads filtered out of 706789 reads processed
+17:51:04.660 INFO  ProgressMeter -       chr10:86659256              0.1                  6682          85648.4
+17:51:04.660 INFO  ProgressMeter - Traversal complete. Processed 6682 total regions in 0.1 minutes.
+17:51:04.661 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.661 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.2629539870852046E7
+17:51:04.661 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.35 sec
+17:51:04.661 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.12 minutes.
+Runtime.totalMemory()=23721934848
+17:51:04.664 INFO  HaplotypeCaller - 25118 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+72266 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+97384 total reads filtered out of 682033 reads processed
+17:51:04.664 INFO  ProgressMeter -        chr6:26508151              0.1                  6691          81498.2
+17:51:04.664 INFO  ProgressMeter - Traversal complete. Processed 6691 total regions in 0.1 minutes.
+17:51:04.666 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.666 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.2647211444814093E7
+17:51:04.666 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.36 sec
+17:51:04.666 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.12 minutes.
+Runtime.totalMemory()=23721934848
+17:51:04.672 INFO  HaplotypeCaller - 13072 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+62425 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+75497 total reads filtered out of 606297 reads processed
+17:51:04.672 INFO  ProgressMeter -        chr2:26577417              0.1                  6830          82905.1
+17:51:04.672 INFO  ProgressMeter - Traversal complete. Processed 6830 total regions in 0.1 minutes.
+17:51:04.673 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.673 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.2678289378971215E7
+17:51:04.673 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.43 sec
+17:51:04.673 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.12 minutes.
+Runtime.totalMemory()=23721934848
+17:51:04.677 INFO  HaplotypeCaller - 109416 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+69761 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+179177 total reads filtered out of 739779 reads processed
+17:51:04.677 INFO  ProgressMeter -        chr7:75769643              0.1                  6693          85225.0
+17:51:04.677 INFO  ProgressMeter - Traversal complete. Processed 6693 total regions in 0.1 minutes.
+17:51:04.678 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.678 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.269352380092405E7
+17:51:04.678 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.33 sec
+17:51:04.678 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.12 minutes.
+Runtime.totalMemory()=23721934848
+17:51:04.733 INFO  HaplotypeCaller - 16086 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+67032 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+83118 total reads filtered out of 633814 reads processed
+17:51:04.733 INFO  ProgressMeter -        chr8:74845329              0.1                  6727          84705.1
+17:51:04.733 INFO  ProgressMeter - Traversal complete. Processed 6727 total regions in 0.1 minutes.
+17:51:04.734 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.734 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.289158153836784E7
+17:51:04.734 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.36 sec
+17:51:04.734 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.13 minutes.
+Runtime.totalMemory()=23721934848
+17:51:04.738 INFO  HaplotypeCaller - 13168 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+74399 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+87567 total reads filtered out of 685538 reads processed
+17:51:04.738 INFO  ProgressMeter -       chr21:42547054              0.1                  6725          80346.5
+17:51:04.738 INFO  ProgressMeter - Traversal complete. Processed 6725 total regions in 0.1 minutes.
+17:51:04.739 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.739 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.291108354747692E7
+17:51:04.739 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.38 sec
+17:51:04.739 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.13 minutes.
+Runtime.totalMemory()=23721934848
+17:51:04.770 INFO  HaplotypeCaller - 5722 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+69431 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+75153 total reads filtered out of 642657 reads processed
+17:51:04.770 INFO  ProgressMeter -       chr8:144506349              0.1                  6740          80269.9
+17:51:04.770 INFO  ProgressMeter - Traversal complete. Processed 6740 total regions in 0.1 minutes.
+17:51:04.771 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.771 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.3029317931716986E7
+17:51:04.771 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.41 sec
+17:51:04.771 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.13 minutes.
+Runtime.totalMemory()=23721934848
+17:51:04.785 INFO  HaplotypeCaller - 25060 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+82234 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+107294 total reads filtered out of 715958 reads processed
+17:51:04.785 INFO  ProgressMeter -       chr5:150297115              0.1                  6387          75556.0
+17:51:04.785 INFO  ProgressMeter - Traversal complete. Processed 6387 total regions in 0.1 minutes.
+17:51:04.786 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.787 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.3087828016255837E7
+17:51:04.787 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.41 sec
+17:51:04.787 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.13 minutes.
+Runtime.totalMemory()=23721934848
+17:51:04.788 INFO  HaplotypeCaller - 6687 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+64600 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+71287 total reads filtered out of 614021 reads processed
+17:51:04.788 INFO  ProgressMeter -       chr18:62574837              0.1                  6813          84721.2
+17:51:04.788 INFO  ProgressMeter - Traversal complete. Processed 6813 total regions in 0.1 minutes.
+17:51:04.789 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.789 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.309575136969347E7
+17:51:04.789 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.49 sec
+17:51:04.789 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.13 minutes.
+Runtime.totalMemory()=23721934848
+17:51:04.797 INFO  HaplotypeCaller - 3789 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+57584 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+61373 total reads filtered out of 562711 reads processed
+17:51:04.797 INFO  ProgressMeter -       chr3:130373540              0.1                  6756          83995.0
+17:51:04.797 INFO  ProgressMeter - Traversal complete. Processed 6756 total regions in 0.1 minutes.
+17:51:04.798 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.798 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.312439762222976E7
+17:51:04.798 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.44 sec
+17:51:04.798 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.13 minutes.
+Runtime.totalMemory()=23721934848
+17:51:04.815 INFO  HaplotypeCaller - 76616 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+81600 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+158216 total reads filtered out of 789010 reads processed
+17:51:04.815 INFO  ProgressMeter -       chr17:37125599              0.1                  6357          74235.1
+17:51:04.815 INFO  ProgressMeter - Traversal complete. Processed 6357 total regions in 0.1 minutes.
+17:51:04.816 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.816 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.318291037471736E7
+17:51:04.816 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.51 sec
+17:51:04.816 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.13 minutes.
+Runtime.totalMemory()=23721934848
+17:51:04.842 INFO  HaplotypeCaller - 22615 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+72438 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+95053 total reads filtered out of 665998 reads processed
+17:51:04.842 INFO  ProgressMeter -       chr14:31175113              0.1                  6416          72826.3
+17:51:04.842 INFO  ProgressMeter - Traversal complete. Processed 6416 total regions in 0.1 minutes.
+17:51:04.843 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.843 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.3263978085281078E7
+17:51:04.843 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.43 sec
+17:51:04.843 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.13 minutes.
+Runtime.totalMemory()=23721934848
+17:51:04.935 INFO  HaplotypeCaller - 18202 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+84101 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+102303 total reads filtered out of 745128 reads processed
+17:51:04.935 INFO  ProgressMeter -       chr17:81233633              0.1                  6684          77376.0
+17:51:04.935 INFO  ProgressMeter - Traversal complete. Processed 6684 total regions in 0.1 minutes.
+17:51:04.936 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:04.936 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.3530369093400802E7
+17:51:04.936 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.44 sec
+17:51:04.936 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:04 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.13 minutes.
+Runtime.totalMemory()=23721934848
+17:51:05.017 INFO  HaplotypeCaller - 87823 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+90437 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+178260 total reads filtered out of 851104 reads processed
+17:51:05.018 INFO  ProgressMeter -       chr17:56904168              0.1                  6371          71490.6
+17:51:05.018 INFO  ProgressMeter - Traversal complete. Processed 6371 total regions in 0.1 minutes.
+17:51:05.018 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:05.018 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.3748633475788735E7
+17:51:05.019 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.50 sec
+17:51:05.019 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:05 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.13 minutes.
+Runtime.totalMemory()=23721934848
+17:51:05.080 INFO  HaplotypeCaller - 179503 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+65457 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+244960 total reads filtered out of 772276 reads processed
+17:51:05.080 INFO  ProgressMeter -         chr8:9706088              0.1                  6620          74437.8
+17:51:05.080 INFO  ProgressMeter - Traversal complete. Processed 6620 total regions in 0.1 minutes.
+17:51:05.082 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:05.082 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.391753482662909E7
+17:51:05.082 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.55 sec
+17:51:05.082 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:05 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.13 minutes.
+Runtime.totalMemory()=23721934848
+17:51:05.113 INFO  HaplotypeCaller - 8559 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+93736 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+102295 total reads filtered out of 802509 reads processed
+17:51:05.113 INFO  ProgressMeter -       chr19:32901446              0.1                  6373          68184.7
+17:51:05.113 INFO  ProgressMeter - Traversal complete. Processed 6373 total regions in 0.1 minutes.
+17:51:05.114 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:05.114 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.399132061768609E7
+17:51:05.114 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.55 sec
+17:51:05.114 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:05 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.13 minutes.
+Runtime.totalMemory()=23721934848
+17:51:05.115 INFO  HaplotypeCaller - 7685 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+79489 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+87174 total reads filtered out of 701069 reads processed
+17:51:05.115 INFO  ProgressMeter -       chr10:22318085              0.1                  6892          80420.1
+17:51:05.115 INFO  ProgressMeter - Traversal complete. Processed 6892 total regions in 0.1 minutes.
+17:51:05.116 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:05.116 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.399558933490704E7
+17:51:05.116 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.64 sec
+17:51:05.116 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:05 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.13 minutes.
+Runtime.totalMemory()=23721934848
+17:51:05.123 INFO  HaplotypeCaller - 160599 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+75290 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+235889 total reads filtered out of 798502 reads processed
+17:51:05.123 INFO  ProgressMeter -        chr9:87605155              0.1                  6580          72653.7
+17:51:05.123 INFO  ProgressMeter - Traversal complete. Processed 6580 total regions in 0.1 minutes.
+17:51:05.124 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:05.124 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.40120545121386E7
+17:51:05.124 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.45 sec
+17:51:05.124 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:05 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.13 minutes.
+Runtime.totalMemory()=23721934848
+17:51:05.160 INFO  HaplotypeCaller - 160515 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+75303 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+235818 total reads filtered out of 810353 reads processed
+17:51:05.160 INFO  ProgressMeter -       chr2:130342834              0.1                  6573          76017.7
+17:51:05.160 INFO  ProgressMeter - Traversal complete. Processed 6573 total regions in 0.1 minutes.
+17:51:05.161 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:05.161 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.407852750565625E7
+17:51:05.161 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.49 sec
+17:51:05.161 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:05 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.13 minutes.
+Runtime.totalMemory()=23721934848
+17:51:05.219 INFO  HaplotypeCaller - 29855 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+91438 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+121293 total reads filtered out of 818225 reads processed
+17:51:05.219 INFO  ProgressMeter -       chr19:46722187              0.1                  6230          65418.3
+17:51:05.219 INFO  ProgressMeter - Traversal complete. Processed 6230 total regions in 0.1 minutes.
+17:51:05.220 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:05.220 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.4177330111824706E7
+17:51:05.220 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.62 sec
+17:51:05.220 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:05 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.13 minutes.
+Runtime.totalMemory()=23721934848
+17:51:05.292 INFO  HaplotypeCaller - 23473 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+89287 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+112760 total reads filtered out of 792322 reads processed
+17:51:05.292 INFO  ProgressMeter -        chrX:36348030              0.1                  6606          71687.5
+17:51:05.292 INFO  ProgressMeter - Traversal complete. Processed 6606 total regions in 0.1 minutes.
+17:51:05.293 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:05.293 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.42889521743551E7
+17:51:05.293 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.58 sec
+17:51:05.293 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:05 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.14 minutes.
+Runtime.totalMemory()=23721934848
+17:51:05.636 INFO  HaplotypeCaller - 21789 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+88488 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+110277 total reads filtered out of 780770 reads processed
+17:51:05.636 INFO  ProgressMeter -        chr17:7594439              0.1                  6811          67269.1
+17:51:05.636 INFO  ProgressMeter - Traversal complete. Processed 6811 total regions in 0.1 minutes.
+17:51:05.637 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:05.637 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.469898488375335E7
+17:51:05.637 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.60 sec
+17:51:05.637 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:05 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.14 minutes.
+Runtime.totalMemory()=23721934848
+17:51:05.782 INFO  HaplotypeCaller - 88389 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+89200 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+177589 total reads filtered out of 840541 reads processed
+17:51:05.782 INFO  ProgressMeter -        chr1:23030370              0.1                  6751          67928.9
+17:51:05.782 INFO  ProgressMeter - Traversal complete. Processed 6751 total regions in 0.1 minutes.
+17:51:05.783 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:05.783 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.48729539941036E7
+17:51:05.783 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.56 sec
+17:51:05.783 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:05 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.14 minutes.
+Runtime.totalMemory()=23923785728
+17:51:05.864 INFO  HaplotypeCaller - 91574 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+84432 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+176006 total reads filtered out of 811439 reads processed
+17:51:05.864 INFO  ProgressMeter -        chr16:1587834              0.1                  6702          65588.0
+17:51:05.864 INFO  ProgressMeter - Traversal complete. Processed 6702 total regions in 0.1 minutes.
+17:51:05.865 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:05.865 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.497857454441376E7
+17:51:05.865 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.59 sec
+17:51:05.865 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:05 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.14 minutes.
+Runtime.totalMemory()=23923785728
+17:51:05.986 INFO  HaplotypeCaller - 64223 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+95976 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+160199 total reads filtered out of 841290 reads processed
+17:51:05.986 INFO  ProgressMeter -       chr22:37933054              0.1                  6700          65783.0
+17:51:05.986 INFO  ProgressMeter - Traversal complete. Processed 6700 total regions in 0.1 minutes.
+17:51:05.987 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:05.987 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.50988685090448E7
+17:51:05.987 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.64 sec
+17:51:05.987 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:05 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.15 minutes.
+Runtime.totalMemory()=23923785728
+17:51:06.116 INFO  HaplotypeCaller - 194552 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+79391 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+273943 total reads filtered out of 848495 reads processed
+17:51:06.116 INFO  ProgressMeter -       chr7:121133724              0.1                  6497          61369.6
+17:51:06.116 INFO  ProgressMeter - Traversal complete. Processed 6497 total regions in 0.1 minutes.
+17:51:06.117 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:06.117 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.5239953159186535E7
+17:51:06.117 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.51 sec
+17:51:06.117 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:06 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.15 minutes.
+Runtime.totalMemory()=23923785728
+17:51:06.184 INFO  HaplotypeCaller - 31493 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+90322 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+121815 total reads filtered out of 803456 reads processed
+17:51:06.185 INFO  ProgressMeter -        chr19:9960312              0.1                  6785          62304.9
+17:51:06.185 INFO  ProgressMeter - Traversal complete. Processed 6785 total regions in 0.1 minutes.
+17:51:06.185 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:06.186 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.528393473427551E7
+17:51:06.186 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.75 sec
+17:51:06.186 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:06 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.15 minutes.
+Runtime.totalMemory()=23923785728
+17:51:06.267 INFO  HaplotypeCaller - 381892 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+74273 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+456165 total reads filtered out of 1008439 reads processed
+17:51:06.267 INFO  ProgressMeter -       chr1:153664297              0.1                  6513          59954.0
+17:51:06.267 INFO  ProgressMeter - Traversal complete. Processed 6513 total regions in 0.1 minutes.
+17:51:06.268 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:06.268 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.534991450823067E7
+17:51:06.268 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.56 sec
+17:51:06.268 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:06 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.15 minutes.
+Runtime.totalMemory()=23923785728
+17:51:06.526 INFO  HaplotypeCaller - 19402 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+80505 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+99907 total reads filtered out of 703135 reads processed
+17:51:06.526 INFO  ProgressMeter -       chr11:17721497              0.1                  6826          58929.5
+17:51:06.526 INFO  ProgressMeter - Traversal complete. Processed 6826 total regions in 0.1 minutes.
+17:51:06.527 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:06.527 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.550207775837788E7
+17:51:06.527 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.71 sec
+17:51:06.527 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:06 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.16 minutes.
+Runtime.totalMemory()=23923785728
+17:51:06.756 INFO  HaplotypeCaller - 26695 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+86032 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+112727 total reads filtered out of 769678 reads processed
+17:51:06.756 INFO  ProgressMeter -        chr6:44376259              0.1                  6529          54175.1
+17:51:06.756 INFO  ProgressMeter - Traversal complete. Processed 6529 total regions in 0.1 minutes.
+17:51:06.757 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:06.757 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.561884435155008E7
+17:51:06.757 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 1.35 sec
+17:51:06.757 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:06 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.16 minutes.
+Runtime.totalMemory()=23923785728
+17:51:06.842 INFO  HaplotypeCaller - 34750 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+84811 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+119561 total reads filtered out of 783125 reads processed
+17:51:06.842 INFO  ProgressMeter -       chr19:58455984              0.1                  6587          53866.7
+17:51:06.842 INFO  ProgressMeter - Traversal complete. Processed 6587 total regions in 0.1 minutes.
+17:51:06.843 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:06.843 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.563780093203798E7
+17:51:06.843 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.93 sec
+17:51:06.843 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:06 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.16 minutes.
+Runtime.totalMemory()=23923785728
+17:51:09.496 INFO  HaplotypeCaller - 246580 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+75954 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+322534 total reads filtered out of 883926 reads processed
+17:51:09.496 INFO  ProgressMeter -        chr4:54100790              0.2                  6716          41055.5
+17:51:09.496 INFO  ProgressMeter - Traversal complete. Processed 6716 total regions in 0.2 minutes.
+17:51:09.497 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:51:09.498 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 3.614964365200191E7
+17:51:09.498 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.68 sec
+17:51:09.498 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:51:09 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.21 minutes.
+Runtime.totalMemory()=23923785728
+17:51:09.604 INFO  HaplotypeCallerScatterMain - Parallel scatter completed: 64 shards in 12962 ms (gather+index 105 ms)

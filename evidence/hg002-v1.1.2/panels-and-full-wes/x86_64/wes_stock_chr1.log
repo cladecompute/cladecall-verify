@@ -1,0 +1,81 @@
+2026-12-25T17:50:04.663797295Z main ERROR Could not determine local host name java.net.UnknownHostException: 98c1ab8fc995: 98c1ab8fc995: Temporary failure in name resolution
+	at java.base/java.net.InetAddress.getLocalHost(Unknown Source)
+	at org.apache.logging.log4j.core.util.NetUtils.getHostname(NetUtils.java:71)
+	at org.apache.logging.log4j.core.util.NetUtils.getLocalHostname(NetUtils.java:56)
+	at org.apache.logging.log4j.core.LoggerContext.lambda$setConfiguration$0(LoggerContext.java:633)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(Unknown Source)
+	at org.apache.logging.log4j.core.LoggerContext.setConfiguration(LoggerContext.java:633)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:728)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:750)
+	at org.apache.logging.log4j.core.LoggerContext.start(LoggerContext.java:263)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:153)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:46)
+	at org.apache.logging.log4j.LogManager.getContext(LogManager.java:138)
+	at org.apache.logging.log4j.LogManager.getLogger(LogManager.java:555)
+	at org.broadinstitute.hellbender.utils.Utils.<clinit>(Utils.java:72)
+	at org.broadinstitute.hellbender.Main.<clinit>(Main.java:45)
+Caused by: java.net.UnknownHostException: 98c1ab8fc995: Temporary failure in name resolution
+	at java.base/java.net.Inet4AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.Inet4AddressImpl.lookupAllHostAddr(Unknown Source)
+	at java.base/java.net.InetAddress$PlatformResolver.lookupByName(Unknown Source)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(Unknown Source)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(Unknown Source)
+	at java.base/java.net.InetAddress.getAllByName0(Unknown Source)
+	... 15 more
+
+17:50:06.016 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/opt/broad.jar!/com/intel/gkl/native/libgkl_compression.so
+17:50:06.184 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:50:06.189 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v4.7.0.0
+17:50:06.191 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:50:06.193 INFO  HaplotypeCaller - Initializing engine
+17:50:06.473 INFO  FeatureManager - Using codec BEDCodec to read file file:///beds/by_chr/chr1.bed
+17:50:06.586 INFO  IntervalArgumentCollection - Processing 7451201 bp from intervals
+17:50:06.710 INFO  HaplotypeCaller - Done initializing engine
+17:50:06.713 INFO  HaplotypeCallerEngine - Tool is in reference confidence mode and the annotation, the following changes will be made to any specified annotations: 'StrandBiasBySample' will be enabled. 'ChromosomeCounts', 'FisherStrand', 'StrandOddsRatio' and 'QualByDepth' annotations have been disabled
+17:50:06.750 INFO  NativeLibraryLoader - Loading libgkl_utils.so from jar:file:/opt/broad.jar!/com/intel/gkl/native/libgkl_utils.so
+17:50:06.756 INFO  NativeLibraryLoader - Loading libgkl_smithwaterman.so from jar:file:/opt/broad.jar!/com/intel/gkl/native/libgkl_smithwaterman.so
+17:50:06.759 INFO  IntelSmithWaterman - Using CPU-supported AVX-512 instructions
+17:50:06.760 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:50:06.765 INFO  HaplotypeCallerEngine - Standard Emitting and Calling confidence set to -0.0 for reference-model confidence output
+17:50:06.766 INFO  HaplotypeCallerEngine - All sites annotated with PLs forced to true for reference-model confidence output
+17:50:06.797 INFO  NativeLibraryLoader - Loading libgkl_pairhmm_omp.so from jar:file:/opt/broad.jar!/com/intel/gkl/native/libgkl_pairhmm_omp.so
+17:50:06.813 INFO  IntelPairHmm - Using CPU-supported AVX-512 instructions
+17:50:06.815 INFO  IntelPairHmm - Flush-to-zero (FTZ) is enabled when running PairHMM
+17:50:06.816 INFO  IntelPairHmm - Available threads: 64
+17:50:06.816 INFO  IntelPairHmm - Requested threads: 4
+17:50:06.817 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:50:06.985 INFO  ProgressMeter - Starting traversal
+17:50:06.986 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:50:08.505 WARN  InbreedingCoeff - InbreedingCoeff will not be calculated at position chr1:931131 and possibly subsequent; at least 10 samples must have called genotypes
+17:50:17.006 INFO  ProgressMeter -         chr1:1703603              0.2                   760           4550.9
+17:50:27.173 INFO  ProgressMeter -        chr1:12894487              0.3                  3820          11353.8
+17:50:37.181 INFO  ProgressMeter -        chr1:21835441              0.5                  6400          12717.3
+17:50:47.199 INFO  ProgressMeter -        chr1:32894780              0.7                  9480          14144.7
+17:50:57.223 INFO  ProgressMeter -        chr1:45040293              0.8                 12850          15347.3
+17:51:07.233 INFO  ProgressMeter -        chr1:72282551              1.0                 16640          16571.8
+17:51:12.005 WARN  DepthPerSampleHC - org.broadinstitute.hellbender.tools.walkers.annotator.DepthPerSampleHC$$Lambda/0x00007f4a3463e398@7a6489f8
+17:51:12.006 WARN  StrandBiasBySample - org.broadinstitute.hellbender.tools.walkers.annotator.StrandBiasBySample$$Lambda/0x00007f4a3463e5c0@2747efd8
+17:51:17.241 INFO  ProgressMeter -       chr1:109475482              1.2                 20650          17635.8
+17:51:27.241 INFO  ProgressMeter -       chr1:150836376              1.3                 25000          18690.4
+17:51:37.273 INFO  ProgressMeter -       chr1:155660924              1.5                 27450          18241.8
+17:51:47.283 INFO  ProgressMeter -       chr1:171579729              1.7                 31450          18814.1
+17:51:57.302 INFO  ProgressMeter -       chr1:203797424              1.8                 36080          19623.6
+17:52:07.334 INFO  ProgressMeter -       chr1:228375603              2.0                 40400          20141.6
+17:52:14.864 INFO  HaplotypeCaller - 524326 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+474201 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+998527 total reads filtered out of 4775961 reads processed
+17:52:14.864 INFO  ProgressMeter -       chr1:248918303              2.1                 43440          20381.9
+17:52:14.864 INFO  ProgressMeter - Traversal complete. Processed 43440 total regions in 2.1 minutes.
+17:52:14.869 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.125409257
+17:52:14.869 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 6.937367471000001
+17:52:14.869 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 2.83 sec
+17:52:14.870 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:52:14 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 2.15 minutes.
+Runtime.totalMemory()=1092616192

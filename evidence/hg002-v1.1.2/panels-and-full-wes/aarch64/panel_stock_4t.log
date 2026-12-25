@@ -1,0 +1,78 @@
+2026-12-25T17:32:01.458862760Z main ERROR Could not determine local host name java.net.UnknownHostException: 2a370345548a: 2a370345548a: Temporary failure in name resolution
+	at java.base/java.net.InetAddress.getLocalHost(Unknown Source)
+	at org.apache.logging.log4j.core.util.NetUtils.getHostname(NetUtils.java:71)
+	at org.apache.logging.log4j.core.util.NetUtils.getLocalHostname(NetUtils.java:56)
+	at org.apache.logging.log4j.core.LoggerContext.lambda$setConfiguration$0(LoggerContext.java:633)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(Unknown Source)
+	at org.apache.logging.log4j.core.LoggerContext.setConfiguration(LoggerContext.java:633)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:728)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:750)
+	at org.apache.logging.log4j.core.LoggerContext.start(LoggerContext.java:263)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:153)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:46)
+	at org.apache.logging.log4j.LogManager.getContext(LogManager.java:138)
+	at org.apache.logging.log4j.LogManager.getLogger(LogManager.java:555)
+	at org.broadinstitute.hellbender.utils.Utils.<clinit>(Utils.java:72)
+	at org.broadinstitute.hellbender.Main.<clinit>(Main.java:45)
+Caused by: java.net.UnknownHostException: 2a370345548a: Temporary failure in name resolution
+	at java.base/java.net.Inet4AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.Inet4AddressImpl.lookupAllHostAddr(Unknown Source)
+	at java.base/java.net.InetAddress$PlatformResolver.lookupByName(Unknown Source)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(Unknown Source)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(Unknown Source)
+	at java.base/java.net.InetAddress.getAllByName0(Unknown Source)
+	... 15 more
+
+17:32:02.274 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/opt/broad.jar!/com/intel/gkl/native/libgkl_compression.so
+17:32:02.284 WARN  NativeLibraryLoader - Unable to load libgkl_compression.so from native/libgkl_compression.so (/tmp/libgkl_compression322135283800487023.so: /tmp/libgkl_compression322135283800487023.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+17:32:02.287 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/opt/broad.jar!/com/intel/gkl/native/libgkl_compression.so
+17:32:02.291 WARN  NativeLibraryLoader - Unable to load libgkl_compression.so from native/libgkl_compression.so (/tmp/libgkl_compression16080421544122688384.so: /tmp/libgkl_compression16080421544122688384.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+17:32:02.351 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:32:02.353 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v4.7.0.0
+17:32:02.353 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:32:02.353 INFO  HaplotypeCaller - Initializing engine
+17:32:02.384 WARN  IntelInflaterFactory - IntelInflater is not supported, using Java.util.zip.Inflater
+17:32:02.386 WARN  IntelInflaterFactory - IntelInflater is not supported, using Java.util.zip.Inflater
+17:32:02.475 INFO  FeatureManager - Using codec BEDCodec to read file file:///beds/acmg25_panel_pad100.bed
+17:32:02.488 INFO  IntervalArgumentCollection - Processing 211841 bp from intervals
+17:32:02.495 INFO  HaplotypeCaller - Done initializing engine
+17:32:02.496 INFO  HaplotypeCallerEngine - Tool is in reference confidence mode and the annotation, the following changes will be made to any specified annotations: 'StrandBiasBySample' will be enabled. 'ChromosomeCounts', 'FisherStrand', 'StrandOddsRatio' and 'QualByDepth' annotations have been disabled
+17:32:02.503 INFO  NativeLibraryLoader - Loading libgkl_utils.so from jar:file:/opt/broad.jar!/com/intel/gkl/native/libgkl_utils.so
+17:32:02.504 WARN  NativeLibraryLoader - Unable to load libgkl_utils.so from native/libgkl_utils.so (/tmp/libgkl_utils5159406253640268219.so: /tmp/libgkl_utils5159406253640268219.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+17:32:02.504 WARN  IntelSmithWaterman - Intel GKL Utils not loaded
+17:32:02.504 INFO  SmithWatermanAligner - AVX accelerated SmithWaterman implementation is not supported, falling back to the Java implementation
+17:32:02.506 INFO  HaplotypeCallerEngine - Standard Emitting and Calling confidence set to -0.0 for reference-model confidence output
+17:32:02.506 INFO  HaplotypeCallerEngine - All sites annotated with PLs forced to true for reference-model confidence output
+17:32:02.512 INFO  NativeLibraryLoader - Loading libgkl_utils.so from jar:file:/opt/broad.jar!/com/intel/gkl/native/libgkl_utils.so
+17:32:02.513 WARN  NativeLibraryLoader - Unable to load libgkl_utils.so from native/libgkl_utils.so (/tmp/libgkl_utils16057178130657175738.so: /tmp/libgkl_utils16057178130657175738.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+17:32:02.513 WARN  IntelPairHmm - Intel GKL Utils not loaded
+17:32:02.513 INFO  PairHMM - OpenMP multi-threaded AVX-accelerated native PairHMM implementation is not supported
+17:32:02.513 INFO  NativeLibraryLoader - Loading libgkl_utils.so from jar:file:/opt/broad.jar!/com/intel/gkl/native/libgkl_utils.so
+17:32:02.513 WARN  NativeLibraryLoader - Unable to load libgkl_utils.so from native/libgkl_utils.so (/tmp/libgkl_utils7661504964041065086.so: /tmp/libgkl_utils7661504964041065086.so: cannot open shared object file: No such file or directory (Possible cause: can't load AMD 64 .so on a AARCH64 platform))
+17:32:02.513 WARN  IntelPairHmm - Intel GKL Utils not loaded
+17:32:02.513 WARN  PairHMM - ***WARNING: Machine does not have the AVX instruction set support needed for the accelerated AVX PairHmm. Falling back to the MUCH slower LOGLESS_CACHING implementation!
+17:32:02.515 WARN  IntelDeflaterFactory - Intel Deflater not supported, using Java.util.zip.Deflater
+17:32:02.546 INFO  ProgressMeter - Starting traversal
+17:32:02.546 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:32:03.014 WARN  InbreedingCoeff - InbreedingCoeff will not be calculated at position chr1:55040059 and possibly subsequent; at least 10 samples must have called genotypes
+17:32:12.733 INFO  ProgressMeter -         chr7:5995435              0.2                   350           2061.5
+17:32:23.025 INFO  ProgressMeter -      chr11:108330115              0.3                   660           1933.8
+17:32:33.529 INFO  ProgressMeter -        chr19:1206815              0.5                  1090           2110.8
+17:32:35.396 INFO  HaplotypeCaller - 188 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+3222 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+3410 total reads filtered out of 706685 reads processed
+17:32:35.396 INFO  ProgressMeter -       chr22:28734350              0.5                  1174           2144.3
+17:32:35.396 INFO  ProgressMeter - Traversal complete. Processed 1174 total regions in 0.5 minutes.
+17:32:35.397 WARN  IntelDeflaterFactory - Intel Deflater not supported, using Java.util.zip.Deflater
+17:32:35.404 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 7.5224629940000005
+17:32:35.404 INFO  SmithWatermanAligner - Total compute time in java Smith-Waterman : 0.58 sec
+17:32:35.405 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:32:35 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.55 minutes.
+Runtime.totalMemory()=1090519040

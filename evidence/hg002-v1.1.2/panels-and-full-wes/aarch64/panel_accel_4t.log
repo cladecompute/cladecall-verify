@@ -1,0 +1,88 @@
+[gatk-accel-marketplace] offline license (file:/etc/gatk-accel/license.key [EVAL-20261207-7d60 (Clade Systems LLC Internal Verification)]) takes priority; AWS Marketplace metering skipped
+2026-12-25T17:32:36.055504759Z main ERROR Could not determine local host name java.net.UnknownHostException: 50b169a71427: 50b169a71427: Temporary failure in name resolution
+	at java.base/java.net.InetAddress.getLocalHost(Unknown Source)
+	at org.apache.logging.log4j.core.util.NetUtils.getHostname(NetUtils.java:71)
+	at org.apache.logging.log4j.core.util.NetUtils.getLocalHostname(NetUtils.java:56)
+	at org.apache.logging.log4j.core.LoggerContext.lambda$setConfiguration$0(LoggerContext.java:633)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(Unknown Source)
+	at org.apache.logging.log4j.core.LoggerContext.setConfiguration(LoggerContext.java:633)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:728)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:750)
+	at org.apache.logging.log4j.core.LoggerContext.start(LoggerContext.java:263)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:153)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:46)
+	at org.apache.logging.log4j.LogManager.getContext(LogManager.java:138)
+	at org.apache.logging.log4j.LogManager.getLogger(LogManager.java:555)
+	at org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCallerScatterMain.<clinit>(HaplotypeCallerScatterMain.java:62)
+	at org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCallerFastMain.main(HaplotypeCallerFastMain.java:20)
+Caused by: java.net.UnknownHostException: 50b169a71427: Temporary failure in name resolution
+	at java.base/java.net.Inet4AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.Inet4AddressImpl.lookupAllHostAddr(Unknown Source)
+	at java.base/java.net.InetAddress$PlatformResolver.lookupByName(Unknown Source)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(Unknown Source)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(Unknown Source)
+	at java.base/java.net.InetAddress.getAllByName0(Unknown Source)
+	... 15 more
+
+17:32:36.250 INFO  HaplotypeCaller - ------------------------------------------------------------
+17:32:36.253 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v0cde69e-SNAPSHOT
+17:32:36.253 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+17:32:36.254 INFO  HaplotypeCaller - Initializing engine
+17:32:36.421 INFO  FeatureManager - Using codec BEDCodec to read file file:///beds/acmg25_panel_pad100.bed
+17:32:36.497 INFO  IntervalArgumentCollection - Processing 211841 bp from intervals
+17:32:36.504 INFO  HaplotypeCaller - Done initializing engine
+17:32:36.507 INFO  HaplotypeCallerEngine - Tool is in reference confidence mode and the annotation, the following changes will be made to any specified annotations: 'StrandBiasBySample' will be enabled. 'ChromosomeCounts', 'FisherStrand', 'StrandOddsRatio' and 'QualByDepth' annotations have been disabled
+17:32:36.525 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:32:36.528 INFO  HaplotypeCallerEngine - Standard Emitting and Calling confidence set to -0.0 for reference-model confidence output
+17:32:36.528 INFO  HaplotypeCallerEngine - All sites annotated with PLs forced to true for reference-model confidence output
+17:32:36.578 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:32:36.622 INFO  HaplotypeCallerEngine - Tool is in reference confidence mode and the annotation, the following changes will be made to any specified annotations: 'StrandBiasBySample' will be enabled. 'ChromosomeCounts', 'FisherStrand', 'StrandOddsRatio' and 'QualByDepth' annotations have been disabled
+17:32:36.625 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:32:36.625 INFO  HaplotypeCallerEngine - Standard Emitting and Calling confidence set to -0.0 for reference-model confidence output
+17:32:36.625 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:32:36.628 INFO  HaplotypeCallerEngine - Tool is in reference confidence mode and the annotation, the following changes will be made to any specified annotations: 'StrandBiasBySample' will be enabled. 'ChromosomeCounts', 'FisherStrand', 'StrandOddsRatio' and 'QualByDepth' annotations have been disabled
+17:32:36.630 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:32:36.631 INFO  HaplotypeCallerEngine - Standard Emitting and Calling confidence set to -0.0 for reference-model confidence output
+17:32:36.631 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:32:36.633 INFO  HaplotypeCallerEngine - Tool is in reference confidence mode and the annotation, the following changes will be made to any specified annotations: 'StrandBiasBySample' will be enabled. 'ChromosomeCounts', 'FisherStrand', 'StrandOddsRatio' and 'QualByDepth' annotations have been disabled
+17:32:36.635 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:32:36.635 INFO  HaplotypeCallerEngine - Standard Emitting and Calling confidence set to -0.0 for reference-model confidence output
+17:32:36.636 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:32:36.638 INFO  HaplotypeCallerEngine - Tool is in reference confidence mode and the annotation, the following changes will be made to any specified annotations: 'StrandBiasBySample' will be enabled. 'ChromosomeCounts', 'FisherStrand', 'StrandOddsRatio' and 'QualByDepth' annotations have been disabled
+17:32:36.640 INFO  SmithWatermanAligner - Using AVX accelerated SmithWaterman implementation
+17:32:36.640 INFO  HaplotypeCallerEngine - Standard Emitting and Calling confidence set to -0.0 for reference-model confidence output
+17:32:36.640 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+17:32:36.642 INFO  HaplotypeCaller - Enabled exact ordered active-region calling with 4 isolated workers
+17:32:36.642 INFO  ProgressMeter - Starting traversal
+17:32:36.642 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+17:32:36.836 WARN  InbreedingCoeff - InbreedingCoeff will not be calculated at position chr1:55040059 and possibly subsequent; at least 10 samples must have called genotypes
+17:32:39.952 INFO  HaplotypeCaller - 188 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+3222 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+3410 total reads filtered out of 706685 reads processed
+17:32:39.952 INFO  ProgressMeter -       chr22:28734350              0.1                  1174          21281.0
+17:32:39.952 INFO  ProgressMeter - Traversal complete. Processed 1174 total regions in 0.1 minutes.
+17:32:39.965 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:32:39.965 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 328883.141414135
+17:32:39.965 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.00 sec
+17:32:39.966 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:32:39.966 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 328883.141414135
+17:32:39.966 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.02 sec
+17:32:39.966 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:32:39.966 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 328883.141414135
+17:32:39.966 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.02 sec
+17:32:39.966 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:32:39.966 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 328883.141414135
+17:32:39.966 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.02 sec
+17:32:39.966 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.0
+17:32:39.966 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 328883.141414135
+17:32:39.966 INFO  SmithWatermanAligner - Total compute time in native Smith-Waterman : 0.02 sec
+17:32:39.966 INFO  HaplotypeCaller - Shutting down engine
+[December 25, 2026, 5:32:39 PM UTC] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.06 minutes.
+Runtime.totalMemory()=1887436800

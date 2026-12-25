@@ -1,0 +1,100 @@
+{
+  "label": "full_wes_24chr_64c_gvcf_x86_64",
+  "arch": "x86_64",
+  "wes_stage1_align_sec": 160.42,
+  "stock_wall_sec": 147.77,
+  "accel_wall_sec": 21.39,
+  "accel_none_wall_sec": 17.11,
+  "speedup": 6.91,
+  "stock_records": 7674378,
+  "accel_records": 7674439,
+  "stock_sha256": "35bb7cd1c3c448d55a1871cdb0e47b4f40f0d1c1a1122cbec12133566dba1bb3",
+  "accel_sha256": "8d0bf5b86b8f9991425f423b7ecd2d071a747ee10899f94ecfe80ea600c005d3",
+  "body_identical": false,
+  "structural_header_identical": false,
+  "only_in_stock_total": 48,
+  "only_in_accel_total": 109,
+  "only_in_stock_variants": 7,
+  "only_in_accel_variants": 0,
+  "shared_diff_lines": 568,
+  "gt_alt_qual_gq_ad_diffs": 204,
+  "pl_only_diffs": 39,
+  "other_non_gt_diffs": 332,
+  "sample_diffs": [
+    {
+      "kind": "INFO_OR_DP_OTHER",
+      "stock": "chr1\t23030430\t.\tT\t<NON_REF>\t.\t.\tEND=23030585\tGT:DP:GQ:MIN_DP:PL\t0/0:58:99:36:0,99,1485",
+      "accel": "chr1\t23030430\t.\tT\t<NON_REF>\t.\t.\tEND=23030520\tGT:DP:GQ:MIN_DP:PL\t0/0:50:99:36:0,99,1485"
+    },
+    {
+      "kind": "PL_ONLY",
+      "stock": "chr1\t23798575\t.\tG\t<NON_REF>\t.\t.\tEND=23798750\tGT:DP:GQ:MIN_DP:PL\t0/0:109:99:47:0,102,1530",
+      "accel": "chr1\t23798575\t.\tG\t<NON_REF>\t.\t.\tEND=23798750\tGT:DP:GQ:MIN_DP:PL\t0/0:109:99:47:0,105,1575"
+    },
+    {
+      "kind": "INFO_OR_DP_OTHER",
+      "stock": "chr1\t23798751\t.\tC\t<NON_REF>\t.\t.\tEND=23798754\tGT:DP:GQ:MIN_DP:PL\t0/0:44:90:43:0,90,1350",
+      "accel": "chr1\t23798751\t.\tC\t<NON_REF>\t.\t.\tEND=23798755\tGT:DP:GQ:MIN_DP:PL\t0/0:44:90:43:0,90,1350"
+    },
+    {
+      "kind": "INFO_OR_DP_OTHER",
+      "stock": "chr1\t23798761\t.\tC\t<NON_REF>\t.\t.\tEND=23798761\tGT:DP:GQ:MIN_DP:PL\t0/0:36:78:36:0,78,1170",
+      "accel": "chr1\t23798761\t.\tC\t<NON_REF>\t.\t.\tEND=23798761\tGT:DP:GQ:MIN_DP:PL\t0/0:37:78:37:0,78,1170"
+    },
+    {
+      "kind": "INFO_OR_DP_OTHER",
+      "stock": "chr1\t23798762\t.\tG\t<NON_REF>\t.\t.\tEND=23798763\tGT:DP:GQ:MIN_DP:PL\t0/0:32:69:31:0,69,1035",
+      "accel": "chr1\t23798762\t.\tG\t<NON_REF>\t.\t.\tEND=23798763\tGT:DP:GQ:MIN_DP:PL\t0/0:33:69:32:0,69,1035"
+    },
+    {
+      "kind": "INFO_OR_DP_OTHER",
+      "stock": "chr1\t23798764\t.\tC\t<NON_REF>\t.\t.\tEND=23798765\tGT:DP:GQ:MIN_DP:PL\t0/0:32:72:31:0,72,1080",
+      "accel": "chr1\t23798764\t.\tC\t<NON_REF>\t.\t.\tEND=23798765\tGT:DP:GQ:MIN_DP:PL\t0/0:33:72:32:0,72,1080"
+    },
+    {
+      "kind": "INFO_OR_DP_OTHER",
+      "stock": "chr1\t23798766\t.\tT\t<NON_REF>\t.\t.\tEND=23798770\tGT:DP:GQ:MIN_DP:PL\t0/0:30:60:29:0,60,900",
+      "accel": "chr1\t23798766\t.\tT\t<NON_REF>\t.\t.\tEND=23798770\tGT:DP:GQ:MIN_DP:PL\t0/0:31:60:30:0,60,900"
+    },
+    {
+      "kind": "CLINICAL_GT_AD_GQ_QUAL",
+      "stock": "chr1\t23798784\t.\tG\t<NON_REF>\t.\t.\tEND=23798789\tGT:DP:GQ:MIN_DP:PL\t0/0:21:54:21:0,54,810",
+      "accel": "chr1\t23798784\t.\tG\t<NON_REF>\t.\t.\tEND=23798790\tGT:DP:GQ:MIN_DP:PL\t0/0:21:51:21:0,51,765"
+    },
+    {
+      "kind": "INFO_OR_DP_OTHER",
+      "stock": "chr1\t23798794\t.\tA\t<NON_REF>\t.\t.\tEND=23798795\tGT:DP:GQ:MIN_DP:PL\t0/0:20:51:20:0,51,765",
+      "accel": "chr1\t23798794\t.\tA\t<NON_REF>\t.\t.\tEND=23798795\tGT:DP:GQ:MIN_DP:PL\t0/0:19:51:19:0,51,765"
+    },
+    {
+      "kind": "INFO_OR_DP_OTHER",
+      "stock": "chr1\t23798796\t.\tA\t<NON_REF>\t.\t.\tEND=23798802\tGT:DP:GQ:MIN_DP:PL\t0/0:21:54:20:0,54,810",
+      "accel": "chr1\t23798796\t.\tA\t<NON_REF>\t.\t.\tEND=23798802\tGT:DP:GQ:MIN_DP:PL\t0/0:20:54:20:0,54,810"
+    },
+    {
+      "kind": "INFO_OR_DP_OTHER",
+      "stock": "chr1\t45746416\t.\tA\t<NON_REF>\t.\t.\tEND=45746429\tGT:DP:GQ:MIN_DP:PL\t0/0:8:18:6:0,18,242",
+      "accel": "chr1\t45746416\t.\tA\t<NON_REF>\t.\t.\tEND=45746427\tGT:DP:GQ:MIN_DP:PL\t0/0:8:18:6:0,18,264"
+    },
+    {
+      "kind": "INFO_OR_DP_OTHER",
+      "stock": "chr1\t47438488\t.\tG\t<NON_REF>\t.\t.\tEND=47438840\tGT:DP:GQ:MIN_DP:PL\t0/0:183:99:33:0,99,1196",
+      "accel": "chr1\t47438488\t.\tG\t<NON_REF>\t.\t.\tEND=47438840\tGT:DP:GQ:MIN_DP:PL\t0/0:182:99:33:0,99,1196"
+    },
+    {
+      "kind": "INFO_OR_DP_OTHER",
+      "stock": "chr1\t111425319\t.\tG\t<NON_REF>\t.\t.\tEND=111425469\tGT:DP:GQ:MIN_DP:PL\t0/0:62:99:38:0,105,1575",
+      "accel": "chr1\t111425319\t.\tG\t<NON_REF>\t.\t.\tEND=111425475\tGT:DP:GQ:MIN_DP:PL\t0/0:62:99:38:0,99,1485"
+    },
+    {
+      "kind": "INFO_OR_DP_OTHER",
+      "stock": "chr1\t111425476\t.\tT\t<NON_REF>\t.\t.\tEND=111425479\tGT:DP:GQ:MIN_DP:PL\t0/0:40:93:40:0,93,1395",
+      "accel": "chr1\t111425476\t.\tT\t<NON_REF>\t.\t.\tEND=111425479\tGT:DP:GQ:MIN_DP:PL\t0/0:39:93:39:0,93,1395"
+    },
+    {
+      "kind": "INFO_OR_DP_OTHER",
+      "stock": "chr1\t111425480\t.\tC\t<NON_REF>\t.\t.\tEND=111425482\tGT:DP:GQ:MIN_DP:PL\t0/0:38:81:37:0,81,1215",
+      "accel": "chr1\t111425480\t.\tC\t<NON_REF>\t.\t.\tEND=111425482\tGT:DP:GQ:MIN_DP:PL\t0/0:37:81:36:0,81,1215"
+    }
+  ]
+}

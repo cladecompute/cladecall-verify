@@ -74,3 +74,16 @@ Confirmed `IntelPairHmm - Using CPU-supported AVX-512 instructions` in `broad47_
   - `HG001_Garvan_WES` (`chr20` full exome): `663,622` records — `16.66 s` vs. `151.15 s` (**`9.07×`**) — **PASS (`0` SHA-256 diffs**, `602e81cfe6fe872d…`)
   - `NA18488_YRI_African` (`chr20:10M–20M`): `1,780,068` records — `25.56 s` vs. `420.40 s` (**`16.45×`**) — **`0` GT/ALT/QUAL/GQ/AD diffs** (`99.99989%` byte-identical; `2` `<NON_REF>` `PL`-only ARM64 NEON FMA lines at `chr20:15143945` & `15143961`, archived untruncated in `NA18488_YRI_African.diff_summary.json` & `.diff_lines.txt`).
 - *(Upstream Broad ARM64 note: Broad 4.7.0.0's `GenomicsDBImport` ships an x86_64-only `libtiledbgenomicsdb.so`; on ARM64 Graviton4, use Broad's pure-Java `CombineGVCFs` + `GenotypeGVCFs` or run `GenomicsDBImport` on x86_64.)*
+
+---
+
+## 6. Live `280.6×` Clinical Panel (ACMG-25) & Full 24-Chromosome Human WES Cross-Arch Proof (`v1.1.2`, Graviton4 & Intel Xeon AVX-512) — [`panels-and-full-wes/`](panels-and-full-wes/)
+
+- Executed live on **2026-12-25** on identical 64-vCPU Spot nodes (`c8gd.16xlarge` Graviton4 ARM64 and `c7i.16xlarge` Intel Xeon Platinum 8488C AVX-512, with confirmed `IntelPairHmm` + `IntelSmithWaterman` AVX-512 in Stock Broad `4.7.0.0` x86_64 logs, `--network=none`).
+- **`280.6×` 25-Gene ACMG Clinical Diagnostic Panel (`485` merged targets, `211,841 bp`, `1,120` GVCF records):**
+  - **Single-traversal (`4t` vs `4t`):** **`4.56 s`** vs `34.54 s` on Graviton4 (**`7.57×`**) and **`4.63 s`** vs `20.02 s` Broad f64 (**`4.32×`**) / `19.78 s` Broad default f32 (**`4.27×`**) on Intel Xeon — **100.000% bit-identical (`0 / 1,120` diffs)** to Broad `4.7.0.0` f64 AND **100% cross-arch identical SHA-256 (`037fc3e44f475e4e…`)** (`0` GT/ALT/QUAL/GQ/AD diffs vs Broad default f32, `1` `<NON_REF>` PL Δ=1).
+  - **`--parallel-shards 16`:** **`2.98 s`** on Graviton4 (**`11.59×`**) and **`3.33 s`** on Intel Xeon (**`6.01×`**) — **100% cross-arch identical SHA-256 (`bf009b6c2a070f40…`)**, **`0` GT/ALT/QUAL/GQ/AD diffs** (`3` `<NON_REF>` `END=` shard-boundary ref-block splits).
+- **Full 24-Chromosome Human WES (`chr1–chr22, chrX, chrY`, Garvan `HG001`, `72.28 Mb` padded RefSeq CDS, `7,674,378` Stock Broad GVCF records):**
+  - **Stage 1 FASTQ → markdup BAM:** `50.23 s` (Graviton4 NVMe) / `160.42 s` (Xeon gp3).
+  - **Calling (`CladeCall --parallel-shards 64` vs Stock Broad `16×4t` per-chr):** **`17.33 s`** vs `359.07 s` (**`20.72×`**) on Graviton4 (`15.23 s` `-ERC NONE`; **`67.56 s` E2E FASTQ → GVCF**) and **`21.39 s`** vs `147.77 s` (**`6.91×`**) on Intel Xeon AVX-512 (`17.11 s` `-ERC NONE`).
+  - **Cross-Arch Determinism & Scatter-Granularity Note:** CladeCall produced **100.000000% cross-arch identical SHA-256 (`8d0bf5b86b8f9991…`)** across all `7,674,439` WES records between ARM64 and x86_64. Comparing `64`-shard CladeCall directly against `24`-chromosome Stock Broad shows expected scatter-granularity differences (`567` shared lines / `204` AD·GQ·QUAL / `7` stock-only variants) driven by GATK's `--max-reads-per-alignment-start 50` `PositionalDownsampler` RNG reset across high-depth (`>100×–550×`) exons plus `v1.1.2` mid-exon BED splitting (see [`panels-and-full-wes/README.md`](panels-and-full-wes/README.md) for strict `0`-diff bridging CLI flags).
